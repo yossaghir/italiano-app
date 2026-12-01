@@ -1,0 +1,1837 @@
+{
+  "id": "lezioni-11-12-g9",
+  "order": 7,
+  "title": "Lezioni 11 & 12",
+  "subtitle": {
+    "en": "Formal vs Informal (Lei/Tu) & Weekly Meetings",
+    "ar": "الصيغة الرسمية وغير الرسمية والاجتماعات الأسبوعية"
+  },
+  "sourceFile": "Lezioni 11 & 12 G9.pptx",
+  "slideCount": 7,
+  "wordCount": 116,
+  "clientPhraseCount": 10,
+  "imageCount": 2,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Nel mio giardino c’è un giardiniere.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-11-12-g9-s2-i0",
+          "it": "Nel mio giardino c’è un giardiniere.",
+          "runs": [
+            {
+              "text": "Nel mio giardino c’è un giardiniere."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In my garden there is a gardener.",
+            "ar": "في حديقتي يوجد بستاني."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i1",
+          "it": "Ultimamente ci sono molte manifestazioni a Parigi, Milano, Brussel…",
+          "runs": [
+            {
+              "text": "Ultimamente ci sono molte manifestazioni a Parigi, Milano, Brussel…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Lately there are many protests in Paris, Milan, Brussels...",
+            "ar": "مؤخراً هناك الكثير من المظاهرات في باريس وميلانو وبروكسل..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i2",
+          "it": "il Real Madrid ha vinto ieri 4 a 1.",
+          "runs": [
+            {
+              "text": "il Real Madrid ha vinto ieri 4 a 1."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Real Madrid won yesterday 4 to 1.",
+            "ar": "فاز ريال مدريد أمس 4 مقابل 1."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i3",
+          "it": "Quest’anno il Barcellona è molto forte.",
+          "runs": [
+            {
+              "text": "Quest’anno il Barcellona è molto forte."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "This year Barcelona is very strong.",
+            "ar": "هذا العام برشلونة قوي جداً."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i4",
+          "it": "Buongiorno, Lei come si chiama? ( formale)",
+          "runs": [
+            {
+              "text": "Buongiorno, "
+            },
+            {
+              "text": "Lei",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " come "
+            },
+            {
+              "text": "si chiama",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "? ( "
+            },
+            {
+              "text": "formale",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": ")"
+            }
+          ],
+          "grammarTargets": [
+            "Lei",
+            "si chiama",
+            "formale"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Good morning, what is your name? (formal)",
+            "ar": "صباح الخير، ما اسم حضرتك؟ (رسمي)"
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i5",
+          "it": "Ciao, ( tu )come ti chiami? (informale)",
+          "runs": [
+            {
+              "text": "Ciao, ( tu )come ti chiami? (informale)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Hi, what is your name? (informal)",
+            "ar": "مرحباً، ما اسمك؟ (غير رسمي)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i6",
+          "it": "Scusate signori, di dove siete? ( formale/ plurale)",
+          "runs": [
+            {
+              "text": "Scusate "
+            },
+            {
+              "text": "signori",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": ", di dove "
+            },
+            {
+              "text": "siete",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "?  ( "
+            },
+            {
+              "text": "formale",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "/ plurale)"
+            }
+          ],
+          "grammarTargets": [
+            "signori",
+            "siete",
+            "formale"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Excuse me gentlemen, where are you from? (formal plural)",
+            "ar": "عذراً سادتي، من أين أنتم؟ (جمع رسمي)"
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "vocabEntry": {
+            "term": "Scusate signori, di dove siete? ( formale",
+            "definition": "Scusate signori, di dove siete? ( formale/ plurale)",
+            "alternatives": [
+              "Scusate signori, di dove siete? ( formale",
+              "plurale)"
+            ],
+            "translation": {
+              "en": "Excuse me gentlemen, where are you from? (formal plural)",
+              "ar": "عذراً سادتي، من أين أنتم؟ (جمع رسمي)"
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i7",
+          "it": "Scusi signore Akhrif, Lei di dove è? ( formale/singolare)",
+          "runs": [
+            {
+              "text": "Scusi",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " signore Akhrif, "
+            },
+            {
+              "text": "Lei",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " di dove "
+            },
+            {
+              "text": "è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "? ( "
+            },
+            {
+              "text": "formale",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "/singolare)"
+            }
+          ],
+          "grammarTargets": [
+            "Scusi",
+            "Lei",
+            "formale"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Excuse me Mr. Akhrif, where are you from? (formal singular)",
+            "ar": "عذراً سيد أخريف، من أين حضرتك؟ (مفرد رسمي)"
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "vocabEntry": {
+            "term": "Scusi signore Akhrif, Lei di dove è? ( formale",
+            "definition": "Scusi signore Akhrif, Lei di dove è? ( formale/singolare)",
+            "alternatives": [
+              "Scusi signore Akhrif, Lei di dove è? ( formale",
+              "singolare)"
+            ],
+            "translation": {
+              "en": "Excuse me Mr. Akhrif, where are you from? (formal singular)",
+              "ar": "عذراً سيد أخريف، من أين حضرتك؟ (مفرد رسمي)"
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i8",
+          "it": "Scusa Younes, di dove sei? ( informale/ singolare) — Sono di Tangeri.",
+          "runs": [
+            {
+              "text": "Scusa Younes, di dove sei? ( informale/ singolare)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Excuse me Younes, where are you from? (informal singular) — I am from Tangier.",
+            "ar": "عفواً يونس، من أين أنت؟ (مفرد غير رسمي) — أنا من طنجة."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "dialoguePair": {
+            "prompt": "Scusa Younes, di dove sei? ( informale/ singolare)",
+            "promptTranslation": {
+              "en": "Excuse me Younes, where are you from? (informal singular)",
+              "ar": "عفواً يونس، من أين أنت؟ (مفرد غير رسمي)"
+            },
+            "replies": [
+              {
+                "it": "Sono di Tangeri.",
+                "translation": {
+                  "en": "I am from Tangier.",
+                  "ar": "أنا من طنجة."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i10",
+          "it": "Souhail, dove sei nato? — sono nato a El Jadida",
+          "runs": [
+            {
+              "text": "Souhail, dove sei nato?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Souhail, where were you born? — I was born in El Jadida.",
+            "ar": "سهيل، أين وُلدت؟ — وُلدت في الجديدة."
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Souhail, dove sei nato?",
+            "promptTranslation": {
+              "en": "Souhail, where were you born?",
+              "ar": "سهيل، أين وُلدت؟"
+            },
+            "replies": [
+              {
+                "it": "sono nato a El Jadida",
+                "translation": {
+                  "en": "I was born in El Jadida.",
+                  "ar": "وُلدت في الجديدة."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i12",
+          "it": "Come sta signore? ( formale)",
+          "runs": [
+            {
+              "text": "Come "
+            },
+            {
+              "text": "sta",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "signore",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "? ( "
+            },
+            {
+              "text": "formale",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": ")"
+            }
+          ],
+          "grammarTargets": [
+            "sta",
+            "signore",
+            "formale"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "How are you, sir? (formal)",
+            "ar": "كيف حال حضرتك يا سيدي؟ (رسمي)"
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i13",
+          "it": "Come stai Achraf? ( informale)",
+          "runs": [
+            {
+              "text": "Come stai Achraf? ( informale)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "How are you, Achraf? (informal)",
+            "ar": "كيف حالك يا أشرف؟ (غير رسمي)"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i14",
+          "it": "Non è un problema.",
+          "runs": [
+            {
+              "text": "Non è un problema."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It is not a problem.",
+            "ar": "ليست مشكلة."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i15",
+          "it": "Giovanni è un uomo anziano, ma Paolo è un giovane ragazzo.",
+          "runs": [
+            {
+              "text": "Giovanni è un uomo anziano, ma Paolo è un giovane ragazzo."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Giovanni is an elderly man, whereas Paolo is a young boy.",
+            "ar": "جوفاني رجل مسن، أما باولو فهو شاب صغير."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s2-i16",
+          "it": "Abito nei dintorni di Milano.",
+          "runs": [
+            {
+              "text": "Abito nei dintorni di Milano."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I live in the outskirts of Milan.",
+            "ar": "أعيش في ضواحي ميلانو."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-11-12-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "Valentino è un uomo nato a Roma.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-11-12-g9-s3-i0",
+          "it": "Valentino è un uomo nato a Roma.",
+          "runs": [
+            {
+              "text": "Valentino è un uomo nato a Roma."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Valentino is a man born in Rome.",
+            "ar": "فالنتينو رجل وُلد في روما."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i1",
+          "it": "Acharf è nato a Casablanca.",
+          "runs": [
+            {
+              "text": "Acharf è nato a Casablanca."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Achraf was born in Casablanca.",
+            "ar": "وُلد أشرف في الدار البيضاء."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i2",
+          "it": "Non bisogna sottovalutare le persone e le cose.",
+          "runs": [
+            {
+              "text": "Non bisogna sottovalutare le persone e le cose."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "One must not underestimate people and things.",
+            "ar": "يجب ألا نقلل من شأن الناس والأشياء."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i3",
+          "it": "Tutto bene?",
+          "runs": [
+            {
+              "text": "Tutto bene?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Everything good?",
+            "ar": "كل شيء بخير؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i4",
+          "it": "È da tempo che non ho parlato con Giovanni.",
+          "runs": [
+            {
+              "text": "È da tempo che non ho parlato con Giovanni."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It's been a long time since I spoke with Giovanni.",
+            "ar": "مضى وقت طويل لم أتحدث فيه مع جوفاني."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i5",
+          "it": "Stai imparando correttamente l’italiano.",
+          "runs": [
+            {
+              "text": "Stai imparando ",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": "correttamente l’italiano."
+            }
+          ],
+          "grammarTargets": [
+            "Stai imparando"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "You are learning Italian correctly.",
+            "ar": "أنت تتعلم الإيطالية بشكل صحيح."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i6",
+          "it": "Riunione settimanale",
+          "runs": [
+            {
+              "text": "Riunione settimanale "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Weekly meeting",
+            "ar": "اجتماع أسبوعي"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i7",
+          "it": "Riunione quotidiana",
+          "runs": [
+            {
+              "text": "Riunione quotidiana"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Daily meeting",
+            "ar": "اجتماع يومي"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i8",
+          "it": "Se la parola è d’argento, il silenzio è d’oro.",
+          "runs": [
+            {
+              "text": "Se la parola è d’argento, il silenzio è d’oro."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "If speech is silver, silence is golden.",
+            "ar": "إذا كان الكلام من فضة، فالسكوت من ذهب."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i9",
+          "it": "Yasser Souhail, non esitate di chiedere.",
+          "runs": [
+            {
+              "text": "Yasser Souhail, non esitate di chiedere."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Yasser, Souhail, don't hesitate to ask.",
+            "ar": "ياسر وسهيل، لا تترددا في السؤال."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i10",
+          "it": "La pizza si mangia in tutto il mondo.",
+          "runs": [
+            {
+              "text": "La pizza si mangia in tutto il mondo."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Pizza is eaten all over the world.",
+            "ar": "تُؤكل البيتزا في جميع أنحاء العالم."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i11",
+          "it": "La povertà è presente in tutto il mondo…",
+          "runs": [
+            {
+              "text": "La povertà è presente in tutto il mondo…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Poverty is present all over the world...",
+            "ar": "الفقر موجود في جميع أنحاء العالم..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i12",
+          "it": "ieri il Barcellona ha perso 4 a 2.",
+          "runs": [
+            {
+              "text": "ieri il Barcellona ha perso 4 a 2."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Yesterday Barcelona lost 4 to 2.",
+            "ar": "أمس خسر برشلونة 4 مقابل 2."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i13",
+          "it": "Mamma mia, ho un dolore di schiena e di spalla.",
+          "runs": [
+            {
+              "text": "Mamma mia, ho un dolore di schiena e di spalla."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Oh my goodness, I have back and shoulder pain.",
+            "ar": "يا إلهي، لديّ ألم في الظهر والكتف."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        },
+        {
+          "id": "lezioni-11-12-g9-s3-i14",
+          "it": "Eto’o ha la pelle scura.",
+          "runs": [
+            {
+              "text": "Eto’o ha la pelle scura."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Eto'o has dark skin.",
+            "ar": "إيتو بشرته داكنة."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-11-12-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Slide 4",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-11-12-g9/slide-4-image1.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 5,
+      "title": "Slide 5",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-11-12-g9/slide-5-image2.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 6,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 7,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezioni-11-12-g9-s2-i0",
+      "it": "Nel mio giardino c’è un giardiniere.",
+      "runs": [
+        {
+          "text": "Nel mio giardino c’è un giardiniere."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In my garden there is a gardener.",
+        "ar": "في حديقتي يوجد بستاني."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i1",
+      "it": "Ultimamente ci sono molte manifestazioni a Parigi, Milano, Brussel…",
+      "runs": [
+        {
+          "text": "Ultimamente ci sono molte manifestazioni a Parigi, Milano, Brussel…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Lately there are many protests in Paris, Milan, Brussels...",
+        "ar": "مؤخراً هناك الكثير من المظاهرات في باريس وميلانو وبروكسل..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i2",
+      "it": "il Real Madrid ha vinto ieri 4 a 1.",
+      "runs": [
+        {
+          "text": "il Real Madrid ha vinto ieri 4 a 1."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Real Madrid won yesterday 4 to 1.",
+        "ar": "فاز ريال مدريد أمس 4 مقابل 1."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i3",
+      "it": "Quest’anno il Barcellona è molto forte.",
+      "runs": [
+        {
+          "text": "Quest’anno il Barcellona è molto forte."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "This year Barcelona is very strong.",
+        "ar": "هذا العام برشلونة قوي جداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i4",
+      "it": "Buongiorno, Lei come si chiama? ( formale)",
+      "runs": [
+        {
+          "text": "Buongiorno, "
+        },
+        {
+          "text": "Lei",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " come "
+        },
+        {
+          "text": "si chiama",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "? ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": ")"
+        }
+      ],
+      "grammarTargets": [
+        "Lei",
+        "si chiama",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good morning, what is your name? (formal)",
+        "ar": "صباح الخير، ما اسم حضرتك؟ (رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i5",
+      "it": "Ciao, ( tu )come ti chiami? (informale)",
+      "runs": [
+        {
+          "text": "Ciao, ( tu )come ti chiami? (informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Hi, what is your name? (informal)",
+        "ar": "مرحباً، ما اسمك؟ (غير رسمي)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i6",
+      "it": "Scusate signori, di dove siete? ( formale/ plurale)",
+      "runs": [
+        {
+          "text": "Scusate "
+        },
+        {
+          "text": "signori",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": ", di dove "
+        },
+        {
+          "text": "siete",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "?  ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "/ plurale)"
+        }
+      ],
+      "grammarTargets": [
+        "signori",
+        "siete",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Excuse me gentlemen, where are you from? (formal plural)",
+        "ar": "عذراً سادتي، من أين أنتم؟ (جمع رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "vocabEntry": {
+        "term": "Scusate signori, di dove siete? ( formale",
+        "definition": "Scusate signori, di dove siete? ( formale/ plurale)",
+        "alternatives": [
+          "Scusate signori, di dove siete? ( formale",
+          "plurale)"
+        ],
+        "translation": {
+          "en": "Excuse me gentlemen, where are you from? (formal plural)",
+          "ar": "عذراً سادتي، من أين أنتم؟ (جمع رسمي)"
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i7",
+      "it": "Scusi signore Akhrif, Lei di dove è? ( formale/singolare)",
+      "runs": [
+        {
+          "text": "Scusi",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " signore Akhrif, "
+        },
+        {
+          "text": "Lei",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " di dove "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "? ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "/singolare)"
+        }
+      ],
+      "grammarTargets": [
+        "Scusi",
+        "Lei",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Excuse me Mr. Akhrif, where are you from? (formal singular)",
+        "ar": "عذراً سيد أخريف، من أين حضرتك؟ (مفرد رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "vocabEntry": {
+        "term": "Scusi signore Akhrif, Lei di dove è? ( formale",
+        "definition": "Scusi signore Akhrif, Lei di dove è? ( formale/singolare)",
+        "alternatives": [
+          "Scusi signore Akhrif, Lei di dove è? ( formale",
+          "singolare)"
+        ],
+        "translation": {
+          "en": "Excuse me Mr. Akhrif, where are you from? (formal singular)",
+          "ar": "عذراً سيد أخريف، من أين حضرتك؟ (مفرد رسمي)"
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i8",
+      "it": "Scusa Younes, di dove sei? ( informale/ singolare) — Sono di Tangeri.",
+      "runs": [
+        {
+          "text": "Scusa Younes, di dove sei? ( informale/ singolare)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Excuse me Younes, where are you from? (informal singular) — I am from Tangier.",
+        "ar": "عفواً يونس، من أين أنت؟ (مفرد غير رسمي) — أنا من طنجة."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Scusa Younes, di dove sei? ( informale/ singolare)",
+        "promptTranslation": {
+          "en": "Excuse me Younes, where are you from? (informal singular)",
+          "ar": "عفواً يونس، من أين أنت؟ (مفرد غير رسمي)"
+        },
+        "replies": [
+          {
+            "it": "Sono di Tangeri.",
+            "translation": {
+              "en": "I am from Tangier.",
+              "ar": "أنا من طنجة."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i10",
+      "it": "Souhail, dove sei nato? — sono nato a El Jadida",
+      "runs": [
+        {
+          "text": "Souhail, dove sei nato?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, where were you born? — I was born in El Jadida.",
+        "ar": "سهيل، أين وُلدت؟ — وُلدت في الجديدة."
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Souhail, dove sei nato?",
+        "promptTranslation": {
+          "en": "Souhail, where were you born?",
+          "ar": "سهيل، أين وُلدت؟"
+        },
+        "replies": [
+          {
+            "it": "sono nato a El Jadida",
+            "translation": {
+              "en": "I was born in El Jadida.",
+              "ar": "وُلدت في الجديدة."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i12",
+      "it": "Come sta signore? ( formale)",
+      "runs": [
+        {
+          "text": "Come "
+        },
+        {
+          "text": "sta",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "signore",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "? ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": ")"
+        }
+      ],
+      "grammarTargets": [
+        "sta",
+        "signore",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you, sir? (formal)",
+        "ar": "كيف حال حضرتك يا سيدي؟ (رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i13",
+      "it": "Come stai Achraf? ( informale)",
+      "runs": [
+        {
+          "text": "Come stai Achraf? ( informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you, Achraf? (informal)",
+        "ar": "كيف حالك يا أشرف؟ (غير رسمي)"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i14",
+      "it": "Non è un problema.",
+      "runs": [
+        {
+          "text": "Non è un problema."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is not a problem.",
+        "ar": "ليست مشكلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i15",
+      "it": "Giovanni è un uomo anziano, ma Paolo è un giovane ragazzo.",
+      "runs": [
+        {
+          "text": "Giovanni è un uomo anziano, ma Paolo è un giovane ragazzo."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Giovanni is an elderly man, whereas Paolo is a young boy.",
+        "ar": "جوفاني رجل مسن، أما باولو فهو شاب صغير."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i16",
+      "it": "Abito nei dintorni di Milano.",
+      "runs": [
+        {
+          "text": "Abito nei dintorni di Milano."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I live in the outskirts of Milan.",
+        "ar": "أعيش في ضواحي ميلانو."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i0",
+      "it": "Valentino è un uomo nato a Roma.",
+      "runs": [
+        {
+          "text": "Valentino è un uomo nato a Roma."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Valentino is a man born in Rome.",
+        "ar": "فالنتينو رجل وُلد في روما."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i1",
+      "it": "Acharf è nato a Casablanca.",
+      "runs": [
+        {
+          "text": "Acharf è nato a Casablanca."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Achraf was born in Casablanca.",
+        "ar": "وُلد أشرف في الدار البيضاء."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i2",
+      "it": "Non bisogna sottovalutare le persone e le cose.",
+      "runs": [
+        {
+          "text": "Non bisogna sottovalutare le persone e le cose."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "One must not underestimate people and things.",
+        "ar": "يجب ألا نقلل من شأن الناس والأشياء."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i3",
+      "it": "Tutto bene?",
+      "runs": [
+        {
+          "text": "Tutto bene?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Everything good?",
+        "ar": "كل شيء بخير؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i4",
+      "it": "È da tempo che non ho parlato con Giovanni.",
+      "runs": [
+        {
+          "text": "È da tempo che non ho parlato con Giovanni."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It's been a long time since I spoke with Giovanni.",
+        "ar": "مضى وقت طويل لم أتحدث فيه مع جوفاني."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i5",
+      "it": "Stai imparando correttamente l’italiano.",
+      "runs": [
+        {
+          "text": "Stai imparando ",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "correttamente l’italiano."
+        }
+      ],
+      "grammarTargets": [
+        "Stai imparando"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "You are learning Italian correctly.",
+        "ar": "أنت تتعلم الإيطالية بشكل صحيح."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i6",
+      "it": "Riunione settimanale",
+      "runs": [
+        {
+          "text": "Riunione settimanale "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Weekly meeting",
+        "ar": "اجتماع أسبوعي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i7",
+      "it": "Riunione quotidiana",
+      "runs": [
+        {
+          "text": "Riunione quotidiana"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Daily meeting",
+        "ar": "اجتماع يومي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i8",
+      "it": "Se la parola è d’argento, il silenzio è d’oro.",
+      "runs": [
+        {
+          "text": "Se la parola è d’argento, il silenzio è d’oro."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "If speech is silver, silence is golden.",
+        "ar": "إذا كان الكلام من فضة، فالسكوت من ذهب."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i9",
+      "it": "Yasser Souhail, non esitate di chiedere.",
+      "runs": [
+        {
+          "text": "Yasser Souhail, non esitate di chiedere."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yasser, Souhail, don't hesitate to ask.",
+        "ar": "ياسر وسهيل، لا تترددا في السؤال."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i10",
+      "it": "La pizza si mangia in tutto il mondo.",
+      "runs": [
+        {
+          "text": "La pizza si mangia in tutto il mondo."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Pizza is eaten all over the world.",
+        "ar": "تُؤكل البيتزا في جميع أنحاء العالم."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i11",
+      "it": "La povertà è presente in tutto il mondo…",
+      "runs": [
+        {
+          "text": "La povertà è presente in tutto il mondo…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Poverty is present all over the world...",
+        "ar": "الفقر موجود في جميع أنحاء العالم..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i12",
+      "it": "ieri il Barcellona ha perso 4 a 2.",
+      "runs": [
+        {
+          "text": "ieri il Barcellona ha perso 4 a 2."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yesterday Barcelona lost 4 to 2.",
+        "ar": "أمس خسر برشلونة 4 مقابل 2."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i13",
+      "it": "Mamma mia, ho un dolore di schiena e di spalla.",
+      "runs": [
+        {
+          "text": "Mamma mia, ho un dolore di schiena e di spalla."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Oh my goodness, I have back and shoulder pain.",
+        "ar": "يا إلهي، لديّ ألم في الظهر والكتف."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i14",
+      "it": "Eto’o ha la pelle scura.",
+      "runs": [
+        {
+          "text": "Eto’o ha la pelle scura."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Eto'o has dark skin.",
+        "ar": "إيتو بشرته داكنة."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezioni-11-12-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "Quest’anno"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "Qui",
+        "Quindi",
+        "Lui",
+        "Guida"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-11-12-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezioni-11-12-g9-s2-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-11-12-g9",
+      "promptIt": "Buongiorno, Lei come si chiama? ( formale)",
+      "promptTranslation": {
+        "en": "Good morning, what is your name? (formal)",
+        "ar": "صباح الخير، ما اسم حضرتك؟ (رسمي)"
+      },
+      "blankSentence": "Buongiorno, ___ come si chiama? ( formale)",
+      "options": [
+        "formale",
+        "si chiama",
+        "Lei",
+        "signori"
+      ],
+      "correctAnswer": "Lei"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i6-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-11-12-g9",
+      "promptIt": "Scusate signori, di dove siete? ( formale/ plurale)",
+      "promptTranslation": {
+        "en": "Excuse me gentlemen, where are you from? (formal plural)",
+        "ar": "عذراً سادتي، من أين أنتم؟ (جمع رسمي)"
+      },
+      "blankSentence": "Scusate ___, di dove siete? ( formale/ plurale)",
+      "options": [
+        "signori",
+        "formale",
+        "si chiama",
+        "Lei"
+      ],
+      "correctAnswer": "signori"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i7-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-11-12-g9",
+      "promptIt": "Scusi signore Akhrif, Lei di dove è? ( formale/singolare)",
+      "promptTranslation": {
+        "en": "Excuse me Mr. Akhrif, where are you from? (formal singular)",
+        "ar": "عذراً سيد أخريف، من أين حضرتك؟ (مفرد رسمي)"
+      },
+      "blankSentence": "___ signore Akhrif, Lei di dove è? ( formale/singolare)",
+      "options": [
+        "scusa",
+        "prego",
+        "Scusi",
+        "scusate"
+      ],
+      "correctAnswer": "Scusi"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i12-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-11-12-g9",
+      "promptIt": "Come sta signore? ( formale)",
+      "promptTranslation": {
+        "en": "How are you, sir? (formal)",
+        "ar": "كيف حال حضرتك يا سيدي؟ (رسمي)"
+      },
+      "blankSentence": "Come ___ signore? ( formale)",
+      "options": [
+        "si chiama",
+        "formale",
+        "Lei",
+        "sta"
+      ],
+      "correctAnswer": "sta"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-11-12-g9",
+      "promptIt": "Stai imparando correttamente l’italiano.",
+      "promptTranslation": {
+        "en": "You are learning Italian correctly.",
+        "ar": "أنت تتعلم الإيطالية بشكل صحيح."
+      },
+      "blankSentence": "___ correttamente l’italiano.",
+      "options": [
+        "imparano",
+        "state imparando",
+        "Stai imparando",
+        "impariamo"
+      ],
+      "correctAnswer": "Stai imparando"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i8-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-11-12-g9",
+      "promptIt": "Scusa Younes, di dove sei? ( informale/ singolare)",
+      "promptTranslation": {
+        "en": "Excuse me Younes, where are you from? (informal singular)",
+        "ar": "عفواً يونس، من أين أنت؟ (مفرد غير رسمي)"
+      },
+      "options": [
+        "sono nato a El Jadida",
+        "Sì, tutto è chiaro.",
+        "Non c'è problema!",
+        "Sono di Tangeri."
+      ],
+      "correctAnswer": "Sono di Tangeri."
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i10-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-11-12-g9",
+      "promptIt": "Souhail, dove sei nato?",
+      "promptTranslation": {
+        "en": "Souhail, where were you born?",
+        "ar": "سهيل، أين وُلدت؟"
+      },
+      "options": [
+        "sono nato a El Jadida",
+        "Sì, tutto è chiaro.",
+        "Non c'è problema!",
+        "Sono di Tangeri."
+      ],
+      "correctAnswer": "sono nato a El Jadida"
+    }
+  ]
+}

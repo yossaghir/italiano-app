@@ -1,0 +1,4466 @@
+{
+  "id": "lezione-2-g9",
+  "order": 2,
+  "title": "Lezione 2",
+  "subtitle": {
+    "en": "Polite Requests, Apologies & Everyday Phrases",
+    "ar": "الطلبات المهذبة والاعتذار والعبارات اليومية"
+  },
+  "sourceFile": "Lezione 2 G9.pptx",
+  "slideCount": 11,
+  "wordCount": 195,
+  "clientPhraseCount": 13,
+  "imageCount": 0,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Ho una domanda?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s2-i0",
+          "it": "Ho una domanda? — Prego!",
+          "runs": [
+            {
+              "text": "Ho",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " una "
+            },
+            {
+              "text": "domanda?",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "Ho",
+            "domanda"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I have a question. — You're welcome! / Please go ahead!",
+            "ar": "لديّ سؤال. — عفواً! / تفضل!"
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Ho una domanda?",
+            "promptTranslation": {
+              "en": "I have a question.",
+              "ar": "لديّ سؤال."
+            },
+            "replies": [
+              {
+                "it": "Prego!",
+                "translation": {
+                  "en": "You're welcome! / Please go ahead!",
+                  "ar": "عفواً! / تفضل!"
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s2-i2",
+          "it": "Grazie Achraf! — Prego Soufiane!",
+          "runs": [
+            {
+              "text": "Grazie Achraf!"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Thank you, Achraf! — You're welcome, Soufiane!",
+            "ar": "شكراً لك يا أشرف! — عفواً يا سفيان!"
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "dialoguePair": {
+            "prompt": "Grazie Achraf!",
+            "promptTranslation": {
+              "en": "Thank you, Achraf!",
+              "ar": "شكراً لك يا أشرف!"
+            },
+            "replies": [
+              {
+                "it": "Prego Soufiane!",
+                "translation": {
+                  "en": "You're welcome, Soufiane!",
+                  "ar": "عفواً يا سفيان!"
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s2-i4",
+          "it": "Souhail, andiamo a bere un caffè. Va bene? — No, non va bene. Ho molto lavoro.",
+          "runs": [
+            {
+              "text": "Souhail, andiamo a bere un caffè. Va bene?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Souhail, let's go have a coffee. Okay? — No, it's not okay. I have a lot of work.",
+            "ar": "سهيل، لنذهب لشرب القهوة. حسناً؟ — لا، غير مناسب. لديّ الكثير من العمل."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "dialoguePair": {
+            "prompt": "Souhail, andiamo a bere un caffè. Va bene?",
+            "promptTranslation": {
+              "en": "Souhail, let's go have a coffee. Okay?",
+              "ar": "سهيل، لنذهب لشرب القهوة. حسناً؟"
+            },
+            "replies": [
+              {
+                "it": "No, non va bene. Ho molto lavoro.",
+                "translation": {
+                  "en": "No, it's not okay. I have a lot of work.",
+                  "ar": "لا، غير مناسب. لديّ الكثير من العمل."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s2-i6",
+          "it": "Scusa il disturbo Souhail. — No, va bene.",
+          "runs": [
+            {
+              "text": "Scusa il disturbo Souhail."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Sorry for the bother, Souhail. — No, it's fine.",
+            "ar": "آسف على الإزعاج يا سهيل. — لا، لا بأس."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "dialoguePair": {
+            "prompt": "Scusa il disturbo Souhail.",
+            "promptTranslation": {
+              "en": "Sorry for the bother, Souhail.",
+              "ar": "آسف على الإزعاج يا سهيل."
+            },
+            "replies": [
+              {
+                "it": "No, va bene.",
+                "translation": {
+                  "en": "No, it's fine.",
+                  "ar": "لا، لا بأس."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s2-i8",
+          "it": "Sbagliando si impara…",
+          "runs": [
+            {
+              "text": "Sbagliando si impara…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "We learn from our mistakes...",
+            "ar": "من الأخطاء يتعلم المرء..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s2-i9",
+          "it": "Sbagliare",
+          "runs": [
+            {
+              "text": "Sbagliare "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "To make a mistake",
+            "ar": "يُخطئ"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "È una cosa che non possiamo nascondere.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s3-i0",
+          "it": "È una cosa che non possiamo nascondere.",
+          "runs": [
+            {
+              "text": "È una cosa che non possiamo nascondere."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It is something we cannot hide.",
+            "ar": "إنه شيء لا يمكننا إخفاؤه."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s3-i1",
+          "it": "Marco suona piano il piano al terzo piano.",
+          "runs": [
+            {
+              "text": "Marco suona piano il piano al terzo piano."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Marco plays the piano softly on the third floor.",
+            "ar": "يعزف ماركو البيانو بهدوء في الطابق الثالث."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s3-i2",
+          "it": "Fare qualcosa piano.",
+          "runs": [
+            {
+              "text": "Fare qualcosa piano."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "To do something slowly / quietly.",
+            "ar": "فعل شيء ببطء / بهدوء."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s3-i3",
+          "it": "Gentile = simpatico vs antipatico",
+          "runs": [
+            {
+              "text": "Gentile = simpatico "
+            },
+            {
+              "text": "vs",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " antipatico "
+            }
+          ],
+          "grammarTargets": [
+            "vs"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Kind = nice/likeable vs unpleasant",
+            "ar": "لطيف = ودود مقابل غير لطيف"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Gentile",
+            "definition": "simpatico vs antipatico",
+            "translation": {
+              "en": "Kind = nice/likeable vs unpleasant",
+              "ar": "لطيف = ودود مقابل غير لطيف"
+            }
+          },
+          "slideNumber": 3,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s3-i4",
+          "it": "Amici",
+          "runs": [
+            {
+              "text": "Amici "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Friends (masculine plural)",
+            "ar": "أصدقاء"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s3-i5",
+          "it": "Amiche",
+          "runs": [
+            {
+              "text": "Amiche "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Friends (feminine plural)",
+            "ar": "صديقات"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "È chiaro?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s4-i0",
+          "it": "È chiaro? — Si, è chiaro. — No, non è chiaro.",
+          "runs": [
+            {
+              "text": "È "
+            },
+            {
+              "text": "ch",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "iaro?"
+            }
+          ],
+          "grammarTargets": [
+            "chiaro"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Is it clear? — Yes, it is clear. — No, it is not clear.",
+            "ar": "هل هذا واضح؟ — نعم، واضح. — لا، ليس واضحاً."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "È chiaro?",
+            "promptTranslation": {
+              "en": "Is it clear?",
+              "ar": "هل هذا واضح؟"
+            },
+            "replies": [
+              {
+                "it": "Si, è chiaro.",
+                "translation": {
+                  "en": "Yes, it is clear.",
+                  "ar": "نعم، واضح."
+                }
+              },
+              {
+                "it": "No, non è chiaro.",
+                "translation": {
+                  "en": "No, it is not clear.",
+                  "ar": "لا، ليس واضحاً."
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s4-i3",
+          "it": "Va bene? — Si, va bene.",
+          "runs": [
+            {
+              "text": "Va bene?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Is that okay? / Alright? — Yes, okay / sounds good.",
+            "ar": "حسناً؟ / هل هذا مناسب؟ — نعم، حسناً / موافق."
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Va bene?",
+            "promptTranslation": {
+              "en": "Is that okay? / Alright?",
+              "ar": "حسناً؟ / هل هذا مناسب؟"
+            },
+            "replies": [
+              {
+                "it": "Si, va bene.",
+                "translation": {
+                  "en": "Yes, okay / sounds good.",
+                  "ar": "نعم، حسناً / موافق."
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s4-i5",
+          "it": "Come stai? — Bene.",
+          "runs": [
+            {
+              "text": "Come stai?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "How are you? — Good / Well.",
+            "ar": "كيف حالك؟ — بخير / جيد."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "dialoguePair": {
+            "prompt": "Come stai?",
+            "promptTranslation": {
+              "en": "How are you?",
+              "ar": "كيف حالك؟"
+            },
+            "replies": [
+              {
+                "it": "Bene.",
+                "translation": {
+                  "en": "Good / Well.",
+                  "ar": "بخير / جيد."
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s4-i7",
+          "it": "Qualche domanda?",
+          "runs": [
+            {
+              "text": "Qualche domanda?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Any questions?",
+            "ar": "هل هناك أي سؤال؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s4-i8",
+          "it": "Adesso andiamo a vedere il manuale.",
+          "runs": [
+            {
+              "text": "Adesso andiamo a vedere il manuale."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Now let's go check the textbook.",
+            "ar": "الآن لنذهب لمراجعة الكتاب."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s4-i9",
+          "it": "(io) Ho due amici italiani.",
+          "runs": [
+            {
+              "text": "(io) Ho ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "due ami"
+            },
+            {
+              "text": "ci",
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": " italiani."
+            }
+          ],
+          "grammarTargets": [
+            "io) Ho",
+            "amici"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I have two Italian friends.",
+            "ar": "لديّ صديقان إيطاليان."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s4-i10",
+          "it": "La voce di Celin Dion è molto bella.",
+          "runs": [
+            {
+              "text": "La vo"
+            },
+            {
+              "text": "ce",
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": " di Celin Dion è molto bella."
+            }
+          ],
+          "grammarTargets": [
+            "voce"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Celine Dion's voice is very beautiful.",
+            "ar": "صوت سيلين ديون جميل جداً."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s4-i11",
+          "it": "Grazie! — Prego — Di niente — Di nulla",
+          "runs": [
+            {
+              "text": "Grazie! "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Thank you! — You're welcome / Go ahead — You're welcome / Don't mention it — You're welcome / It's nothing",
+            "ar": "شكراً! — عفواً / تفضل — على الرحب والسعة / لا شكر على واجب — عفواً / لا داعي للشكر"
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "dialoguePair": {
+            "prompt": "Grazie!",
+            "promptTranslation": {
+              "en": "Thank you!",
+              "ar": "شكراً!"
+            },
+            "replies": [
+              {
+                "it": "Prego",
+                "translation": {
+                  "en": "You're welcome / Go ahead",
+                  "ar": "عفواً / تفضل"
+                }
+              },
+              {
+                "it": "Di niente",
+                "translation": {
+                  "en": "You're welcome / Don't mention it",
+                  "ar": "على الرحب والسعة / لا شكر على واجب"
+                }
+              },
+              {
+                "it": "Di nulla",
+                "translation": {
+                  "en": "You're welcome / It's nothing",
+                  "ar": "عفواً / لا داعي للشكر"
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 6,
+      "title": "Chiedere",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s6-i0",
+          "it": "Chiedere",
+          "runs": [
+            {
+              "text": "Chiedere "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "To ask",
+            "ar": "يسأل / يطلب"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i1",
+          "it": "Dire",
+          "runs": [
+            {
+              "text": "Dire "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "To say / To tell",
+            "ar": "يقول"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i2",
+          "it": "Domanda vs risposta",
+          "runs": [
+            {
+              "text": "Domanda "
+            },
+            {
+              "text": "vs ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "risposta"
+            }
+          ],
+          "grammarTargets": [
+            "vs"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Question vs Answer",
+            "ar": "سؤال مقابل جواب"
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i3",
+          "it": "Richiesta",
+          "runs": [
+            {
+              "text": "Richiesta "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Request",
+            "ar": "طلب"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i4",
+          "it": "Posso avere più zucchero per favore.",
+          "runs": [
+            {
+              "text": "Posso avere più zucchero per favore."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Can I have more sugar, please?",
+            "ar": "هل يمكنني الحصول على مزيد من السكر من فضلك؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i5",
+          "it": "La macchina di Carlo è rossa.",
+          "runs": [
+            {
+              "text": "La mac"
+            },
+            {
+              "text": "c",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "h",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "ina di Carlo "
+            },
+            {
+              "text": "è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " rossa."
+            }
+          ],
+          "grammarTargets": [
+            "macchina"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Carlo's car is red.",
+            "ar": "سيارة كارلو حمراء."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i6",
+          "it": "Rosa è il colore preferito di Monica.",
+          "runs": [
+            {
+              "text": "Rosa "
+            },
+            {
+              "text": "è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " il colore preferito di Monica."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Pink is Monica's favorite color.",
+            "ar": "الوردي هو اللون المفضل لمونيكا."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i7",
+          "it": "(io) Parlo con Marco e Giulio.",
+          "runs": [
+            {
+              "text": "(io) Parlo con Marco "
+            },
+            {
+              "text": "e",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": " Giulio."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I am speaking with Marco and Giulio.",
+            "ar": "أتحدث مع ماركو وجوليو."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i8",
+          "it": "Yassir è gentile",
+          "runs": [
+            {
+              "text": "Yassir "
+            },
+            {
+              "text": "è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " gentile"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Yassir is kind.",
+            "ar": "ياسر لطيف."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s6-i9",
+          "it": "Tutti voi siete gentili.",
+          "runs": [
+            {
+              "text": "Tutti voi "
+            },
+            {
+              "text": "siete ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "gentili."
+            }
+          ],
+          "grammarTargets": [
+            "siete"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "All of you are kind.",
+            "ar": "جميعكم لطفاء."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 8,
+      "title": "i numeri da 0 fino a 10",
+      "kind": "numbers",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s8-seq-numbers",
+          "it": "I numeri da 0 a 10",
+          "runs": [
+            {
+              "text": "I numeri da 0 a 10"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Numbers from 0 to 10",
+            "ar": "الأرقام من 0 إلى 10"
+          },
+          "category": "number",
+          "isClientRelevant": false,
+          "sequenceItems": [
+            {
+              "it": "0 = Zero",
+              "translation": {
+                "en": "Zero (0)",
+                "ar": "صفر (0)"
+              }
+            },
+            {
+              "it": "1 = uno",
+              "translation": {
+                "en": "One (1)",
+                "ar": "واحد (1)"
+              }
+            },
+            {
+              "it": "2 = due",
+              "translation": {
+                "en": "Two (2)",
+                "ar": "اثنان (2)"
+              }
+            },
+            {
+              "it": "3 = tre",
+              "translation": {
+                "en": "Three (3)",
+                "ar": "ثلاثة (3)"
+              }
+            },
+            {
+              "it": "4 = quattro",
+              "translation": {
+                "en": "Four (4)",
+                "ar": "أربعة (4)"
+              }
+            },
+            {
+              "it": "5 = cinque",
+              "translation": {
+                "en": "Five (5)",
+                "ar": "خمسة (5)"
+              }
+            },
+            {
+              "it": "6 = sei",
+              "translation": {
+                "en": "Six (6)",
+                "ar": "ستة (6)"
+              }
+            },
+            {
+              "it": "7 = sette",
+              "translation": {
+                "en": "Seven (7)",
+                "ar": "سبعة (7)"
+              }
+            },
+            {
+              "it": "8 = otto",
+              "translation": {
+                "en": "Eight (8)",
+                "ar": "ثمانية (8)"
+              }
+            },
+            {
+              "it": "9 = nove",
+              "translation": {
+                "en": "Nine (9)",
+                "ar": "تسعة (9)"
+              }
+            },
+            {
+              "it": "10 = dieci",
+              "translation": {
+                "en": "Ten (10)",
+                "ar": "عشرة (10)"
+              }
+            }
+          ],
+          "slideNumber": 8,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 9,
+      "title": "Alfabeto italiano",
+      "kind": "alphabet",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s9-i1",
+          "it": "A= Albero, Amico/a",
+          "runs": [
+            {
+              "text": "A= Albero, Amico/a"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "A = Tree, Friend (m/f)",
+            "ar": "A = شجرة، صديق / صديقة"
+          },
+          "category": "alphabet",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "A",
+            "definition": "Albero, Amico/a",
+            "translation": {
+              "en": "A = Tree, Friend (m/f)",
+              "ar": "A = شجرة، صديق / صديقة"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i2",
+          "it": "B= Bambino/a, Ballo",
+          "runs": [
+            {
+              "text": "B= Bambino/a, Ballo"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "B = Child (boy/girl), Dance",
+            "ar": "B = طفل / طفلة، رقص"
+          },
+          "category": "alphabet",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "B",
+            "definition": "Bambino/a, Ballo",
+            "translation": {
+              "en": "B = Child (boy/girl), Dance",
+              "ar": "B = طفل / طفلة، رقص"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i3",
+          "it": "C (tch)= Ciao, Cioccolato, Cina, Cena",
+          "runs": [
+            {
+              "text": "C (tch)= "
+            },
+            {
+              "text": "C",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "ia",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "o, "
+            },
+            {
+              "text": "C",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "io",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "ccolato, "
+            },
+            {
+              "text": "Ci",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "na, "
+            },
+            {
+              "text": "Ce",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "na"
+            }
+          ],
+          "grammarTargets": [
+            "Ciao",
+            "Cioccolato",
+            "Cina",
+            "Cena"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "C (soft /ch/) = Hello, Chocolate, China, Dinner",
+            "ar": "C (تُنطق تش) = مرحباً، شوكولاتة، الصين، عشاء"
+          },
+          "category": "alphabet",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "C (tch)",
+            "definition": "Ciao, Cioccolato, Cina, Cena",
+            "translation": {
+              "en": "C (soft /ch/) = Hello, Chocolate, China, Dinner",
+              "ar": "C (تُنطق تش) = مرحباً، شوكولاتة، الصين، عشاء"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i4",
+          "it": "C (k) = Casa, Corso, Cucina, Chiaro, Cane",
+          "runs": [
+            {
+              "text": "C (k)   = Casa, Corso, Cucina, Chiaro, Cane"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "C (hard /k/) = House, Course, Kitchen, Clear, Dog",
+            "ar": "C (تُنطق كـ k) = منزل، دورة، مطبخ، واضح، كلب"
+          },
+          "category": "alphabet",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "vocabEntry": {
+            "term": "C (k)",
+            "definition": "Casa, Corso, Cucina, Chiaro, Cane",
+            "translation": {
+              "en": "C (hard /k/) = House, Course, Kitchen, Clear, Dog",
+              "ar": "C (تُنطق كـ k) = منزل، دورة، مطبخ، واضح، كلب"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i5",
+          "it": "D= Domani, Domanda, Direttore, Dottore/Dottoressa",
+          "runs": [
+            {
+              "text": "D= Domani, Domanda, Direttore, Dottore/Dottoressa"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "D = Tomorrow, Question, Director, Doctor (m/f)",
+            "ar": "D = غداً، سؤال، مدير، دكتور / دكتورة"
+          },
+          "category": "alphabet",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "vocabEntry": {
+            "term": "D",
+            "definition": "Domani, Domanda, Direttore, Dottore/Dottoressa",
+            "translation": {
+              "en": "D = Tomorrow, Question, Director, Doctor (m/f)",
+              "ar": "D = غداً، سؤال، مدير، دكتور / دكتورة"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i6",
+          "it": "E= Elefante, Erba",
+          "runs": [
+            {
+              "text": "E= Elefante, Erba"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "E = Elephant, Grass",
+            "ar": "E = فيل، عشب"
+          },
+          "category": "alphabet",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "E",
+            "definition": "Elefante, Erba",
+            "translation": {
+              "en": "E = Elephant, Grass",
+              "ar": "E = فيل، عشب"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i7",
+          "it": "F (effe)= Fratello, Figlio/a, Finestra, Francobollo, Fuoco",
+          "runs": [
+            {
+              "text": "F (effe)= Fratello, Fi"
+            },
+            {
+              "text": "gli",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "o/a, Finestra, Francobollo, Fuoco"
+            }
+          ],
+          "grammarTargets": [
+            "Figlio"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "F = Brother, Son/Daughter, Window, Stamp, Fire",
+            "ar": "F = أخ، ابن/ابنة، نافذة، طابع بريدي، نار"
+          },
+          "category": "alphabet",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "F (effe)",
+            "definition": "Fratello, Figlio/a, Finestra, Francobollo, Fuoco",
+            "translation": {
+              "en": "F = Brother, Son/Daughter, Window, Stamp, Fire",
+              "ar": "F = أخ، ابن/ابنة، نافذة، طابع بريدي، نار"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i8",
+          "it": "G (dj)= Gelato, Giro, Giallo, Giorno, Giusto",
+          "runs": [
+            {
+              "text": "G (dj)= "
+            },
+            {
+              "text": "Ge",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "lato, "
+            },
+            {
+              "text": "Gi",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "ro, "
+            },
+            {
+              "text": "G",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "ia",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "llo, "
+            },
+            {
+              "text": "G",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "io",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "rno, "
+            },
+            {
+              "text": "G",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "iu",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "sto"
+            }
+          ],
+          "grammarTargets": [
+            "Gelato",
+            "Giro",
+            "Giallo",
+            "Giorno",
+            "Giusto"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "G (soft /j/) = Ice cream, Tour, Yellow, Day, Right",
+            "ar": "G (تُنطق جـ) = مثلجات، جولة، أصفر، يوم، صحيح"
+          },
+          "category": "alphabet",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "G (dj)",
+            "definition": "Gelato, Giro, Giallo, Giorno, Giusto",
+            "translation": {
+              "en": "G (soft /j/) = Ice cream, Tour, Yellow, Day, Right",
+              "ar": "G (تُنطق جـ) = مثلجات، جولة، أصفر، يوم، صحيح"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s9-i9",
+          "it": "G (gh)= Gatto, Gomma, Gonna, Ghiaccio, Gusto",
+          "runs": [
+            {
+              "text": "G (gh)= Gatto, Gomma, Gonna, Ghiaccio, Gusto"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "G (hard /g/) = Cat, Eraser/Rubber, Skirt, Ice, Taste",
+            "ar": "G (تُنطق ق/ج مصرية) = قط، مطاط، تنورة، ثلج، طعم"
+          },
+          "category": "alphabet",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "G (gh)",
+            "definition": "Gatto, Gomma, Gonna, Ghiaccio, Gusto",
+            "translation": {
+              "en": "G (hard /g/) = Cat, Eraser/Rubber, Skirt, Ice, Taste",
+              "ar": "G (تُنطق ق/ج مصرية) = قط، مطاط، تنورة، ثلج، طعم"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 10,
+      "title": "H (acca)= ho, hai, ha, hanno",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s10-i0",
+          "it": "H (acca)= ho, hai, ha, hanno",
+          "runs": [
+            {
+              "text": "H (acca)= ho, hai, ha, hanno"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "H (silent acca) = I have, you have, he/she has, they have",
+            "ar": "H (صامتة) = لديّ، لديك، لديه، لديهم"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "H (acca)",
+            "definition": "ho, hai, ha, hanno",
+            "translation": {
+              "en": "H (silent acca) = I have, you have, he/she has, they have",
+              "ar": "H (صامتة) = لديّ، لديك، لديه، لديهم"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i1",
+          "it": "I = isola, insegnante, importante",
+          "runs": [
+            {
+              "text": "I = isola, insegnante, important"
+            },
+            {
+              "text": "e",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "importante"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I = island, teacher, important",
+            "ar": "I = جزيرة، معلم، مهم"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "I",
+            "definition": "isola, insegnante, importante",
+            "translation": {
+              "en": "I = island, teacher, important",
+              "ar": "I = جزيرة، معلم، مهم"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i2",
+          "it": "J (i lunga)",
+          "runs": [
+            {
+              "text": "J (i lunga) ",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "J (long i)",
+            "ar": "J (حرف الجاي)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i3",
+          "it": "K (cappa)",
+          "runs": [
+            {
+              "text": "K (cappa)",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "K (kappa)",
+            "ar": "K (حرف الكابا)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i4",
+          "it": "L (elle) = Luna, Lampada, Luce, Limone",
+          "runs": [
+            {
+              "text": "L (elle) = Luna, Lampada, Luce, Limone"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "L = Moon, Lamp, Light, Lemon",
+            "ar": "L = قمر، مصباح، ضوء، ليمون"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "L (elle)",
+            "definition": "Luna, Lampada, Luce, Limone",
+            "translation": {
+              "en": "L = Moon, Lamp, Light, Lemon",
+              "ar": "L = قمر، مصباح، ضوء، ليمون"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i5",
+          "it": "M (emme) = Madre, Mano, Macchina, Merenda",
+          "runs": [
+            {
+              "text": "M (emme) = Madre, Mano, Macchina, Merenda"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "M = Mother, Hand, Car, Snack",
+            "ar": "M = أم، يد، سيارة، وجبة خفيفة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "M (emme)",
+            "definition": "Madre, Mano, Macchina, Merenda",
+            "translation": {
+              "en": "M = Mother, Hand, Car, Snack",
+              "ar": "M = أم، يد، سيارة، وجبة خفيفة"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i6",
+          "it": "N (enne)= Naso, Nero, Neve, Nave",
+          "runs": [
+            {
+              "text": "N (enne)= Naso, Nero, Neve, Nave"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "N = Nose, Black, Snow, Ship",
+            "ar": "N = أنف، أسود، ثلج، سفينة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "N (enne)",
+            "definition": "Naso, Nero, Neve, Nave",
+            "translation": {
+              "en": "N = Nose, Black, Snow, Ship",
+              "ar": "N = أنف، أسود، ثلج، سفينة"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i7",
+          "it": "O = Opera, Oro, Orologio, Ospedale",
+          "runs": [
+            {
+              "text": "O = Opera, Oro, Orologio, Ospedale"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "O = Opera, Gold, Watch/Clock, Hospital",
+            "ar": "O = أوبرا، ذهب، ساعة، مستشفى"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "O",
+            "definition": "Opera, Oro, Orologio, Ospedale",
+            "translation": {
+              "en": "O = Opera, Gold, Watch/Clock, Hospital",
+              "ar": "O = أوبرا، ذهب، ساعة، مستشفى"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i8",
+          "it": "P (pi) = Padre, Pensiero, Piccolo, Porta, Preghiera",
+          "runs": [
+            {
+              "text": "P (pi) = Padre, Pensiero, Piccolo, Porta, Preghiera"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "P = Father, Thought, Small, Door, Prayer",
+            "ar": "P = أب، فكرة، صغير، باب، صلاة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "P (pi)",
+            "definition": "Padre, Pensiero, Piccolo, Porta, Preghiera",
+            "translation": {
+              "en": "P = Father, Thought, Small, Door, Prayer",
+              "ar": "P = أب، فكرة، صغير، باب، صلاة"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s10-i9",
+          "it": "Q (qu)= Quaderno, Quattro, Questo/a, Questi/e",
+          "runs": [
+            {
+              "text": "Q (qu)= Q"
+            },
+            {
+              "text": "ua",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "derno,  Q"
+            },
+            {
+              "text": "ua",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "ttro, Q"
+            },
+            {
+              "text": "ue",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "sto/a, Q"
+            },
+            {
+              "text": "ue",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "sti/e"
+            }
+          ],
+          "grammarTargets": [
+            "Quaderno",
+            "Quattro",
+            "Questo",
+            "Questi"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Q = Notebook, Four, This (m/f), These (m/f)",
+            "ar": "Q = دفتر، أربعة، هذا/هذه، هؤلاء"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Q (qu)",
+            "definition": "Quaderno, Quattro, Questo/a, Questi/e",
+            "translation": {
+              "en": "Q = Notebook, Four, This (m/f), These (m/f)",
+              "ar": "Q = دفتر، أربعة، هذا/هذه، هؤلاء"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 11,
+      "title": "R (erre) = Risposta, Ragazzo/a, Rabbia",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-2-g9-s11-i0",
+          "it": "R (erre) = Risposta, Ragazzo/a, Rabbia",
+          "runs": [
+            {
+              "text": "R (erre) = Risposta, Ragazzo/a, Rabbia"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "R = Answer, Boy/Girl, Anger",
+            "ar": "R = جواب، شاب/شابة، غضب"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "R (erre)",
+            "definition": "Risposta, Ragazzo/a, Rabbia",
+            "translation": {
+              "en": "R = Answer, Boy/Girl, Anger",
+              "ar": "R = جواب، شاب/شابة، غضب"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i1",
+          "it": "S (esse) = Sole, Studente, Salute, Scuola",
+          "runs": [
+            {
+              "text": "S (esse) = Sole, Studente, Salute, Scuola"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "S = Sun, Student, Health, School",
+            "ar": "S = شمس، طالب، صحة، مدرسة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "S (esse)",
+            "definition": "Sole, Studente, Salute, Scuola",
+            "translation": {
+              "en": "S = Sun, Student, Health, School",
+              "ar": "S = شمس، طالب، صحة، مدرسة"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i2",
+          "it": "T (ti)= Terra, Tavolo, Treno, Terrazza",
+          "runs": [
+            {
+              "text": "T (ti)= Terra, Tavolo, Treno, Terrazza"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "T = Earth, Table, Train, Terrace",
+            "ar": "T = أرض، طاولة، قطار، شرفة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "T (ti)",
+            "definition": "Terra, Tavolo, Treno, Terrazza",
+            "translation": {
+              "en": "T = Earth, Table, Train, Terrace",
+              "ar": "T = أرض، طاولة، قطار، شرفة"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i3",
+          "it": "U = Uomo, Uovo, Uva",
+          "runs": [
+            {
+              "text": "U = "
+            },
+            {
+              "text": "Uo",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "mo, "
+            },
+            {
+              "text": "Uo",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "vo, Uva"
+            }
+          ],
+          "grammarTargets": [
+            "Uomo",
+            "Uovo"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "U = Man, Egg, Grape",
+            "ar": "U = رجل، بيضة، عنب"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "U",
+            "definition": "Uomo, Uovo, Uva",
+            "translation": {
+              "en": "U = Man, Egg, Grape",
+              "ar": "U = رجل، بيضة، عنب"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i4",
+          "it": "V (vi, vu) = Viso, il Visto, Visione, Vaso, Verità,",
+          "runs": [
+            {
+              "text": "V (vi, vu)  = Viso, il Visto, Visione, Vaso, Verità, "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "V = Face, Visa, Vision, Vase, Truth",
+            "ar": "V = وجه، تأشيرة، رؤية، مزهرية، حقيقة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "V (vi, vu)",
+            "definition": "Viso, il Visto, Visione, Vaso, Verità,",
+            "translation": {
+              "en": "V = Face, Visa, Vision, Vase, Truth",
+              "ar": "V = وجه، تأشيرة، رؤية، مزهرية، حقيقة"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i5",
+          "it": "W (vi doppia/ vu doppia)",
+          "runs": [
+            {
+              "text": "W (vi doppia/ vu doppia)",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "W (double v)",
+            "ar": "W (في مزدوجة)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "W (vi doppia",
+            "definition": "W (vi doppia/ vu doppia)",
+            "alternatives": [
+              "W (vi doppia",
+              "vu doppia)"
+            ],
+            "translation": {
+              "en": "W (double v)",
+              "ar": "W (في مزدوجة)"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i6",
+          "it": "X",
+          "runs": [
+            {
+              "text": "X ",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "X (ics)",
+            "ar": "X (إكس)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i7",
+          "it": "Y ( ipsilon, i greca)",
+          "runs": [
+            {
+              "text": "Y ( ipsilon, i greca)",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Y (upsilon / Greek i)",
+            "ar": "Y (إبسيلون / الياء اليونانية)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        },
+        {
+          "id": "lezione-2-g9-s11-i8",
+          "it": "Z (dzeta) = Zebra, Zio/a, Zoo, Stazione, Pizza",
+          "runs": [
+            {
+              "text": "Z (dzeta) = Zebra, Zio/a, Zoo, Stazione, Pizza "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Z = Zebra, Uncle/Aunt, Zoo, Station, Pizza",
+            "ar": "Z = حمار وحشي، عم/عمة، حديقة حيوان، محطة، بيتزا"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Z (dzeta)",
+            "definition": "Zebra, Zio/a, Zoo, Stazione, Pizza",
+            "translation": {
+              "en": "Z = Zebra, Uncle/Aunt, Zoo, Station, Pizza",
+              "ar": "Z = حمار وحشي، عم/عمة، حديقة حيوان، محطة، بيتزا"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezione-2-g9"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "lezione-2-g9-s2-i0",
+      "it": "Ho una domanda? — Prego!",
+      "runs": [
+        {
+          "text": "Ho",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " una "
+        },
+        {
+          "text": "domanda?",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "Ho",
+        "domanda"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I have a question. — You're welcome! / Please go ahead!",
+        "ar": "لديّ سؤال. — عفواً! / تفضل!"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ho una domanda?",
+        "promptTranslation": {
+          "en": "I have a question.",
+          "ar": "لديّ سؤال."
+        },
+        "replies": [
+          {
+            "it": "Prego!",
+            "translation": {
+              "en": "You're welcome! / Please go ahead!",
+              "ar": "عفواً! / تفضل!"
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i2",
+      "it": "Grazie Achraf! — Prego Soufiane!",
+      "runs": [
+        {
+          "text": "Grazie Achraf!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you, Achraf! — You're welcome, Soufiane!",
+        "ar": "شكراً لك يا أشرف! — عفواً يا سفيان!"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Grazie Achraf!",
+        "promptTranslation": {
+          "en": "Thank you, Achraf!",
+          "ar": "شكراً لك يا أشرف!"
+        },
+        "replies": [
+          {
+            "it": "Prego Soufiane!",
+            "translation": {
+              "en": "You're welcome, Soufiane!",
+              "ar": "عفواً يا سفيان!"
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i4",
+      "it": "Souhail, andiamo a bere un caffè. Va bene? — No, non va bene. Ho molto lavoro.",
+      "runs": [
+        {
+          "text": "Souhail, andiamo a bere un caffè. Va bene?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, let's go have a coffee. Okay? — No, it's not okay. I have a lot of work.",
+        "ar": "سهيل، لنذهب لشرب القهوة. حسناً؟ — لا، غير مناسب. لديّ الكثير من العمل."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "dialoguePair": {
+        "prompt": "Souhail, andiamo a bere un caffè. Va bene?",
+        "promptTranslation": {
+          "en": "Souhail, let's go have a coffee. Okay?",
+          "ar": "سهيل، لنذهب لشرب القهوة. حسناً؟"
+        },
+        "replies": [
+          {
+            "it": "No, non va bene. Ho molto lavoro.",
+            "translation": {
+              "en": "No, it's not okay. I have a lot of work.",
+              "ar": "لا، غير مناسب. لديّ الكثير من العمل."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i6",
+      "it": "Scusa il disturbo Souhail. — No, va bene.",
+      "runs": [
+        {
+          "text": "Scusa il disturbo Souhail."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Sorry for the bother, Souhail. — No, it's fine.",
+        "ar": "آسف على الإزعاج يا سهيل. — لا، لا بأس."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Scusa il disturbo Souhail.",
+        "promptTranslation": {
+          "en": "Sorry for the bother, Souhail.",
+          "ar": "آسف على الإزعاج يا سهيل."
+        },
+        "replies": [
+          {
+            "it": "No, va bene.",
+            "translation": {
+              "en": "No, it's fine.",
+              "ar": "لا، لا بأس."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i8",
+      "it": "Sbagliando si impara…",
+      "runs": [
+        {
+          "text": "Sbagliando si impara…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "We learn from our mistakes...",
+        "ar": "من الأخطاء يتعلم المرء..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i9",
+      "it": "Sbagliare",
+      "runs": [
+        {
+          "text": "Sbagliare "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "To make a mistake",
+        "ar": "يُخطئ"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s3-i0",
+      "it": "È una cosa che non possiamo nascondere.",
+      "runs": [
+        {
+          "text": "È una cosa che non possiamo nascondere."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is something we cannot hide.",
+        "ar": "إنه شيء لا يمكننا إخفاؤه."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s3-i1",
+      "it": "Marco suona piano il piano al terzo piano.",
+      "runs": [
+        {
+          "text": "Marco suona piano il piano al terzo piano."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Marco plays the piano softly on the third floor.",
+        "ar": "يعزف ماركو البيانو بهدوء في الطابق الثالث."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s3-i2",
+      "it": "Fare qualcosa piano.",
+      "runs": [
+        {
+          "text": "Fare qualcosa piano."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "To do something slowly / quietly.",
+        "ar": "فعل شيء ببطء / بهدوء."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s3-i3",
+      "it": "Gentile = simpatico vs antipatico",
+      "runs": [
+        {
+          "text": "Gentile = simpatico "
+        },
+        {
+          "text": "vs",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " antipatico "
+        }
+      ],
+      "grammarTargets": [
+        "vs"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Kind = nice/likeable vs unpleasant",
+        "ar": "لطيف = ودود مقابل غير لطيف"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Gentile",
+        "definition": "simpatico vs antipatico",
+        "translation": {
+          "en": "Kind = nice/likeable vs unpleasant",
+          "ar": "لطيف = ودود مقابل غير لطيف"
+        }
+      },
+      "slideNumber": 3,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s3-i4",
+      "it": "Amici",
+      "runs": [
+        {
+          "text": "Amici "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Friends (masculine plural)",
+        "ar": "أصدقاء"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s3-i5",
+      "it": "Amiche",
+      "runs": [
+        {
+          "text": "Amiche "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Friends (feminine plural)",
+        "ar": "صديقات"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i0",
+      "it": "È chiaro? — Si, è chiaro. — No, non è chiaro.",
+      "runs": [
+        {
+          "text": "È "
+        },
+        {
+          "text": "ch",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "iaro?"
+        }
+      ],
+      "grammarTargets": [
+        "chiaro"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Is it clear? — Yes, it is clear. — No, it is not clear.",
+        "ar": "هل هذا واضح؟ — نعم، واضح. — لا، ليس واضحاً."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "È chiaro?",
+        "promptTranslation": {
+          "en": "Is it clear?",
+          "ar": "هل هذا واضح؟"
+        },
+        "replies": [
+          {
+            "it": "Si, è chiaro.",
+            "translation": {
+              "en": "Yes, it is clear.",
+              "ar": "نعم، واضح."
+            }
+          },
+          {
+            "it": "No, non è chiaro.",
+            "translation": {
+              "en": "No, it is not clear.",
+              "ar": "لا، ليس واضحاً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i3",
+      "it": "Va bene? — Si, va bene.",
+      "runs": [
+        {
+          "text": "Va bene?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Is that okay? / Alright? — Yes, okay / sounds good.",
+        "ar": "حسناً؟ / هل هذا مناسب؟ — نعم، حسناً / موافق."
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Va bene?",
+        "promptTranslation": {
+          "en": "Is that okay? / Alright?",
+          "ar": "حسناً؟ / هل هذا مناسب؟"
+        },
+        "replies": [
+          {
+            "it": "Si, va bene.",
+            "translation": {
+              "en": "Yes, okay / sounds good.",
+              "ar": "نعم، حسناً / موافق."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i5",
+      "it": "Come stai? — Bene.",
+      "runs": [
+        {
+          "text": "Come stai?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you? — Good / Well.",
+        "ar": "كيف حالك؟ — بخير / جيد."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Come stai?",
+        "promptTranslation": {
+          "en": "How are you?",
+          "ar": "كيف حالك؟"
+        },
+        "replies": [
+          {
+            "it": "Bene.",
+            "translation": {
+              "en": "Good / Well.",
+              "ar": "بخير / جيد."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i7",
+      "it": "Qualche domanda?",
+      "runs": [
+        {
+          "text": "Qualche domanda?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Any questions?",
+        "ar": "هل هناك أي سؤال؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i8",
+      "it": "Adesso andiamo a vedere il manuale.",
+      "runs": [
+        {
+          "text": "Adesso andiamo a vedere il manuale."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Now let's go check the textbook.",
+        "ar": "الآن لنذهب لمراجعة الكتاب."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i9",
+      "it": "(io) Ho due amici italiani.",
+      "runs": [
+        {
+          "text": "(io) Ho ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "due ami"
+        },
+        {
+          "text": "ci",
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": " italiani."
+        }
+      ],
+      "grammarTargets": [
+        "io) Ho",
+        "amici"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I have two Italian friends.",
+        "ar": "لديّ صديقان إيطاليان."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i10",
+      "it": "La voce di Celin Dion è molto bella.",
+      "runs": [
+        {
+          "text": "La vo"
+        },
+        {
+          "text": "ce",
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": " di Celin Dion è molto bella."
+        }
+      ],
+      "grammarTargets": [
+        "voce"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Celine Dion's voice is very beautiful.",
+        "ar": "صوت سيلين ديون جميل جداً."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i11",
+      "it": "Grazie! — Prego — Di niente — Di nulla",
+      "runs": [
+        {
+          "text": "Grazie! "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you! — You're welcome / Go ahead — You're welcome / Don't mention it — You're welcome / It's nothing",
+        "ar": "شكراً! — عفواً / تفضل — على الرحب والسعة / لا شكر على واجب — عفواً / لا داعي للشكر"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Grazie!",
+        "promptTranslation": {
+          "en": "Thank you!",
+          "ar": "شكراً!"
+        },
+        "replies": [
+          {
+            "it": "Prego",
+            "translation": {
+              "en": "You're welcome / Go ahead",
+              "ar": "عفواً / تفضل"
+            }
+          },
+          {
+            "it": "Di niente",
+            "translation": {
+              "en": "You're welcome / Don't mention it",
+              "ar": "على الرحب والسعة / لا شكر على واجب"
+            }
+          },
+          {
+            "it": "Di nulla",
+            "translation": {
+              "en": "You're welcome / It's nothing",
+              "ar": "عفواً / لا داعي للشكر"
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i0",
+      "it": "Chiedere",
+      "runs": [
+        {
+          "text": "Chiedere "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "To ask",
+        "ar": "يسأل / يطلب"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i1",
+      "it": "Dire",
+      "runs": [
+        {
+          "text": "Dire "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "To say / To tell",
+        "ar": "يقول"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i2",
+      "it": "Domanda vs risposta",
+      "runs": [
+        {
+          "text": "Domanda "
+        },
+        {
+          "text": "vs ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "risposta"
+        }
+      ],
+      "grammarTargets": [
+        "vs"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Question vs Answer",
+        "ar": "سؤال مقابل جواب"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i3",
+      "it": "Richiesta",
+      "runs": [
+        {
+          "text": "Richiesta "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Request",
+        "ar": "طلب"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i4",
+      "it": "Posso avere più zucchero per favore.",
+      "runs": [
+        {
+          "text": "Posso avere più zucchero per favore."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Can I have more sugar, please?",
+        "ar": "هل يمكنني الحصول على مزيد من السكر من فضلك؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i5",
+      "it": "La macchina di Carlo è rossa.",
+      "runs": [
+        {
+          "text": "La mac"
+        },
+        {
+          "text": "c",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "h",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "ina di Carlo "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " rossa."
+        }
+      ],
+      "grammarTargets": [
+        "macchina"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Carlo's car is red.",
+        "ar": "سيارة كارلو حمراء."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i6",
+      "it": "Rosa è il colore preferito di Monica.",
+      "runs": [
+        {
+          "text": "Rosa "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " il colore preferito di Monica."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Pink is Monica's favorite color.",
+        "ar": "الوردي هو اللون المفضل لمونيكا."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i7",
+      "it": "(io) Parlo con Marco e Giulio.",
+      "runs": [
+        {
+          "text": "(io) Parlo con Marco "
+        },
+        {
+          "text": "e",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": " Giulio."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I am speaking with Marco and Giulio.",
+        "ar": "أتحدث مع ماركو وجوليو."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i8",
+      "it": "Yassir è gentile",
+      "runs": [
+        {
+          "text": "Yassir "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " gentile"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yassir is kind.",
+        "ar": "ياسر لطيف."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s6-i9",
+      "it": "Tutti voi siete gentili.",
+      "runs": [
+        {
+          "text": "Tutti voi "
+        },
+        {
+          "text": "siete ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "gentili."
+        }
+      ],
+      "grammarTargets": [
+        "siete"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "All of you are kind.",
+        "ar": "جميعكم لطفاء."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s8-seq-numbers",
+      "it": "I numeri da 0 a 10",
+      "runs": [
+        {
+          "text": "I numeri da 0 a 10"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Numbers from 0 to 10",
+        "ar": "الأرقام من 0 إلى 10"
+      },
+      "category": "number",
+      "isClientRelevant": false,
+      "sequenceItems": [
+        {
+          "it": "0 = Zero",
+          "translation": {
+            "en": "Zero (0)",
+            "ar": "صفر (0)"
+          }
+        },
+        {
+          "it": "1 = uno",
+          "translation": {
+            "en": "One (1)",
+            "ar": "واحد (1)"
+          }
+        },
+        {
+          "it": "2 = due",
+          "translation": {
+            "en": "Two (2)",
+            "ar": "اثنان (2)"
+          }
+        },
+        {
+          "it": "3 = tre",
+          "translation": {
+            "en": "Three (3)",
+            "ar": "ثلاثة (3)"
+          }
+        },
+        {
+          "it": "4 = quattro",
+          "translation": {
+            "en": "Four (4)",
+            "ar": "أربعة (4)"
+          }
+        },
+        {
+          "it": "5 = cinque",
+          "translation": {
+            "en": "Five (5)",
+            "ar": "خمسة (5)"
+          }
+        },
+        {
+          "it": "6 = sei",
+          "translation": {
+            "en": "Six (6)",
+            "ar": "ستة (6)"
+          }
+        },
+        {
+          "it": "7 = sette",
+          "translation": {
+            "en": "Seven (7)",
+            "ar": "سبعة (7)"
+          }
+        },
+        {
+          "it": "8 = otto",
+          "translation": {
+            "en": "Eight (8)",
+            "ar": "ثمانية (8)"
+          }
+        },
+        {
+          "it": "9 = nove",
+          "translation": {
+            "en": "Nine (9)",
+            "ar": "تسعة (9)"
+          }
+        },
+        {
+          "it": "10 = dieci",
+          "translation": {
+            "en": "Ten (10)",
+            "ar": "عشرة (10)"
+          }
+        }
+      ],
+      "slideNumber": 8,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i1",
+      "it": "A= Albero, Amico/a",
+      "runs": [
+        {
+          "text": "A= Albero, Amico/a"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "A = Tree, Friend (m/f)",
+        "ar": "A = شجرة، صديق / صديقة"
+      },
+      "category": "alphabet",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "A",
+        "definition": "Albero, Amico/a",
+        "translation": {
+          "en": "A = Tree, Friend (m/f)",
+          "ar": "A = شجرة، صديق / صديقة"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i2",
+      "it": "B= Bambino/a, Ballo",
+      "runs": [
+        {
+          "text": "B= Bambino/a, Ballo"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "B = Child (boy/girl), Dance",
+        "ar": "B = طفل / طفلة، رقص"
+      },
+      "category": "alphabet",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "B",
+        "definition": "Bambino/a, Ballo",
+        "translation": {
+          "en": "B = Child (boy/girl), Dance",
+          "ar": "B = طفل / طفلة، رقص"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i3",
+      "it": "C (tch)= Ciao, Cioccolato, Cina, Cena",
+      "runs": [
+        {
+          "text": "C (tch)= "
+        },
+        {
+          "text": "C",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "ia",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "o, "
+        },
+        {
+          "text": "C",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "io",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "ccolato, "
+        },
+        {
+          "text": "Ci",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "na, "
+        },
+        {
+          "text": "Ce",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "na"
+        }
+      ],
+      "grammarTargets": [
+        "Ciao",
+        "Cioccolato",
+        "Cina",
+        "Cena"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "C (soft /ch/) = Hello, Chocolate, China, Dinner",
+        "ar": "C (تُنطق تش) = مرحباً، شوكولاتة، الصين، عشاء"
+      },
+      "category": "alphabet",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "C (tch)",
+        "definition": "Ciao, Cioccolato, Cina, Cena",
+        "translation": {
+          "en": "C (soft /ch/) = Hello, Chocolate, China, Dinner",
+          "ar": "C (تُنطق تش) = مرحباً، شوكولاتة، الصين، عشاء"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i4",
+      "it": "C (k) = Casa, Corso, Cucina, Chiaro, Cane",
+      "runs": [
+        {
+          "text": "C (k)   = Casa, Corso, Cucina, Chiaro, Cane"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "C (hard /k/) = House, Course, Kitchen, Clear, Dog",
+        "ar": "C (تُنطق كـ k) = منزل، دورة، مطبخ، واضح، كلب"
+      },
+      "category": "alphabet",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "C (k)",
+        "definition": "Casa, Corso, Cucina, Chiaro, Cane",
+        "translation": {
+          "en": "C (hard /k/) = House, Course, Kitchen, Clear, Dog",
+          "ar": "C (تُنطق كـ k) = منزل، دورة، مطبخ، واضح، كلب"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i5",
+      "it": "D= Domani, Domanda, Direttore, Dottore/Dottoressa",
+      "runs": [
+        {
+          "text": "D= Domani, Domanda, Direttore, Dottore/Dottoressa"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "D = Tomorrow, Question, Director, Doctor (m/f)",
+        "ar": "D = غداً، سؤال، مدير، دكتور / دكتورة"
+      },
+      "category": "alphabet",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "D",
+        "definition": "Domani, Domanda, Direttore, Dottore/Dottoressa",
+        "translation": {
+          "en": "D = Tomorrow, Question, Director, Doctor (m/f)",
+          "ar": "D = غداً، سؤال، مدير، دكتور / دكتورة"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i6",
+      "it": "E= Elefante, Erba",
+      "runs": [
+        {
+          "text": "E= Elefante, Erba"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "E = Elephant, Grass",
+        "ar": "E = فيل، عشب"
+      },
+      "category": "alphabet",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "E",
+        "definition": "Elefante, Erba",
+        "translation": {
+          "en": "E = Elephant, Grass",
+          "ar": "E = فيل، عشب"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i7",
+      "it": "F (effe)= Fratello, Figlio/a, Finestra, Francobollo, Fuoco",
+      "runs": [
+        {
+          "text": "F (effe)= Fratello, Fi"
+        },
+        {
+          "text": "gli",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "o/a, Finestra, Francobollo, Fuoco"
+        }
+      ],
+      "grammarTargets": [
+        "Figlio"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "F = Brother, Son/Daughter, Window, Stamp, Fire",
+        "ar": "F = أخ، ابن/ابنة، نافذة، طابع بريدي، نار"
+      },
+      "category": "alphabet",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "F (effe)",
+        "definition": "Fratello, Figlio/a, Finestra, Francobollo, Fuoco",
+        "translation": {
+          "en": "F = Brother, Son/Daughter, Window, Stamp, Fire",
+          "ar": "F = أخ، ابن/ابنة، نافذة، طابع بريدي، نار"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i8",
+      "it": "G (dj)= Gelato, Giro, Giallo, Giorno, Giusto",
+      "runs": [
+        {
+          "text": "G (dj)= "
+        },
+        {
+          "text": "Ge",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "lato, "
+        },
+        {
+          "text": "Gi",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "ro, "
+        },
+        {
+          "text": "G",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "ia",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "llo, "
+        },
+        {
+          "text": "G",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "io",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "rno, "
+        },
+        {
+          "text": "G",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "iu",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "sto"
+        }
+      ],
+      "grammarTargets": [
+        "Gelato",
+        "Giro",
+        "Giallo",
+        "Giorno",
+        "Giusto"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "G (soft /j/) = Ice cream, Tour, Yellow, Day, Right",
+        "ar": "G (تُنطق جـ) = مثلجات، جولة، أصفر، يوم، صحيح"
+      },
+      "category": "alphabet",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "G (dj)",
+        "definition": "Gelato, Giro, Giallo, Giorno, Giusto",
+        "translation": {
+          "en": "G (soft /j/) = Ice cream, Tour, Yellow, Day, Right",
+          "ar": "G (تُنطق جـ) = مثلجات، جولة، أصفر، يوم، صحيح"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s9-i9",
+      "it": "G (gh)= Gatto, Gomma, Gonna, Ghiaccio, Gusto",
+      "runs": [
+        {
+          "text": "G (gh)= Gatto, Gomma, Gonna, Ghiaccio, Gusto"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "G (hard /g/) = Cat, Eraser/Rubber, Skirt, Ice, Taste",
+        "ar": "G (تُنطق ق/ج مصرية) = قط، مطاط، تنورة، ثلج، طعم"
+      },
+      "category": "alphabet",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "G (gh)",
+        "definition": "Gatto, Gomma, Gonna, Ghiaccio, Gusto",
+        "translation": {
+          "en": "G (hard /g/) = Cat, Eraser/Rubber, Skirt, Ice, Taste",
+          "ar": "G (تُنطق ق/ج مصرية) = قط، مطاط، تنورة، ثلج، طعم"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i0",
+      "it": "H (acca)= ho, hai, ha, hanno",
+      "runs": [
+        {
+          "text": "H (acca)= ho, hai, ha, hanno"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "H (silent acca) = I have, you have, he/she has, they have",
+        "ar": "H (صامتة) = لديّ، لديك، لديه، لديهم"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "H (acca)",
+        "definition": "ho, hai, ha, hanno",
+        "translation": {
+          "en": "H (silent acca) = I have, you have, he/she has, they have",
+          "ar": "H (صامتة) = لديّ، لديك، لديه، لديهم"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i1",
+      "it": "I = isola, insegnante, importante",
+      "runs": [
+        {
+          "text": "I = isola, insegnante, important"
+        },
+        {
+          "text": "e",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "importante"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I = island, teacher, important",
+        "ar": "I = جزيرة، معلم، مهم"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "I",
+        "definition": "isola, insegnante, importante",
+        "translation": {
+          "en": "I = island, teacher, important",
+          "ar": "I = جزيرة، معلم، مهم"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i2",
+      "it": "J (i lunga)",
+      "runs": [
+        {
+          "text": "J (i lunga) ",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "J (long i)",
+        "ar": "J (حرف الجاي)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i3",
+      "it": "K (cappa)",
+      "runs": [
+        {
+          "text": "K (cappa)",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "K (kappa)",
+        "ar": "K (حرف الكابا)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i4",
+      "it": "L (elle) = Luna, Lampada, Luce, Limone",
+      "runs": [
+        {
+          "text": "L (elle) = Luna, Lampada, Luce, Limone"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "L = Moon, Lamp, Light, Lemon",
+        "ar": "L = قمر، مصباح، ضوء، ليمون"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "L (elle)",
+        "definition": "Luna, Lampada, Luce, Limone",
+        "translation": {
+          "en": "L = Moon, Lamp, Light, Lemon",
+          "ar": "L = قمر، مصباح، ضوء، ليمون"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i5",
+      "it": "M (emme) = Madre, Mano, Macchina, Merenda",
+      "runs": [
+        {
+          "text": "M (emme) = Madre, Mano, Macchina, Merenda"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "M = Mother, Hand, Car, Snack",
+        "ar": "M = أم، يد، سيارة، وجبة خفيفة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "M (emme)",
+        "definition": "Madre, Mano, Macchina, Merenda",
+        "translation": {
+          "en": "M = Mother, Hand, Car, Snack",
+          "ar": "M = أم، يد، سيارة، وجبة خفيفة"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i6",
+      "it": "N (enne)= Naso, Nero, Neve, Nave",
+      "runs": [
+        {
+          "text": "N (enne)= Naso, Nero, Neve, Nave"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "N = Nose, Black, Snow, Ship",
+        "ar": "N = أنف، أسود، ثلج، سفينة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "N (enne)",
+        "definition": "Naso, Nero, Neve, Nave",
+        "translation": {
+          "en": "N = Nose, Black, Snow, Ship",
+          "ar": "N = أنف، أسود، ثلج، سفينة"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i7",
+      "it": "O = Opera, Oro, Orologio, Ospedale",
+      "runs": [
+        {
+          "text": "O = Opera, Oro, Orologio, Ospedale"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "O = Opera, Gold, Watch/Clock, Hospital",
+        "ar": "O = أوبرا، ذهب، ساعة، مستشفى"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "O",
+        "definition": "Opera, Oro, Orologio, Ospedale",
+        "translation": {
+          "en": "O = Opera, Gold, Watch/Clock, Hospital",
+          "ar": "O = أوبرا، ذهب، ساعة، مستشفى"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i8",
+      "it": "P (pi) = Padre, Pensiero, Piccolo, Porta, Preghiera",
+      "runs": [
+        {
+          "text": "P (pi) = Padre, Pensiero, Piccolo, Porta, Preghiera"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "P = Father, Thought, Small, Door, Prayer",
+        "ar": "P = أب، فكرة، صغير، باب، صلاة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "P (pi)",
+        "definition": "Padre, Pensiero, Piccolo, Porta, Preghiera",
+        "translation": {
+          "en": "P = Father, Thought, Small, Door, Prayer",
+          "ar": "P = أب، فكرة، صغير، باب، صلاة"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s10-i9",
+      "it": "Q (qu)= Quaderno, Quattro, Questo/a, Questi/e",
+      "runs": [
+        {
+          "text": "Q (qu)= Q"
+        },
+        {
+          "text": "ua",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "derno,  Q"
+        },
+        {
+          "text": "ua",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "ttro, Q"
+        },
+        {
+          "text": "ue",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "sto/a, Q"
+        },
+        {
+          "text": "ue",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "sti/e"
+        }
+      ],
+      "grammarTargets": [
+        "Quaderno",
+        "Quattro",
+        "Questo",
+        "Questi"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Q = Notebook, Four, This (m/f), These (m/f)",
+        "ar": "Q = دفتر، أربعة، هذا/هذه، هؤلاء"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Q (qu)",
+        "definition": "Quaderno, Quattro, Questo/a, Questi/e",
+        "translation": {
+          "en": "Q = Notebook, Four, This (m/f), These (m/f)",
+          "ar": "Q = دفتر، أربعة، هذا/هذه، هؤلاء"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i0",
+      "it": "R (erre) = Risposta, Ragazzo/a, Rabbia",
+      "runs": [
+        {
+          "text": "R (erre) = Risposta, Ragazzo/a, Rabbia"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "R = Answer, Boy/Girl, Anger",
+        "ar": "R = جواب، شاب/شابة، غضب"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "R (erre)",
+        "definition": "Risposta, Ragazzo/a, Rabbia",
+        "translation": {
+          "en": "R = Answer, Boy/Girl, Anger",
+          "ar": "R = جواب، شاب/شابة، غضب"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i1",
+      "it": "S (esse) = Sole, Studente, Salute, Scuola",
+      "runs": [
+        {
+          "text": "S (esse) = Sole, Studente, Salute, Scuola"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "S = Sun, Student, Health, School",
+        "ar": "S = شمس، طالب، صحة، مدرسة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "S (esse)",
+        "definition": "Sole, Studente, Salute, Scuola",
+        "translation": {
+          "en": "S = Sun, Student, Health, School",
+          "ar": "S = شمس، طالب، صحة، مدرسة"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i2",
+      "it": "T (ti)= Terra, Tavolo, Treno, Terrazza",
+      "runs": [
+        {
+          "text": "T (ti)= Terra, Tavolo, Treno, Terrazza"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "T = Earth, Table, Train, Terrace",
+        "ar": "T = أرض، طاولة، قطار، شرفة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "T (ti)",
+        "definition": "Terra, Tavolo, Treno, Terrazza",
+        "translation": {
+          "en": "T = Earth, Table, Train, Terrace",
+          "ar": "T = أرض، طاولة، قطار، شرفة"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i3",
+      "it": "U = Uomo, Uovo, Uva",
+      "runs": [
+        {
+          "text": "U = "
+        },
+        {
+          "text": "Uo",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "mo, "
+        },
+        {
+          "text": "Uo",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "vo, Uva"
+        }
+      ],
+      "grammarTargets": [
+        "Uomo",
+        "Uovo"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "U = Man, Egg, Grape",
+        "ar": "U = رجل، بيضة، عنب"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "U",
+        "definition": "Uomo, Uovo, Uva",
+        "translation": {
+          "en": "U = Man, Egg, Grape",
+          "ar": "U = رجل، بيضة، عنب"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i4",
+      "it": "V (vi, vu) = Viso, il Visto, Visione, Vaso, Verità,",
+      "runs": [
+        {
+          "text": "V (vi, vu)  = Viso, il Visto, Visione, Vaso, Verità, "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "V = Face, Visa, Vision, Vase, Truth",
+        "ar": "V = وجه، تأشيرة، رؤية، مزهرية، حقيقة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "V (vi, vu)",
+        "definition": "Viso, il Visto, Visione, Vaso, Verità,",
+        "translation": {
+          "en": "V = Face, Visa, Vision, Vase, Truth",
+          "ar": "V = وجه، تأشيرة، رؤية، مزهرية، حقيقة"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i5",
+      "it": "W (vi doppia/ vu doppia)",
+      "runs": [
+        {
+          "text": "W (vi doppia/ vu doppia)",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "W (double v)",
+        "ar": "W (في مزدوجة)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "W (vi doppia",
+        "definition": "W (vi doppia/ vu doppia)",
+        "alternatives": [
+          "W (vi doppia",
+          "vu doppia)"
+        ],
+        "translation": {
+          "en": "W (double v)",
+          "ar": "W (في مزدوجة)"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i6",
+      "it": "X",
+      "runs": [
+        {
+          "text": "X ",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "X (ics)",
+        "ar": "X (إكس)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i7",
+      "it": "Y ( ipsilon, i greca)",
+      "runs": [
+        {
+          "text": "Y ( ipsilon, i greca)",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Y (upsilon / Greek i)",
+        "ar": "Y (إبسيلون / الياء اليونانية)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s11-i8",
+      "it": "Z (dzeta) = Zebra, Zio/a, Zoo, Stazione, Pizza",
+      "runs": [
+        {
+          "text": "Z (dzeta) = Zebra, Zio/a, Zoo, Stazione, Pizza "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Z = Zebra, Uncle/Aunt, Zoo, Station, Pizza",
+        "ar": "Z = حمار وحشي، عم/عمة، حديقة حيوان، محطة، بيتزا"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Z (dzeta)",
+        "definition": "Zebra, Zio/a, Zoo, Stazione, Pizza",
+        "translation": {
+          "en": "Z = Zebra, Uncle/Aunt, Zoo, Station, Pizza",
+          "ar": "Z = حمار وحشي، عم/عمة، حديقة حيوان، محطة، بيتزا"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezione-2-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezione-2-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "nascondere",
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "qualcosa",
+        "Qualche",
+        "manuale"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "due"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "Qui",
+        "Quindi",
+        "Lui",
+        "Guida"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-c-tch",
+      "combo": "C (tch)",
+      "phonetic": "/tch/",
+      "examples": [
+        "Ciao",
+        "Cioccolato",
+        "Cina",
+        "Cena"
+      ],
+      "tip": {
+        "en": "Letter C makes the /tch/ sound before these vowels.",
+        "ar": "الحرف C يُنطق /tch/ في هذه الحالات."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-c-k",
+      "combo": "C (k)",
+      "phonetic": "/k/",
+      "examples": [
+        "Casa",
+        "Corso",
+        "Cucina",
+        "Chiaro",
+        "Cane"
+      ],
+      "tip": {
+        "en": "Letter C makes the /k/ sound before these vowels.",
+        "ar": "الحرف C يُنطق /k/ في هذه الحالات."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-g-dj",
+      "combo": "G (dj)",
+      "phonetic": "/dj/",
+      "examples": [
+        "Gelato",
+        "Giro",
+        "Giallo",
+        "Giorno",
+        "Giusto"
+      ],
+      "tip": {
+        "en": "Letter G makes the /dj/ sound before these vowels.",
+        "ar": "الحرف G يُنطق /dj/ في هذه الحالات."
+      },
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-pron-g-gh",
+      "combo": "G (gh)",
+      "phonetic": "/gh/",
+      "examples": [
+        "Gatto",
+        "Gomma",
+        "Gonna",
+        "Ghiaccio",
+        "Gusto"
+      ],
+      "tip": {
+        "en": "Letter G makes the /gh/ sound before these vowels.",
+        "ar": "الحرف G يُنطق /gh/ في هذه الحالات."
+      },
+      "lessonId": "lezione-2-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezione-2-g9-s2-i0-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Ho una domanda? — Prego!",
+      "promptTranslation": {
+        "en": "I have a question. — You're welcome! / Please go ahead!",
+        "ar": "لديّ سؤال. — عفواً! / تفضل!"
+      },
+      "blankSentence": "___ una domanda? — Prego!",
+      "options": [
+        "Ho",
+        "vs",
+        "domanda",
+        "chiaro"
+      ],
+      "correctAnswer": "Ho"
+    },
+    {
+      "id": "lezione-2-g9-s3-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Gentile = simpatico vs antipatico",
+      "promptTranslation": {
+        "en": "Kind = nice/likeable vs unpleasant",
+        "ar": "لطيف = ودود مقابل غير لطيف"
+      },
+      "blankSentence": "Gentile = simpatico ___ antipatico",
+      "options": [
+        "domanda",
+        "chiaro",
+        "vs",
+        "Ho"
+      ],
+      "correctAnswer": "vs"
+    },
+    {
+      "id": "lezione-2-g9-s4-i0-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "È chiaro? — Si, è chiaro. — No, non è chiaro.",
+      "promptTranslation": {
+        "en": "Is it clear? — Yes, it is clear. — No, it is not clear.",
+        "ar": "هل هذا واضح؟ — نعم، واضح. — لا، ليس واضحاً."
+      },
+      "blankSentence": "È ___? — Si, è chiaro. — No, non è chiaro.",
+      "options": [
+        "chiaro",
+        "vs",
+        "domanda",
+        "Ho"
+      ],
+      "correctAnswer": "chiaro"
+    },
+    {
+      "id": "lezione-2-g9-s4-i9-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "(io) Ho due amici italiani.",
+      "promptTranslation": {
+        "en": "I have two Italian friends.",
+        "ar": "لديّ صديقان إيطاليان."
+      },
+      "blankSentence": "(___ due amici italiani.",
+      "options": [
+        "vs",
+        "io) Ho",
+        "Ho",
+        "domanda"
+      ],
+      "correctAnswer": "io) Ho"
+    },
+    {
+      "id": "lezione-2-g9-s4-i10-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "La voce di Celin Dion è molto bella.",
+      "promptTranslation": {
+        "en": "Celine Dion's voice is very beautiful.",
+        "ar": "صوت سيلين ديون جميل جداً."
+      },
+      "blankSentence": "La ___ di Celin Dion è molto bella.",
+      "options": [
+        "Ho",
+        "vs",
+        "domanda",
+        "voce"
+      ],
+      "correctAnswer": "voce"
+    },
+    {
+      "id": "lezione-2-g9-s6-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Domanda vs risposta",
+      "promptTranslation": {
+        "en": "Question vs Answer",
+        "ar": "سؤال مقابل جواب"
+      },
+      "blankSentence": "Domanda ___ risposta",
+      "options": [
+        "vs",
+        "domanda",
+        "chiaro",
+        "Ho"
+      ],
+      "correctAnswer": "vs"
+    },
+    {
+      "id": "lezione-2-g9-s6-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "La macchina di Carlo è rossa.",
+      "promptTranslation": {
+        "en": "Carlo's car is red.",
+        "ar": "سيارة كارلو حمراء."
+      },
+      "blankSentence": "La ___ di Carlo è rossa.",
+      "options": [
+        "domanda",
+        "vs",
+        "Ho",
+        "macchina"
+      ],
+      "correctAnswer": "macchina"
+    },
+    {
+      "id": "lezione-2-g9-s6-i9-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Tutti voi siete gentili.",
+      "promptTranslation": {
+        "en": "All of you are kind.",
+        "ar": "جميعكم لطفاء."
+      },
+      "blankSentence": "Tutti voi ___ gentili.",
+      "options": [
+        "Ho",
+        "vs",
+        "domanda",
+        "siete"
+      ],
+      "correctAnswer": "siete"
+    },
+    {
+      "id": "lezione-2-g9-s9-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "C (tch)= Ciao, Cioccolato, Cina, Cena",
+      "promptTranslation": {
+        "en": "C (soft /ch/) = Hello, Chocolate, China, Dinner",
+        "ar": "C (تُنطق تش) = مرحباً، شوكولاتة، الصين، عشاء"
+      },
+      "blankSentence": "C (tch)= ___, Cioccolato, Cina, Cena",
+      "options": [
+        "Ciao",
+        "Ho",
+        "domanda",
+        "vs"
+      ],
+      "correctAnswer": "Ciao"
+    },
+    {
+      "id": "lezione-2-g9-s9-i7-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "F (effe)= Fratello, Figlio/a, Finestra, Francobollo, Fuoco",
+      "promptTranslation": {
+        "en": "F = Brother, Son/Daughter, Window, Stamp, Fire",
+        "ar": "F = أخ، ابن/ابنة، نافذة، طابع بريدي، نار"
+      },
+      "blankSentence": "F (effe)= Fratello, ___/a, Finestra, Francobollo, Fuoco",
+      "options": [
+        "Figlio",
+        "Ho",
+        "domanda",
+        "vs"
+      ],
+      "correctAnswer": "Figlio"
+    },
+    {
+      "id": "lezione-2-g9-s9-i8-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "G (dj)= Gelato, Giro, Giallo, Giorno, Giusto",
+      "promptTranslation": {
+        "en": "G (soft /j/) = Ice cream, Tour, Yellow, Day, Right",
+        "ar": "G (تُنطق جـ) = مثلجات، جولة، أصفر، يوم، صحيح"
+      },
+      "blankSentence": "G (dj)= ___, Giro, Giallo, Giorno, Giusto",
+      "options": [
+        "Ho",
+        "domanda",
+        "vs",
+        "Gelato"
+      ],
+      "correctAnswer": "Gelato"
+    },
+    {
+      "id": "lezione-2-g9-s10-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "I = isola, insegnante, importante",
+      "promptTranslation": {
+        "en": "I = island, teacher, important",
+        "ar": "I = جزيرة، معلم، مهم"
+      },
+      "blankSentence": "I = isola, insegnante, ___",
+      "options": [
+        "importante",
+        "domanda",
+        "Ho",
+        "vs"
+      ],
+      "correctAnswer": "importante"
+    },
+    {
+      "id": "lezione-2-g9-s10-i9-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Q (qu)= Quaderno, Quattro, Questo/a, Questi/e",
+      "promptTranslation": {
+        "en": "Q = Notebook, Four, This (m/f), These (m/f)",
+        "ar": "Q = دفتر، أربعة، هذا/هذه، هؤلاء"
+      },
+      "blankSentence": "Q (qu)= ___, Quattro, Questo/a, Questi/e",
+      "options": [
+        "Quaderno",
+        "Ho",
+        "domanda",
+        "vs"
+      ],
+      "correctAnswer": "Quaderno"
+    },
+    {
+      "id": "lezione-2-g9-s11-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "U = Uomo, Uovo, Uva",
+      "promptTranslation": {
+        "en": "U = Man, Egg, Grape",
+        "ar": "U = رجل، بيضة، عنب"
+      },
+      "blankSentence": "U = ___, Uovo, Uva",
+      "options": [
+        "Ho",
+        "vs",
+        "domanda",
+        "Uomo"
+      ],
+      "correctAnswer": "Uomo"
+    },
+    {
+      "id": "lezione-2-g9-s2-i0-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Ho una domanda?",
+      "promptTranslation": {
+        "en": "I have a question.",
+        "ar": "لديّ سؤال."
+      },
+      "options": [
+        "No, non va bene. Ho molto lavoro.",
+        "No, va bene.",
+        "Prego Soufiane!",
+        "Prego!"
+      ],
+      "correctAnswer": "Prego!"
+    },
+    {
+      "id": "lezione-2-g9-s2-i2-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Grazie Achraf!",
+      "promptTranslation": {
+        "en": "Thank you, Achraf!",
+        "ar": "شكراً لك يا أشرف!"
+      },
+      "options": [
+        "Prego!",
+        "Prego Soufiane!",
+        "No, va bene.",
+        "No, non va bene. Ho molto lavoro."
+      ],
+      "correctAnswer": "Prego Soufiane!"
+    },
+    {
+      "id": "lezione-2-g9-s2-i4-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Souhail, andiamo a bere un caffè. Va bene?",
+      "promptTranslation": {
+        "en": "Souhail, let's go have a coffee. Okay?",
+        "ar": "سهيل، لنذهب لشرب القهوة. حسناً؟"
+      },
+      "options": [
+        "Prego!",
+        "Prego Soufiane!",
+        "No, va bene.",
+        "No, non va bene. Ho molto lavoro."
+      ],
+      "correctAnswer": "No, non va bene. Ho molto lavoro."
+    },
+    {
+      "id": "lezione-2-g9-s2-i6-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Scusa il disturbo Souhail.",
+      "promptTranslation": {
+        "en": "Sorry for the bother, Souhail.",
+        "ar": "آسف على الإزعاج يا سهيل."
+      },
+      "options": [
+        "No, non va bene. Ho molto lavoro.",
+        "No, va bene.",
+        "Prego!",
+        "Prego Soufiane!"
+      ],
+      "correctAnswer": "No, va bene."
+    },
+    {
+      "id": "lezione-2-g9-s4-i0-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "È chiaro?",
+      "promptTranslation": {
+        "en": "Is it clear?",
+        "ar": "هل هذا واضح؟"
+      },
+      "options": [
+        "No, non va bene. Ho molto lavoro.",
+        "Si, è chiaro.",
+        "Prego!",
+        "Prego Soufiane!"
+      ],
+      "correctAnswer": "Si, è chiaro."
+    },
+    {
+      "id": "lezione-2-g9-s4-i3-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Va bene?",
+      "promptTranslation": {
+        "en": "Is that okay? / Alright?",
+        "ar": "حسناً؟ / هل هذا مناسب؟"
+      },
+      "options": [
+        "Prego Soufiane!",
+        "Prego!",
+        "Si, va bene.",
+        "No, non va bene. Ho molto lavoro."
+      ],
+      "correctAnswer": "Si, va bene."
+    },
+    {
+      "id": "lezione-2-g9-s4-i5-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Come stai?",
+      "promptTranslation": {
+        "en": "How are you?",
+        "ar": "كيف حالك؟"
+      },
+      "options": [
+        "Bene.",
+        "Prego Soufiane!",
+        "No, non va bene. Ho molto lavoro.",
+        "Prego!"
+      ],
+      "correctAnswer": "Bene."
+    },
+    {
+      "id": "lezione-2-g9-s4-i11-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-2-g9",
+      "promptIt": "Grazie!",
+      "promptTranslation": {
+        "en": "Thank you!",
+        "ar": "شكراً!"
+      },
+      "options": [
+        "Prego!",
+        "Prego",
+        "No, non va bene. Ho molto lavoro.",
+        "Prego Soufiane!"
+      ],
+      "correctAnswer": "Prego"
+    }
+  ]
+}

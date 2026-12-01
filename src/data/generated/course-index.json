@@ -1,0 +1,3131 @@
+{
+  "generatedAt": "2026-12-01T09:28:04.787Z",
+  "totalLessons": 9,
+  "totalPhrases": 388,
+  "totalClientPhrases": 92,
+  "missingTranslationsCount": 0,
+  "lessons": [
+    {
+      "id": "lezione-1-g9",
+      "order": 1,
+      "title": "Lezione 1",
+      "subtitle": {
+        "en": "Greetings, Alphabet, Numbers & Pronunciation",
+        "ar": "التحيات والأبجدية والأرقام والنطق"
+      },
+      "sourceFile": "Lezione 1 G9.pptx",
+      "slideCount": 11,
+      "wordCount": 188,
+      "clientPhraseCount": 12,
+      "imageCount": 1,
+      "quizCount": 24,
+      "thumbnailImage": "/courses/lezione-1-g9/slide-8-image1.png"
+    },
+    {
+      "id": "lezione-2-g9",
+      "order": 2,
+      "title": "Lezione 2",
+      "subtitle": {
+        "en": "Polite Requests, Apologies & Everyday Phrases",
+        "ar": "الطلبات المهذبة والاعتذار والعبارات اليومية"
+      },
+      "sourceFile": "Lezione 2 G9.pptx",
+      "slideCount": 11,
+      "wordCount": 195,
+      "clientPhraseCount": 13,
+      "imageCount": 0,
+      "quizCount": 22
+    },
+    {
+      "id": "lezioni-3-4-g9",
+      "order": 3,
+      "title": "Lezioni 3 & 4",
+      "subtitle": {
+        "en": "Office Calls, Interruptions & Preferences",
+        "ar": "مكالمات المكتب والمقاطعة المهذبة والتفضيلات"
+      },
+      "sourceFile": "Lezioni 3 & 4 G9.pptx",
+      "slideCount": 12,
+      "wordCount": 147,
+      "clientPhraseCount": 15,
+      "imageCount": 3,
+      "quizCount": 26,
+      "thumbnailImage": "/courses/lezioni-3-4-g9/slide-10-image1.png"
+    },
+    {
+      "id": "lezioni-5-6-g9",
+      "order": 4,
+      "title": "Lezioni 5 & 6",
+      "subtitle": {
+        "en": "Definite Articles (il, lo, la, l') & Call Audio Checks",
+        "ar": "أدوات التعريف والتحقق من الصوت في المكالمات"
+      },
+      "sourceFile": "Lezioni 5 & 6 G9.pptx",
+      "slideCount": 13,
+      "wordCount": 163,
+      "clientPhraseCount": 9,
+      "imageCount": 0,
+      "quizCount": 33
+    },
+    {
+      "id": "lezioni-7-8-g9",
+      "order": 5,
+      "title": "Lezioni 7 & 8",
+      "subtitle": {
+        "en": "Clarifications, Plural Nouns & Chat Shorthand",
+        "ar": "الاستيضاح والجمع واختصارات الدردشة"
+      },
+      "sourceFile": "Lezioni 7 & 8 G9.pptx",
+      "slideCount": 12,
+      "wordCount": 114,
+      "clientPhraseCount": 6,
+      "imageCount": 3,
+      "quizCount": 15,
+      "thumbnailImage": "/courses/lezioni-7-8-g9/slide-8-image1.png"
+    },
+    {
+      "id": "lezioni-9-10-g9",
+      "order": 6,
+      "title": "Lezioni 9 & 10",
+      "subtitle": {
+        "en": "Possessives, Impersonal 'si' & Call Mic Checks",
+        "ar": "ضمائر الملكية والمبني للمجهول وفحص الميكروفون"
+      },
+      "sourceFile": "Lezioni 9 & 10 G9.pptx",
+      "slideCount": 10,
+      "wordCount": 81,
+      "clientPhraseCount": 5,
+      "imageCount": 4,
+      "quizCount": 5,
+      "thumbnailImage": "/courses/lezioni-9-10-g9/slide-5-image1.png"
+    },
+    {
+      "id": "lezioni-11-12-g9",
+      "order": 7,
+      "title": "Lezioni 11 & 12",
+      "subtitle": {
+        "en": "Formal vs Informal (Lei/Tu) & Weekly Meetings",
+        "ar": "الصيغة الرسمية وغير الرسمية والاجتماعات الأسبوعية"
+      },
+      "sourceFile": "Lezioni 11 & 12 G9.pptx",
+      "slideCount": 7,
+      "wordCount": 116,
+      "clientPhraseCount": 10,
+      "imageCount": 2,
+      "quizCount": 7,
+      "thumbnailImage": "/courses/lezioni-11-12-g9/slide-4-image1.png"
+    },
+    {
+      "id": "lezioni-13-14-g9",
+      "order": 8,
+      "title": "Lezioni 13 & 14",
+      "subtitle": {
+        "en": "Availability, Days of Week & Client Meetings",
+        "ar": "التفرغ وأيام الأسبوع واجتماعات العملاء"
+      },
+      "sourceFile": "Lezioni 13 & 14 G9.pptx",
+      "slideCount": 11,
+      "wordCount": 152,
+      "clientPhraseCount": 23,
+      "imageCount": 3,
+      "quizCount": 11,
+      "thumbnailImage": "/courses/lezioni-13-14-g9/slide-9-image1.png"
+    },
+    {
+      "id": "lezioni-15-16-g9",
+      "order": 9,
+      "title": "Lezioni 15 & 16",
+      "subtitle": {
+        "en": "Availability, Days of Week & Client Meetings",
+        "ar": "التفرغ وأيام الأسبوع واجتماعات العملاء"
+      },
+      "sourceFile": "Lezioni 15 & 16 G9.pptx",
+      "slideCount": 9,
+      "wordCount": 126,
+      "clientPhraseCount": 14,
+      "imageCount": 2,
+      "quizCount": 9,
+      "thumbnailImage": "/courses/lezioni-15-16-g9/slide-8-image1.png"
+    }
+  ],
+  "allPronunciations": [
+    {
+      "id": "lezione-1-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "Qualche",
+        "manuale"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "due"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "Qui",
+        "Quindi",
+        "Lui",
+        "Guida"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-c-tch",
+      "combo": "C (tch)",
+      "phonetic": "/tch/",
+      "examples": [
+        "Ciao",
+        "Cioccolato",
+        "Cina",
+        "Cena"
+      ],
+      "tip": {
+        "en": "Letter C makes the /tch/ sound before these vowels.",
+        "ar": "الحرف C يُنطق /tch/ في هذه الحالات."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-c-k",
+      "combo": "C (k)",
+      "phonetic": "/k/",
+      "examples": [
+        "Casa",
+        "Corso",
+        "Cucina",
+        "Chiaro",
+        "Cane"
+      ],
+      "tip": {
+        "en": "Letter C makes the /k/ sound before these vowels.",
+        "ar": "الحرف C يُنطق /k/ في هذه الحالات."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-g-dj",
+      "combo": "G (dj)",
+      "phonetic": "/dj/",
+      "examples": [
+        "Gelato",
+        "Giro",
+        "Giallo",
+        "Giorno",
+        "Giusto"
+      ],
+      "tip": {
+        "en": "Letter G makes the /dj/ sound before these vowels.",
+        "ar": "الحرف G يُنطق /dj/ في هذه الحالات."
+      },
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-pron-g-gh",
+      "combo": "G (gh)",
+      "phonetic": "/gh/",
+      "examples": [
+        "Gatto",
+        "Gomma",
+        "Gonna",
+        "Ghiaccio",
+        "Gusto"
+      ],
+      "tip": {
+        "en": "Letter G makes the /gh/ sound before these vowels.",
+        "ar": "الحرف G يُنطق /gh/ في هذه الحالات."
+      },
+      "lessonId": "lezione-1-g9"
+    }
+  ],
+  "clientPhrases": [
+    {
+      "id": "lezione-1-g9-s2-i0",
+      "it": "È chiaro? — Si, è chiaro. — No, non è chiaro.",
+      "runs": [
+        {
+          "text": "È "
+        },
+        {
+          "text": "ch",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "iaro?"
+        }
+      ],
+      "grammarTargets": [
+        "chiaro"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Is it clear? — Yes, it is clear. — No, it is not clear.",
+        "ar": "هل هذا واضح؟ — نعم، واضح. — لا، ليس واضحاً."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "È chiaro?",
+        "promptTranslation": {
+          "en": "Is it clear?",
+          "ar": "هل هذا واضح؟"
+        },
+        "replies": [
+          {
+            "it": "Si, è chiaro.",
+            "translation": {
+              "en": "Yes, it is clear.",
+              "ar": "نعم، واضح."
+            }
+          },
+          {
+            "it": "No, non è chiaro.",
+            "translation": {
+              "en": "No, it is not clear.",
+              "ar": "لا، ليس واضحاً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s2-i5",
+      "it": "Come stai? — Bene.",
+      "runs": [
+        {
+          "text": "Come stai?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you? — Good / Well.",
+        "ar": "كيف حالك؟ — بخير / جيد."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Come stai?",
+        "promptTranslation": {
+          "en": "How are you?",
+          "ar": "كيف حالك؟"
+        },
+        "replies": [
+          {
+            "it": "Bene.",
+            "translation": {
+              "en": "Good / Well.",
+              "ar": "بخير / جيد."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s2-i7",
+      "it": "Qualche domanda?",
+      "runs": [
+        {
+          "text": "Qualche domanda?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Any questions?",
+        "ar": "هل هناك أي سؤال؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s2-i11",
+      "it": "Grazie! — Prego",
+      "runs": [
+        {
+          "text": "Grazie! "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you! — You're welcome / Go ahead",
+        "ar": "شكراً! — عفواً / تفضل"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Grazie!",
+        "promptTranslation": {
+          "en": "Thank you!",
+          "ar": "شكراً!"
+        },
+        "replies": [
+          {
+            "it": "Prego",
+            "translation": {
+              "en": "You're welcome / Go ahead",
+              "ar": "عفواً / تفضل"
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s3-i0",
+      "it": "Chiedere",
+      "runs": [
+        {
+          "text": "Chiedere "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "To ask",
+        "ar": "يسأل / يطلب"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 3,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s3-i2",
+      "it": "Domanda vs risposta",
+      "runs": [
+        {
+          "text": "Domanda "
+        },
+        {
+          "text": "vs ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "risposta"
+        }
+      ],
+      "grammarTargets": [
+        "vs"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Question vs Answer",
+        "ar": "سؤال مقابل جواب"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 3,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s3-i3",
+      "it": "Richiesta",
+      "runs": [
+        {
+          "text": "Richiesta "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Request",
+        "ar": "طلب"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 3,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s6-i0",
+      "it": "Cosa vuol dire ….?",
+      "runs": [
+        {
+          "text": "Cosa vuol dire ….?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "What does ... mean?",
+        "ar": "ماذا يعني ....؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 6,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s6-i1",
+      "it": "Come si dice…..in italiano?",
+      "runs": [
+        {
+          "text": "Come si di"
+        },
+        {
+          "text": "ce",
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "…..in italiano?"
+        }
+      ],
+      "grammarTargets": [
+        "dice"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How do you say ... in Italian?",
+        "ar": "كيف نقول ..... بالإيطالية؟"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 6,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s6-i2",
+      "it": "Come si scrive?",
+      "runs": [
+        {
+          "text": "Come si scrive?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How is it spelled / written?",
+        "ar": "كيف تُكتب؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 6,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s9-i4",
+      "it": "C (k) = Casa, Corso, Cucina, Chiaro, Cane",
+      "runs": [
+        {
+          "text": "C (k)   = Casa, Corso, Cucina, Chiaro, Cane"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "C (hard /k/) = House, Course, Kitchen, Clear, Dog",
+        "ar": "C (تُنطق كـ k) = منزل، دورة، مطبخ، واضح، كلب"
+      },
+      "category": "alphabet",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "C (k)",
+        "definition": "Casa, Corso, Cucina, Chiaro, Cane",
+        "translation": {
+          "en": "C (hard /k/) = House, Course, Kitchen, Clear, Dog",
+          "ar": "C (تُنطق كـ k) = منزل، دورة، مطبخ، واضح، كلب"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-1-g9-s9-i5",
+      "it": "D= Domani, Domanda, Direttore, Dottore/Dottoressa",
+      "runs": [
+        {
+          "text": "D= Domani, Domanda, Direttore, Dottore/Dottoressa"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "D = Tomorrow, Question, Director, Doctor (m/f)",
+        "ar": "D = غداً، سؤال، مدير، دكتور / دكتورة"
+      },
+      "category": "alphabet",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "D",
+        "definition": "Domani, Domanda, Direttore, Dottore/Dottoressa",
+        "translation": {
+          "en": "D = Tomorrow, Question, Director, Doctor (m/f)",
+          "ar": "D = غداً، سؤال، مدير، دكتور / دكتورة"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezione-1-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i0",
+      "it": "Ho una domanda? — Prego!",
+      "runs": [
+        {
+          "text": "Ho",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " una "
+        },
+        {
+          "text": "domanda?",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "Ho",
+        "domanda"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I have a question. — You're welcome! / Please go ahead!",
+        "ar": "لديّ سؤال. — عفواً! / تفضل!"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ho una domanda?",
+        "promptTranslation": {
+          "en": "I have a question.",
+          "ar": "لديّ سؤال."
+        },
+        "replies": [
+          {
+            "it": "Prego!",
+            "translation": {
+              "en": "You're welcome! / Please go ahead!",
+              "ar": "عفواً! / تفضل!"
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i2",
+      "it": "Grazie Achraf! — Prego Soufiane!",
+      "runs": [
+        {
+          "text": "Grazie Achraf!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you, Achraf! — You're welcome, Soufiane!",
+        "ar": "شكراً لك يا أشرف! — عفواً يا سفيان!"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Grazie Achraf!",
+        "promptTranslation": {
+          "en": "Thank you, Achraf!",
+          "ar": "شكراً لك يا أشرف!"
+        },
+        "replies": [
+          {
+            "it": "Prego Soufiane!",
+            "translation": {
+              "en": "You're welcome, Soufiane!",
+              "ar": "عفواً يا سفيان!"
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i4",
+      "it": "Souhail, andiamo a bere un caffè. Va bene? — No, non va bene. Ho molto lavoro.",
+      "runs": [
+        {
+          "text": "Souhail, andiamo a bere un caffè. Va bene?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, let's go have a coffee. Okay? — No, it's not okay. I have a lot of work.",
+        "ar": "سهيل، لنذهب لشرب القهوة. حسناً؟ — لا، غير مناسب. لديّ الكثير من العمل."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "dialoguePair": {
+        "prompt": "Souhail, andiamo a bere un caffè. Va bene?",
+        "promptTranslation": {
+          "en": "Souhail, let's go have a coffee. Okay?",
+          "ar": "سهيل، لنذهب لشرب القهوة. حسناً؟"
+        },
+        "replies": [
+          {
+            "it": "No, non va bene. Ho molto lavoro.",
+            "translation": {
+              "en": "No, it's not okay. I have a lot of work.",
+              "ar": "لا، غير مناسب. لديّ الكثير من العمل."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s2-i6",
+      "it": "Scusa il disturbo Souhail. — No, va bene.",
+      "runs": [
+        {
+          "text": "Scusa il disturbo Souhail."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Sorry for the bother, Souhail. — No, it's fine.",
+        "ar": "آسف على الإزعاج يا سهيل. — لا، لا بأس."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Scusa il disturbo Souhail.",
+        "promptTranslation": {
+          "en": "Sorry for the bother, Souhail.",
+          "ar": "آسف على الإزعاج يا سهيل."
+        },
+        "replies": [
+          {
+            "it": "No, va bene.",
+            "translation": {
+              "en": "No, it's fine.",
+              "ar": "لا، لا بأس."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezione-2-g9-s4-i11",
+      "it": "Grazie! — Prego — Di niente — Di nulla",
+      "runs": [
+        {
+          "text": "Grazie! "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you! — You're welcome / Go ahead — You're welcome / Don't mention it — You're welcome / It's nothing",
+        "ar": "شكراً! — عفواً / تفضل — على الرحب والسعة / لا شكر على واجب — عفواً / لا داعي للشكر"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Grazie!",
+        "promptTranslation": {
+          "en": "Thank you!",
+          "ar": "شكراً!"
+        },
+        "replies": [
+          {
+            "it": "Prego",
+            "translation": {
+              "en": "You're welcome / Go ahead",
+              "ar": "عفواً / تفضل"
+            }
+          },
+          {
+            "it": "Di niente",
+            "translation": {
+              "en": "You're welcome / Don't mention it",
+              "ar": "على الرحب والسعة / لا شكر على واجب"
+            }
+          },
+          {
+            "it": "Di nulla",
+            "translation": {
+              "en": "You're welcome / It's nothing",
+              "ar": "عفواً / لا داعي للشكر"
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-2-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s2-i0",
+      "it": "Ho una richiesta. — Prego Ouidad.",
+      "runs": [
+        {
+          "text": "Ho una richiesta."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I have a request. — Go ahead / You're welcome, Ouidad.",
+        "ar": "لديّ طلب. — تفضلي يا وداد / عفواً."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ho una richiesta.",
+        "promptTranslation": {
+          "en": "I have a request.",
+          "ar": "لديّ طلب."
+        },
+        "replies": [
+          {
+            "it": "Prego Ouidad.",
+            "translation": {
+              "en": "Go ahead / You're welcome, Ouidad.",
+              "ar": "تفضلي يا وداد / عفواً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s2-i2",
+      "it": "( tu) Puoi aggiungermi al gruppo di chat, perché (io) non ho ricevuto la documentazione.",
+      "runs": [
+        {
+          "text": "( tu) Puoi aggiungermi al gruppo di chat, perché (io) non ho ricevuto la documentazione."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Can you add me to the chat group, because I haven't received the documentation?",
+        "ar": "هل يمكنك إضافتي إلى مجموعة الدردشة لأنني لم أستلم المستندات؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s2-i3",
+      "it": "Un’altra domanda…",
+      "runs": [
+        {
+          "text": "Un’altra domanda…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Another question...",
+        "ar": "سؤال آخر..."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s3-i1",
+      "it": "Oggi ho parlato con il nuovo collega.",
+      "runs": [
+        {
+          "text": "Oggi ho parlato con il nuovo "
+        },
+        {
+          "text": "collega",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "."
+        }
+      ],
+      "grammarTargets": [
+        "collega"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Today I spoke with the new colleague.",
+        "ar": "اليوم تحدثت مع الزميل الجديد."
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s3-i4",
+      "it": "Ascoltiamo di nuovo? — Si, grazie.",
+      "runs": [
+        {
+          "text": "Ascoltiamo di nuovo?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Shall we listen again? — Yes, thank you.",
+        "ar": "هل نستمع مرة أخرى؟ — نعم، شكراً."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ascoltiamo di nuovo?",
+        "promptTranslation": {
+          "en": "Shall we listen again?",
+          "ar": "هل نستمع مرة أخرى؟"
+        },
+        "replies": [
+          {
+            "it": "Si, grazie.",
+            "translation": {
+              "en": "Yes, thank you.",
+              "ar": "نعم، شكراً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s3-i6",
+      "it": "Oggi, c’è un problema di connessione in ufficio.",
+      "runs": [
+        {
+          "text": "Oggi, c’è un "
+        },
+        {
+          "text": "problema",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": " di connessione in ufficio."
+        }
+      ],
+      "grammarTargets": [
+        "problema"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Today, there is a connection issue at the office.",
+        "ar": "اليوم، هناك مشكلة في الاتصال في المكتب."
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s4-i0",
+      "it": "Soufiane: Ahsraf, come stai? — Ashraf: Sto bene grazie e tu?",
+      "runs": [
+        {
+          "text": "Soufiane: Ahsraf, come stai?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Soufiane: Achraf, how are you? — Ashraf: I'm fine thanks, and you?",
+        "ar": "سفيان: أشرف، كيف حالك؟ — أشرف: أنا بخير شكراً، وأنت؟"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Soufiane: Ahsraf, come stai?",
+        "promptTranslation": {
+          "en": "Soufiane: Achraf, how are you?",
+          "ar": "سفيان: أشرف، كيف حالك؟"
+        },
+        "replies": [
+          {
+            "it": "Ashraf: Sto bene grazie e tu?",
+            "translation": {
+              "en": "Ashraf: I'm fine thanks, and you?",
+              "ar": "أشرف: أنا بخير شكراً، وأنت؟"
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s4-i7",
+      "it": "Scusa l’interruzione!",
+      "runs": [
+        {
+          "text": "Scusa l’interruzione!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Sorry for the interruption! (informal)",
+        "ar": "آسف على المقاطعة! (غير رسمي)"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 4,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s4-i8",
+      "it": "Scusi l’interruzione!",
+      "runs": [
+        {
+          "text": "Scusi",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " l’interruzione!"
+        }
+      ],
+      "grammarTargets": [
+        "Scusi"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Excuse the interruption! (formal)",
+        "ar": "عذراً على المقاطعة! (رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 4,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s4-i9",
+      "it": "Ashraf Youssef , siete in ufficio? — Si, siamo in ufficio.",
+      "runs": [
+        {
+          "text": "Ashraf Youssef , "
+        },
+        {
+          "text": "siete",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " in ufficio?"
+        }
+      ],
+      "grammarTargets": [
+        "siete"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Ashraf, Youssef, are you at the office? — Yes, we are in the office.",
+        "ar": "أشرف ويوسف، هل أنتما في المكتب؟ — نعم، نحن في المكتب."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "dialoguePair": {
+        "prompt": "Ashraf Youssef , siete in ufficio?",
+        "promptTranslation": {
+          "en": "Ashraf, Youssef, are you at the office?",
+          "ar": "أشرف ويوسف، هل أنتما في المكتب؟"
+        },
+        "replies": [
+          {
+            "it": "Si, siamo in ufficio.",
+            "translation": {
+              "en": "Yes, we are in the office.",
+              "ar": "نعم، نحن في المكتب."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-3-4-g9-s4-i11",
+      "it": "Salve/ Buongiorno/ Buona giornata/ Buonasera/ Buona serata/ Buonanotte",
+      "runs": [
+        {
+          "text": "Salve",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "/ Buongiorno/ Buona giornata/ Buonasera/ Buona serata/ Buonanotte"
+        }
+      ],
+      "grammarTargets": [
+        "Salve"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Hello / Good morning / Have a good day / Good evening / Have a good evening / Good night",
+        "ar": "أهلاً / صباح الخير / يوماً سعيداً / مساء الخير / أمسية سعيدة / تصبح على خير"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "vocabEntry": {
+        "term": "Salve",
+        "definition": "Salve/ Buongiorno/ Buona giornata/ Buonasera/ Buona serata/ Buonanotte",
+        "alternatives": [
+          "Salve",
+          "Buongiorno",
+          "Buona giornata",
+          "Buonasera",
+          "Buona serata",
+          "Buonanotte"
+        ],
+        "translation": {
+          "en": "Hello / Good morning / Have a good day / Good evening / Have a good evening / Good night",
+          "ar": "أهلاً / صباح الخير / يوماً سعيداً / مساء الخير / أمسية سعيدة / تصبح على خير"
+        }
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-3-4-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i3",
+      "it": "Non è un problema…",
+      "runs": [
+        {
+          "text": "Non è un problema…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is not a problem...",
+        "ar": "ليست مشكلة..."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i6",
+      "it": "Chiaro/ Piano/ Piombo/",
+      "runs": [
+        {
+          "text": "Chiaro/ Piano/ Piombo/ "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Clear / Softly-Slow / Lead",
+        "ar": "واضح / ببطء / رصاص"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "Chiaro",
+        "definition": "Chiaro/ Piano/ Piombo/",
+        "alternatives": [
+          "Chiaro",
+          "Piano",
+          "Piombo"
+        ],
+        "translation": {
+          "en": "Clear / Softly-Slow / Lead",
+          "ar": "واضح / ببطء / رصاص"
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i1",
+      "it": "Souhail, mi senti? — Si, ti sento.",
+      "runs": [
+        {
+          "text": "Souhail, mi senti?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, can you hear me? — Yes, I hear you.",
+        "ar": "سهيل، هل تسمعني؟ — نعم، أسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Souhail, mi senti?",
+        "promptTranslation": {
+          "en": "Souhail, can you hear me?",
+          "ar": "سهيل، هل تسمعني؟"
+        },
+        "replies": [
+          {
+            "it": "Si, ti sento.",
+            "translation": {
+              "en": "Yes, I hear you.",
+              "ar": "نعم، أسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i3",
+      "it": "Ragazzi, mi sentite? — No, non ti sentiamo.",
+      "runs": [
+        {
+          "text": "Ragazzi, mi sentite?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Guys, can you hear me? — No, we cannot hear you.",
+        "ar": "يا شباب، هل تسمعونني؟ — لا، نحن لا نسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ragazzi, mi sentite?",
+        "promptTranslation": {
+          "en": "Guys, can you hear me?",
+          "ar": "يا شباب، هل تسمعونني؟"
+        },
+        "replies": [
+          {
+            "it": "No, non ti sentiamo.",
+            "translation": {
+              "en": "No, we cannot hear you.",
+              "ar": "لا، نحن لا نسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i5",
+      "it": "Buon pomeriggio",
+      "runs": [
+        {
+          "text": "Buon pomeriggio "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good afternoon",
+        "ar": "طاب مساؤك (بعد الظهر)"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i4",
+      "it": "Grazie ai filosofi musulmani, soprattutto Averroè, è avvenuto",
+      "runs": [
+        {
+          "text": "Grazie ai filosofi musulmani, soprattutto Averroè, è avvenuto"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thanks to Muslim philosophers, especially Averroes, occurred",
+        "ar": "بفضل الفلاسفة المسلمين، وخاصة ابن رشد، حدث"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i6",
+      "it": "Grazie Souhail per la proposta… — Prego! È il minimo.",
+      "runs": [
+        {
+          "text": "Grazie Souhail per la proposta…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you, Souhail, for the proposal... — You're welcome! It's the least I can do.",
+        "ar": "شكراً يا سهيل على الاقتراح... — عفواً! هذا أقل واجب."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "dialoguePair": {
+        "prompt": "Grazie Souhail per la proposta…",
+        "promptTranslation": {
+          "en": "Thank you, Souhail, for the proposal...",
+          "ar": "شكراً يا سهيل على الاقتراح..."
+        },
+        "replies": [
+          {
+            "it": "Prego! È il minimo.",
+            "translation": {
+              "en": "You're welcome! It's the least I can do.",
+              "ar": "عفواً! هذا أقل واجب."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i10",
+      "it": "Soufiane, mi senti? — Si, ti sento.",
+      "runs": [
+        {
+          "text": "Soufiane, mi senti?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Soufiane, can you hear me? — Yes, I hear you.",
+        "ar": "سفيان، هل تسمعني؟ — نعم، أسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Soufiane, mi senti?",
+        "promptTranslation": {
+          "en": "Soufiane, can you hear me?",
+          "ar": "سفيان، هل تسمعني؟"
+        },
+        "replies": [
+          {
+            "it": "Si, ti sento.",
+            "translation": {
+              "en": "Yes, I hear you.",
+              "ar": "نعم، أسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i12",
+      "it": "Ragazzi, mi sentite? — Si, ti sentiamo.",
+      "runs": [
+        {
+          "text": "Ragazzi, mi sentite?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Guys, can you hear me? — Yes, we hear you.",
+        "ar": "يا شباب، هل تسمعونني؟ — نعم، نسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ragazzi, mi sentite?",
+        "promptTranslation": {
+          "en": "Guys, can you hear me?",
+          "ar": "يا شباب، هل تسمعونني؟"
+        },
+        "replies": [
+          {
+            "it": "Si, ti sentiamo.",
+            "translation": {
+              "en": "Yes, we hear you.",
+              "ar": "نعم، نسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i3",
+      "it": "È chiaro per tutti? — Si, tutto è chiaro. — Si, è chiaro per tutti. — Si, tutto è chiaro per tutti.",
+      "runs": [
+        {
+          "text": "È chiaro per "
+        },
+        {
+          "text": "tutti",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "?"
+        }
+      ],
+      "grammarTargets": [
+        "tutti"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Is it clear for everyone? — Yes, everything is clear. — Yes, it is clear for everyone. — Yes, everything is clear for everyone.",
+        "ar": "هل هذا واضح للجميع؟ — نعم، كل شيء واضح. — نعم، واضح للجميع. — نعم، كل شيء واضح للجميع."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "È chiaro per tutti?",
+        "promptTranslation": {
+          "en": "Is it clear for everyone?",
+          "ar": "هل هذا واضح للجميع؟"
+        },
+        "replies": [
+          {
+            "it": "Si, tutto è chiaro.",
+            "translation": {
+              "en": "Yes, everything is clear.",
+              "ar": "نعم، كل شيء واضح."
+            }
+          },
+          {
+            "it": "Si, è chiaro per tutti.",
+            "translation": {
+              "en": "Yes, it is clear for everyone.",
+              "ar": "نعم، واضح للجميع."
+            }
+          },
+          {
+            "it": "Si, tutto è chiaro per tutti.",
+            "translation": {
+              "en": "Yes, everything is clear for everyone.",
+              "ar": "نعم، كل شيء واضح للجميع."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i7",
+      "it": "Scusa! — Non è un problema… — Non è niente…",
+      "runs": [
+        {
+          "text": "Scusa!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Sorry! / Excuse me! — It is not a problem... — It's nothing... / Never mind...",
+        "ar": "آسف! / عفواً! — ليست مشكلة... — لا بأس / لا شيء..."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Scusa!",
+        "promptTranslation": {
+          "en": "Sorry! / Excuse me!",
+          "ar": "آسف! / عفواً!"
+        },
+        "replies": [
+          {
+            "it": "Non è un problema…",
+            "translation": {
+              "en": "It is not a problem...",
+              "ar": "ليست مشكلة..."
+            }
+          },
+          {
+            "it": "Non è niente…",
+            "translation": {
+              "en": "It's nothing... / Never mind...",
+              "ar": "لا بأس / لا شيء..."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i10",
+      "it": "Grazie per i chiarimenti…",
+      "runs": [
+        {
+          "text": "Grazie per i chiarimenti…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you for the clarifications...",
+        "ar": "شكراً على التوضيحات..."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i0",
+      "it": "il mio collega Giovanni non è molto giovane.",
+      "runs": [
+        {
+          "text": "il mio collega Giovanni non è molto giovane."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "My colleague Giovanni is not very young.",
+        "ar": "زميلي جوفاني ليس شاباً جداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i1",
+      "it": "Carlo xké ( perché) 6 in ritardo?",
+      "runs": [
+        {
+          "text": "Carlo xké ( perché)  6 in ritardo?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Carlo, why (xké = perché) are you (6 = sei) late?",
+        "ar": "كارلو، لماذا أنت متأخر؟ (اختصار الرسائل)"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i5",
+      "it": "Grazie = grz",
+      "runs": [
+        {
+          "text": "Grazie = grz"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thanks = grz (chat shorthand)",
+        "ar": "شكراً = grz (اختصار الدردشة)"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "vocabEntry": {
+        "term": "Grazie",
+        "definition": "grz",
+        "translation": {
+          "en": "Thanks = grz (chat shorthand)",
+          "ar": "شكراً = grz (اختصار الدردشة)"
+        }
+      },
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i0",
+      "it": "Buongiorno di nuovo",
+      "runs": [
+        {
+          "text": "Buongiorno di nuovo"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good morning again",
+        "ar": "صباح الخير مجدداً"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i7",
+      "it": "il nostro collega Giovanni non è molto giovane.",
+      "runs": [
+        {
+          "text": "il nostro collega Giovanni non è molto giovane."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Our colleague Giovanni is not very young.",
+        "ar": "زميلنا جوفاني ليس شاباً جداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i11",
+      "it": "Piacere",
+      "runs": [
+        {
+          "text": "Piacere"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Nice to meet you",
+        "ar": "تشرفنا / سررت بلقائك"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i0",
+      "it": "il tuo microfono è disattivato.",
+      "runs": [
+        {
+          "text": "il tuo microfono è disattivato."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Your microphone is muted / disabled.",
+        "ar": "الميكروفون الخاص بك مكتوم / معطل."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i5",
+      "it": "Carlo, mi senti? — Scusa, non ti sento bene…",
+      "runs": [
+        {
+          "text": "Carlo, mi senti?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Carlo, can you hear me? — Sorry, I can't hear you well...",
+        "ar": "كارلو، هل تسمعني؟ — آسف، لا أسمعك جيداً..."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Carlo, mi senti?",
+        "promptTranslation": {
+          "en": "Carlo, can you hear me?",
+          "ar": "كارلو، هل تسمعني؟"
+        },
+        "replies": [
+          {
+            "it": "Scusa, non ti sento bene…",
+            "translation": {
+              "en": "Sorry, I can't hear you well...",
+              "ar": "آسف، لا أسمعك جيداً..."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i4",
+      "it": "Buongiorno, Lei come si chiama? ( formale)",
+      "runs": [
+        {
+          "text": "Buongiorno, "
+        },
+        {
+          "text": "Lei",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " come "
+        },
+        {
+          "text": "si chiama",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "? ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": ")"
+        }
+      ],
+      "grammarTargets": [
+        "Lei",
+        "si chiama",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good morning, what is your name? (formal)",
+        "ar": "صباح الخير، ما اسم حضرتك؟ (رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i6",
+      "it": "Scusate signori, di dove siete? ( formale/ plurale)",
+      "runs": [
+        {
+          "text": "Scusate "
+        },
+        {
+          "text": "signori",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": ", di dove "
+        },
+        {
+          "text": "siete",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "?  ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "/ plurale)"
+        }
+      ],
+      "grammarTargets": [
+        "signori",
+        "siete",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Excuse me gentlemen, where are you from? (formal plural)",
+        "ar": "عذراً سادتي، من أين أنتم؟ (جمع رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "vocabEntry": {
+        "term": "Scusate signori, di dove siete? ( formale",
+        "definition": "Scusate signori, di dove siete? ( formale/ plurale)",
+        "alternatives": [
+          "Scusate signori, di dove siete? ( formale",
+          "plurale)"
+        ],
+        "translation": {
+          "en": "Excuse me gentlemen, where are you from? (formal plural)",
+          "ar": "عذراً سادتي، من أين أنتم؟ (جمع رسمي)"
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i7",
+      "it": "Scusi signore Akhrif, Lei di dove è? ( formale/singolare)",
+      "runs": [
+        {
+          "text": "Scusi",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " signore Akhrif, "
+        },
+        {
+          "text": "Lei",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " di dove "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "? ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "/singolare)"
+        }
+      ],
+      "grammarTargets": [
+        "Scusi",
+        "Lei",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Excuse me Mr. Akhrif, where are you from? (formal singular)",
+        "ar": "عذراً سيد أخريف، من أين حضرتك؟ (مفرد رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "vocabEntry": {
+        "term": "Scusi signore Akhrif, Lei di dove è? ( formale",
+        "definition": "Scusi signore Akhrif, Lei di dove è? ( formale/singolare)",
+        "alternatives": [
+          "Scusi signore Akhrif, Lei di dove è? ( formale",
+          "singolare)"
+        ],
+        "translation": {
+          "en": "Excuse me Mr. Akhrif, where are you from? (formal singular)",
+          "ar": "عذراً سيد أخريف، من أين حضرتك؟ (مفرد رسمي)"
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i8",
+      "it": "Scusa Younes, di dove sei? ( informale/ singolare) — Sono di Tangeri.",
+      "runs": [
+        {
+          "text": "Scusa Younes, di dove sei? ( informale/ singolare)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Excuse me Younes, where are you from? (informal singular) — I am from Tangier.",
+        "ar": "عفواً يونس، من أين أنت؟ (مفرد غير رسمي) — أنا من طنجة."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Scusa Younes, di dove sei? ( informale/ singolare)",
+        "promptTranslation": {
+          "en": "Excuse me Younes, where are you from? (informal singular)",
+          "ar": "عفواً يونس، من أين أنت؟ (مفرد غير رسمي)"
+        },
+        "replies": [
+          {
+            "it": "Sono di Tangeri.",
+            "translation": {
+              "en": "I am from Tangier.",
+              "ar": "أنا من طنجة."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i12",
+      "it": "Come sta signore? ( formale)",
+      "runs": [
+        {
+          "text": "Come "
+        },
+        {
+          "text": "sta",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "signore",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "? ( "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": ")"
+        }
+      ],
+      "grammarTargets": [
+        "sta",
+        "signore",
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you, sir? (formal)",
+        "ar": "كيف حال حضرتك يا سيدي؟ (رسمي)"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i13",
+      "it": "Come stai Achraf? ( informale)",
+      "runs": [
+        {
+          "text": "Come stai Achraf? ( informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you, Achraf? (informal)",
+        "ar": "كيف حالك يا أشرف؟ (غير رسمي)"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s2-i14",
+      "it": "Non è un problema.",
+      "runs": [
+        {
+          "text": "Non è un problema."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is not a problem.",
+        "ar": "ليست مشكلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 2,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i6",
+      "it": "Riunione settimanale",
+      "runs": [
+        {
+          "text": "Riunione settimanale "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Weekly meeting",
+        "ar": "اجتماع أسبوعي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i7",
+      "it": "Riunione quotidiana",
+      "runs": [
+        {
+          "text": "Riunione quotidiana"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Daily meeting",
+        "ar": "اجتماع يومي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-11-12-g9-s3-i9",
+      "it": "Yasser Souhail, non esitate di chiedere.",
+      "runs": [
+        {
+          "text": "Yasser Souhail, non esitate di chiedere."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yasser, Souhail, don't hesitate to ask.",
+        "ar": "ياسر وسهيل، لا تترددا في السؤال."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 3,
+      "lessonId": "lezioni-11-12-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i2",
+      "it": "ieri - Oggi - Domani - Dopo domani",
+      "runs": [
+        {
+          "text": "ieri - Oggi - Domani  - Dopo domani"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yesterday - Today - Tomorrow - Day after tomorrow",
+        "ar": "أمس - اليوم - غداً - بعد غد"
+      },
+      "category": "sequence",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "sequenceItems": [
+        {
+          "it": "ieri",
+          "translation": {
+            "en": "Yesterday",
+            "ar": "أمس"
+          }
+        },
+        {
+          "it": "Oggi",
+          "translation": {
+            "en": "Today",
+            "ar": "اليوم"
+          }
+        },
+        {
+          "it": "Domani",
+          "translation": {
+            "en": "Tomorrow",
+            "ar": "غداً"
+          }
+        },
+        {
+          "it": "Dopo domani",
+          "translation": {
+            "en": "The day after tomorrow",
+            "ar": "بعد غد"
+          }
+        }
+      ],
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i3",
+      "it": "Nella ( in+la ) classe d’italiano c’è un collaboratore che si chiama Badr.",
+      "runs": [
+        {
+          "text": "Nella ( in+la ) classe d’italiano "
+        },
+        {
+          "text": "c’è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " un collaboratore che si chiama Badr."
+        }
+      ],
+      "grammarTargets": [
+        "c'è"
+      ],
+      "grammarBreakdowns": [
+        {
+          "token": "Nella",
+          "explanation": "in + la"
+        }
+      ],
+      "translation": {
+        "en": "In the Italian class there is a collaborator named Badr.",
+        "ar": "في حصة الإيطالية يوجد متعاون اسمه بدر."
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i6",
+      "it": "Non c’è problema!",
+      "runs": [
+        {
+          "text": "Non "
+        },
+        {
+          "text": "c’è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " problema!"
+        }
+      ],
+      "grammarTargets": [
+        "c'è"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "No problem!",
+        "ar": "لا توجد مشكلة!"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i7",
+      "it": "Grazie mille/ Grazie infinite — Prego.",
+      "runs": [
+        {
+          "text": "Grazie mille/ Grazie infinite "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thanks a lot / Thank you infinitely — You're welcome.",
+        "ar": "شكراً جزيلاً / شكراً بلا حدود — عفواً."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Grazie mille/ Grazie infinite",
+        "promptTranslation": {
+          "en": "Thanks a lot / Thank you infinitely",
+          "ar": "شكراً جزيلاً / شكراً بلا حدود"
+        },
+        "replies": [
+          {
+            "it": "Prego.",
+            "translation": {
+              "en": "You're welcome.",
+              "ar": "عفواً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i11",
+      "it": "Come stai? — Sto migliorando. — Sto meglio.",
+      "runs": [
+        {
+          "text": "Come stai?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you? — I am improving. — I feel better.",
+        "ar": "كيف حالك؟ — أنا أتحسن. — أشعر بتحسن."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Come stai?",
+        "promptTranslation": {
+          "en": "How are you?",
+          "ar": "كيف حالك؟"
+        },
+        "replies": [
+          {
+            "it": "Sto migliorando.",
+            "translation": {
+              "en": "I am improving.",
+              "ar": "أنا أتحسن."
+            }
+          },
+          {
+            "it": "Sto meglio.",
+            "translation": {
+              "en": "I feel better.",
+              "ar": "أشعر بتحسن."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i0",
+      "it": "Yassir, come va Giovanni? — è in vacanza.",
+      "runs": [
+        {
+          "text": "Yassir, come va Giovanni?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yassir, how is Giovanni doing? — He/she is on vacation.",
+        "ar": "ياسر، كيف حال جوفاني؟ — هو / هي في عطلة."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "dialoguePair": {
+        "prompt": "Yassir, come va Giovanni?",
+        "promptTranslation": {
+          "en": "Yassir, how is Giovanni doing?",
+          "ar": "ياسر، كيف حال جوفاني؟"
+        },
+        "replies": [
+          {
+            "it": "è in vacanza.",
+            "translation": {
+              "en": "He/she is on vacation.",
+              "ar": "هو / هي في عطلة."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i2",
+      "it": "Souhail, sei in vacanza? — No, non sono in vacanza.",
+      "runs": [
+        {
+          "text": "Souhail, sei in vacanza?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, are you on vacation? — No, I am not on vacation.",
+        "ar": "سهيل، هل أنت في عطلة؟ — لا، لست في عطلة."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "dialoguePair": {
+        "prompt": "Souhail, sei in vacanza?",
+        "promptTranslation": {
+          "en": "Souhail, are you on vacation?",
+          "ar": "سهيل، هل أنت في عطلة؟"
+        },
+        "replies": [
+          {
+            "it": "No, non sono in vacanza.",
+            "translation": {
+              "en": "No, I am not on vacation.",
+              "ar": "لا، لست في عطلة."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i4",
+      "it": "Souhail è in vacanza.",
+      "runs": [
+        {
+          "text": "Souhail è in vacanza."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail is on vacation.",
+        "ar": "سهيل في عطلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i3",
+      "it": "Ascoltiamo di nuovo per favore?",
+      "runs": [
+        {
+          "text": "Ascoltiamo di nuovo per favore?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Shall we listen again, please?",
+        "ar": "هل نستمع مرة أخرى من فضلك؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i4",
+      "it": "Possiamo ascoltare di nuovo per favore? — Certo!",
+      "runs": [
+        {
+          "text": "Possiamo ascoltare di nuovo per favore?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Can we listen again, please? — Of course! / Sure!",
+        "ar": "هل يمكننا الاستماع مرة أخرى من فضلك؟ — بالتأكيد!"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Possiamo ascoltare di nuovo per favore?",
+        "promptTranslation": {
+          "en": "Can we listen again, please?",
+          "ar": "هل يمكننا الاستماع مرة أخرى من فضلك؟"
+        },
+        "replies": [
+          {
+            "it": "Certo!",
+            "translation": {
+              "en": "Of course! / Sure!",
+              "ar": "بالتأكيد!"
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i6",
+      "it": "Puoi ripetere per favore?",
+      "runs": [
+        {
+          "text": "Puoi ripetere per favore?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Can you repeat, please?",
+        "ar": "هل يمكنك الإعادة من فضلك؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s5-seq-days",
+      "it": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica",
+      "runs": [
+        {
+          "text": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Days of the week: Monday to Sunday",
+        "ar": "أيام الأسبوع: من الإثنين إلى الأحد"
+      },
+      "category": "sequence",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "sequenceItems": [
+        {
+          "it": "Lunedì",
+          "translation": {
+            "en": "Monday",
+            "ar": "الإثنين"
+          }
+        },
+        {
+          "it": "Martedì",
+          "translation": {
+            "en": "Tuesday",
+            "ar": "الثلاثاء"
+          }
+        },
+        {
+          "it": "Mercoledì",
+          "translation": {
+            "en": "Wednesday",
+            "ar": "الأربعاء"
+          }
+        },
+        {
+          "it": "Giovedì",
+          "translation": {
+            "en": "Thursday",
+            "ar": "الخميس"
+          }
+        },
+        {
+          "it": "Venerdì",
+          "translation": {
+            "en": "Friday",
+            "ar": "الجمعة"
+          }
+        },
+        {
+          "it": "Sabato",
+          "translation": {
+            "en": "Saturday",
+            "ar": "السبت"
+          }
+        },
+        {
+          "it": "Domenica",
+          "translation": {
+            "en": "Sunday",
+            "ar": "الأحد"
+          }
+        }
+      ],
+      "slideNumber": 5,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i0",
+      "it": "in questo caso possiamo fare la lezione domani.",
+      "runs": [
+        {
+          "text": "in questo caso possiamo fare la lezione domani."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In this case we can have the lesson tomorrow.",
+        "ar": "في هذه الحالة يمكننا عمل الدرس غداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i1",
+      "it": "in ogni caso, sono disponibile per voi.",
+      "runs": [
+        {
+          "text": "in ogni caso, sono disponibile per voi."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In any case, I am available for you.",
+        "ar": "على أي حال، أنا متاح لكم."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i2",
+      "it": "Ci sono molti casi urgenti.",
+      "runs": [
+        {
+          "text": "Ci sono molti casi urgenti."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "There are many urgent cases.",
+        "ar": "هناك الكثير من الحالات العاجلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i6",
+      "it": "Riunione mensile",
+      "runs": [
+        {
+          "text": "Riunione mensile "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Monthly meeting",
+        "ar": "اجتماع شهري"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i7",
+      "it": "Riunione annuale",
+      "runs": [
+        {
+          "text": "Riunione annuale"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Annual meeting",
+        "ar": "اجتماع سنوي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i8",
+      "it": "Con Claudio ho due riunioni per/ alla settimana.",
+      "runs": [
+        {
+          "text": "Con Claudio ho due riunioni per/ alla settimana."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "With Claudio I have two meetings per week.",
+        "ar": "مع كلاوديو لديّ اجتماعات مرتين في الأسبوع."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "vocabEntry": {
+        "term": "Con Claudio ho due riunioni per",
+        "definition": "Con Claudio ho due riunioni per/ alla settimana.",
+        "alternatives": [
+          "Con Claudio ho due riunioni per",
+          "alla settimana."
+        ],
+        "translation": {
+          "en": "With Claudio I have two meetings per week.",
+          "ar": "مع كلاوديو لديّ اجتماعات مرتين في الأسبوع."
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i9",
+      "it": "Ho due riunioni per settimana con Claudio.",
+      "runs": [
+        {
+          "text": "Ho due riunioni per settimana con Claudio."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I have two meetings per week with Claudio.",
+        "ar": "لديّ اجتماعات مرتين في الأسبوع مع كلاوديو."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i10",
+      "it": "io e Abdelaziz abbiamo una riunione quotidiana con il cliente. Ma Yasser ha una settimanale.",
+      "runs": [
+        {
+          "text": "io e Abdelaziz abbiamo una riunione quotidiana con il cliente. Ma Yasser ha una settimanale."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Abdelaziz and I have a daily meeting with the client. But Yasser has a weekly one.",
+        "ar": "أنا وعبد العزيز لدينا اجتماع يومي مع العميل، أما ياسر فلديه اجتماع أسبوعي."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i11",
+      "it": "Souhail, non esitare di chiedere. — Va bene, non esito di chiedere.",
+      "runs": [
+        {
+          "text": "Souhail, "
+        },
+        {
+          "text": "non esit",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "are",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": " ",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "di chiedere."
+        }
+      ],
+      "grammarTargets": [
+        "non esitare"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, don't hesitate to ask. — Okay, I won't hesitate to ask.",
+        "ar": "سهيل، لا تتردد في السؤال. — حسناً، لن أتردد في السؤال."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Souhail, non esitare di chiedere.",
+        "promptTranslation": {
+          "en": "Souhail, don't hesitate to ask.",
+          "ar": "سهيل، لا تتردد في السؤال."
+        },
+        "replies": [
+          {
+            "it": "Va bene, non esito di chiedere.",
+            "translation": {
+              "en": "Okay, I won't hesitate to ask.",
+              "ar": "حسناً، لن أتردد في السؤال."
+            }
+          }
+        ]
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s2-i1",
+      "it": "Amine ha dimenticato di mandare un messaggio al suo capo",
+      "runs": [
+        {
+          "text": "Amine ha dimenticato di mandare un messaggio al suo capo"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Amine forgot to send a message to his boss.",
+        "ar": "نسي أمين إرسال رسالة إلى مديره."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s2-i2",
+      "it": "Questa è la macchina del capo",
+      "runs": [
+        {
+          "text": "Questa è la macchina del capo"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "This is the boss's car.",
+        "ar": "هذه سيارة المدير."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s2-i3",
+      "it": "(tu) Soufiane, scusa il ritardo",
+      "runs": [
+        {
+          "text": "(tu) Soufiane, "
+        },
+        {
+          "text": "scusa",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " il ritardo"
+        }
+      ],
+      "grammarTargets": [
+        "scusa"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "(Informal) Soufiane, sorry for the delay.",
+        "ar": "(أنت) سفيان، آسف على التأخير."
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 2,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s2-i4",
+      "it": "( voi) Badr & Yasser, scusate il ritardo",
+      "runs": [
+        {
+          "text": "( voi) Badr & Yasser, "
+        },
+        {
+          "text": "scusate",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " il ritardo"
+        }
+      ],
+      "grammarTargets": [
+        "scusate"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "(You all) Badr & Yasser, excuse the delay.",
+        "ar": "(أنتم) بدر وياسر، المعذرة على التأخير."
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 2,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s2-i5",
+      "it": "Signor (Lei) Chakkaf, scusi il ritardo",
+      "runs": [
+        {
+          "text": "Signor (Lei)",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " Chakkaf, "
+        },
+        {
+          "text": "scusi",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " il ritardo"
+        }
+      ],
+      "grammarTargets": [
+        "Signor (Lei",
+        "scusi"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Mr. Chakkaf, excuse the delay (formal).",
+        "ar": "السيد شكاف، المعذرة على التأخير (رسمي)."
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 2,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s2-i10",
+      "it": "il mio obiettivo è imparare la lingua italiana, e mi piace questa lingua.",
+      "runs": [
+        {
+          "text": "il mio obiettivo è imparare la lingua italiana, e mi piace questa lingua."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "My goal is to learn the Italian language, and I like this language.",
+        "ar": "هدفي هو تعلم اللغة الإيطالية، وأنا أحب هذه اللغة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s3-i0",
+      "it": "il capo dei capi",
+      "runs": [
+        {
+          "text": "il capo dei capi"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The boss of bosses",
+        "ar": "رئيس الرؤساء"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s3-i1",
+      "it": "Buongiorno capo",
+      "runs": [
+        {
+          "text": "Buongiorno capo"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good morning, boss",
+        "ar": "صباح الخير يا مدير"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s3-i7",
+      "it": "Scusate il ritardo…",
+      "runs": [
+        {
+          "text": "Scusate il ritardo…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Sorry for the delay (plural)...",
+        "ar": "المعذرة على التأخير (للجمع)..."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 3,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s3-i8",
+      "it": "Non è un problema!",
+      "runs": [
+        {
+          "text": "Non è un problema!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is not a problem!",
+        "ar": "ليست مشكلة!"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 3,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s3-i14",
+      "it": "Prossimamente sarò in vacanza.",
+      "runs": [
+        {
+          "text": "Prossimamente sarò in vacanza."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Soon I will be on vacation.",
+        "ar": "قريباً سأكون في عطلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 3,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s5-i1",
+      "it": "Michela è la collega di Gianna, è una ragazza simpatica e carina.",
+      "runs": [
+        {
+          "text": "Michela è la collega di Gianna, è una ragazza simpatica e carina."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Michela is Gianna's colleague; she is a nice and pretty girl.",
+        "ar": "ميكيلا زميلة جانا، وهي فتاة لطيفة وجميلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 5,
+      "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-15-16-g9-s5-i2",
+      "it": "Gianna inizia a lavorare alle nove e finisce alle sei.",
+      "runs": [
+        {
+          "text": "Gianna inizia a lavorare alle nove e finisce alle sei."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Gianna starts working at nine and finishes at six.",
+        "ar": "تبدأ جانا العمل في التاسعة وتنتهي في السادسة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 5,
+      "lessonId": "lezioni-15-16-g9"
+    }
+  ]
+}

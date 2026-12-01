@@ -1,0 +1,1340 @@
+{
+  "id": "lezioni-9-10-g9",
+  "order": 6,
+  "title": "Lezioni 9 & 10",
+  "subtitle": {
+    "en": "Possessives, Impersonal 'si' & Call Mic Checks",
+    "ar": "ضمائر الملكية والمبني للمجهول وفحص الميكروفون"
+  },
+  "sourceFile": "Lezioni 9 & 10 G9.pptx",
+  "slideCount": 10,
+  "wordCount": 81,
+  "clientPhraseCount": 5,
+  "imageCount": 4,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Buongiorno di nuovo",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-9-10-g9-s2-i0",
+          "it": "Buongiorno di nuovo",
+          "runs": [
+            {
+              "text": "Buongiorno di nuovo"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Good morning again",
+            "ar": "صباح الخير مجدداً"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i1",
+          "it": "Un saluto speciale ai ( a+i ) nuovi membri.",
+          "runs": [
+            {
+              "text": "Un saluto speciale ai ( a+i ) nuovi membri."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [
+            {
+              "token": "ai",
+              "explanation": "a + i"
+            }
+          ],
+          "translation": {
+            "en": "A special greeting to the new members.",
+            "ar": "تحية خاصة للأعضاء الجدد."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i2",
+          "it": "Non esitate a fare le domande…",
+          "runs": [
+            {
+              "text": "Non esitate a fare le domande…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Do not hesitate to ask questions...",
+            "ar": "لا تترددوا في طرح الأسئلة..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i3",
+          "it": "Lunedi e Mercoldi Souhail impara l’italiano",
+          "runs": [
+            {
+              "text": "Lunedi e Mercoldi "
+            },
+            {
+              "text": "Souhail",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " impara l’italiano"
+            }
+          ],
+          "grammarTargets": [
+            "Souhail"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "On Monday and Wednesday Souhail learns Italian.",
+            "ar": "يوم الإثنين والأربعاء يتعلم سهيل الإيطالية."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i4",
+          "it": "Lunedi e Mercoledi si impara l’italiano.",
+          "runs": [
+            {
+              "text": "Lunedi e Mercoledi "
+            },
+            {
+              "text": "si impara ",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "l’italiano."
+            }
+          ],
+          "grammarTargets": [
+            "si impara"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "On Monday and Wednesday one learns Italian.",
+            "ar": "يوم الإثنين والأربعاء يتم تعلم الإيطالية."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i5",
+          "it": "Marco impara a leggere e a scrivere a scuola",
+          "runs": [
+            {
+              "text": "Marco",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " impara a leggere e a scrivere a scuola"
+            }
+          ],
+          "grammarTargets": [
+            "Marco"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Marco learns to read and write at school.",
+            "ar": "يتعلم ماركو القراءة والكتابة في المدرسة."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i6",
+          "it": "A scuola si impara a scrivere e a leggere…",
+          "runs": [
+            {
+              "text": "A scuola "
+            },
+            {
+              "text": "si",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "impara",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " a scrivere e a leggere…"
+            }
+          ],
+          "grammarTargets": [
+            "si",
+            "impara"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "At school one learns to write and read...",
+            "ar": "في المدرسة يتعلم المرء الكتابة والقراءة..."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i7",
+          "it": "il nostro collega Giovanni non è molto giovane.",
+          "runs": [
+            {
+              "text": "il nostro collega Giovanni non è molto giovane."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Our colleague Giovanni is not very young.",
+            "ar": "زميلنا جوفاني ليس شاباً جداً."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i8",
+          "it": "Paolo & Souhail: Di dove sei?",
+          "runs": [
+            {
+              "text": "Paolo & Souhail: Di dove sei?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Paolo & Souhail: Where are you from?",
+            "ar": "باولو وسهيل: من أين أنت؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i9",
+          "it": "Badre: Sono marocchino e voi?",
+          "runs": [
+            {
+              "text": "Badre: Sono marocchino e voi?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Badr: I am Moroccan, and you all?",
+            "ar": "بدر: أنا مغربي، وأنتم؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i10",
+          "it": "Paolo & Souhail : Anch’io sono marocchino. Ma Paolo é italiano.",
+          "runs": [
+            {
+              "text": "Paolo & Souhail : Anch’io sono marocchino. Ma Paolo é italiano."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Paolo & Souhail: I am Moroccan too. But Paolo is Italian.",
+            "ar": "باولو وسهيل: أنا أيضاً مغربي. لكن باولو إيطالي."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i11",
+          "it": "Piacere",
+          "runs": [
+            {
+              "text": "Piacere"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Nice to meet you",
+            "ar": "تشرفنا / سررت بلقائك"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s2-i12",
+          "it": "Insh’Allah",
+          "runs": [
+            {
+              "text": "Insh’Allah"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "God willing (Insh'Allah)",
+            "ar": "إن شاء الله"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-9-10-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "il tuo microfono è disattivato.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-9-10-g9-s3-i0",
+          "it": "il tuo microfono è disattivato.",
+          "runs": [
+            {
+              "text": "il tuo microfono è disattivato."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Your microphone is muted / disabled.",
+            "ar": "الميكروفون الخاص بك مكتوم / معطل."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 3,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s3-i1",
+          "it": "La tua casa è grande.",
+          "runs": [
+            {
+              "text": "La tua casa è grande."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Your house is big.",
+            "ar": "منزلك كبير."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s3-i2",
+          "it": "La sua casa è molto grande…",
+          "runs": [
+            {
+              "text": "La sua casa è molto grande…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "His/her house is very big...",
+            "ar": "منزله / منزلها كبير جداً..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s3-i3",
+          "it": "La mia macchina è nuova",
+          "runs": [
+            {
+              "text": "La mia macchina è nuova"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "My car is new.",
+            "ar": "سيارتي جديدة."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s3-i4",
+          "it": "il loro libro è interessante",
+          "runs": [
+            {
+              "text": "il loro libro è interessante"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Their book is interesting.",
+            "ar": "كتابهم مثير للاهتمام."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s3-i5",
+          "it": "Carlo, mi senti? — Scusa, non ti sento bene…",
+          "runs": [
+            {
+              "text": "Carlo, mi senti?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Carlo, can you hear me? — Sorry, I can't hear you well...",
+            "ar": "كارلو، هل تسمعني؟ — آسف، لا أسمعك جيداً..."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Carlo, mi senti?",
+            "promptTranslation": {
+              "en": "Carlo, can you hear me?",
+              "ar": "كارلو، هل تسمعني؟"
+            },
+            "replies": [
+              {
+                "it": "Scusa, non ti sento bene…",
+                "translation": {
+                  "en": "Sorry, I can't hear you well...",
+                  "ar": "آسف، لا أسمعك جيداً..."
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-9-10-g9"
+        },
+        {
+          "id": "lezioni-9-10-g9-s3-i7",
+          "it": "La mia casa ha un giardino…",
+          "runs": [
+            {
+              "text": "La mia casa ha un giardino…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "My house has a garden...",
+            "ar": "بيتي يحتوي على حديقة..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-9-10-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Abbinare",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-9-10-g9-s4-seq-verb",
+          "it": "Abbinare: io Abbino · Tu Abbini · Lui/ Lei Abbina · Noi Abbiniamo · Voi Abbinate · Loro Abbinano",
+          "runs": [
+            {
+              "text": "Abbinare: io Abbino · Tu Abbini · Lui/ Lei Abbina · Noi Abbiniamo · Voi Abbinate · Loro Abbinano"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "To match / To pair",
+            "ar": "مطابقة / ربط"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "sequenceItems": [
+            {
+              "it": "io Abbino",
+              "translation": {
+                "en": "I match",
+                "ar": "أنا أطابق"
+              }
+            },
+            {
+              "it": "Tu Abbini",
+              "translation": {
+                "en": "You match",
+                "ar": "أنت تطابق"
+              }
+            },
+            {
+              "it": "Lui/ Lei Abbina",
+              "translation": {
+                "en": "He / She matches",
+                "ar": "هو / هي يطابق"
+              }
+            },
+            {
+              "it": "Noi Abbiniamo",
+              "translation": {
+                "en": "We match",
+                "ar": "نحن نطابق"
+              }
+            },
+            {
+              "it": "Voi Abbinate",
+              "translation": {
+                "en": "You (plural) match",
+                "ar": "أنتم تطابقون"
+              }
+            },
+            {
+              "it": "Loro Abbinano",
+              "translation": {
+                "en": "They match",
+                "ar": "هم يطابقون"
+              }
+            }
+          ],
+          "slideNumber": 4,
+          "lessonId": "lezioni-9-10-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "title": "Slide 5",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-9-10-g9/slide-5-image1.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 6,
+      "title": "Slide 6",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-9-10-g9/slide-6-image2.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 7,
+      "title": "Slide 7",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-9-10-g9/slide-7-image3.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 8,
+      "title": "Slide 8",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-9-10-g9/slide-8-image4.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 9,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 10,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezioni-9-10-g9-s2-i0",
+      "it": "Buongiorno di nuovo",
+      "runs": [
+        {
+          "text": "Buongiorno di nuovo"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good morning again",
+        "ar": "صباح الخير مجدداً"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i1",
+      "it": "Un saluto speciale ai ( a+i ) nuovi membri.",
+      "runs": [
+        {
+          "text": "Un saluto speciale ai ( a+i ) nuovi membri."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [
+        {
+          "token": "ai",
+          "explanation": "a + i"
+        }
+      ],
+      "translation": {
+        "en": "A special greeting to the new members.",
+        "ar": "تحية خاصة للأعضاء الجدد."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i2",
+      "it": "Non esitate a fare le domande…",
+      "runs": [
+        {
+          "text": "Non esitate a fare le domande…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Do not hesitate to ask questions...",
+        "ar": "لا تترددوا في طرح الأسئلة..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i3",
+      "it": "Lunedi e Mercoldi Souhail impara l’italiano",
+      "runs": [
+        {
+          "text": "Lunedi e Mercoldi "
+        },
+        {
+          "text": "Souhail",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " impara l’italiano"
+        }
+      ],
+      "grammarTargets": [
+        "Souhail"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "On Monday and Wednesday Souhail learns Italian.",
+        "ar": "يوم الإثنين والأربعاء يتعلم سهيل الإيطالية."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i4",
+      "it": "Lunedi e Mercoledi si impara l’italiano.",
+      "runs": [
+        {
+          "text": "Lunedi e Mercoledi "
+        },
+        {
+          "text": "si impara ",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "l’italiano."
+        }
+      ],
+      "grammarTargets": [
+        "si impara"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "On Monday and Wednesday one learns Italian.",
+        "ar": "يوم الإثنين والأربعاء يتم تعلم الإيطالية."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i5",
+      "it": "Marco impara a leggere e a scrivere a scuola",
+      "runs": [
+        {
+          "text": "Marco",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " impara a leggere e a scrivere a scuola"
+        }
+      ],
+      "grammarTargets": [
+        "Marco"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Marco learns to read and write at school.",
+        "ar": "يتعلم ماركو القراءة والكتابة في المدرسة."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i6",
+      "it": "A scuola si impara a scrivere e a leggere…",
+      "runs": [
+        {
+          "text": "A scuola "
+        },
+        {
+          "text": "si",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "impara",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " a scrivere e a leggere…"
+        }
+      ],
+      "grammarTargets": [
+        "si",
+        "impara"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "At school one learns to write and read...",
+        "ar": "في المدرسة يتعلم المرء الكتابة والقراءة..."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i7",
+      "it": "il nostro collega Giovanni non è molto giovane.",
+      "runs": [
+        {
+          "text": "il nostro collega Giovanni non è molto giovane."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Our colleague Giovanni is not very young.",
+        "ar": "زميلنا جوفاني ليس شاباً جداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i8",
+      "it": "Paolo & Souhail: Di dove sei?",
+      "runs": [
+        {
+          "text": "Paolo & Souhail: Di dove sei?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Paolo & Souhail: Where are you from?",
+        "ar": "باولو وسهيل: من أين أنت؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i9",
+      "it": "Badre: Sono marocchino e voi?",
+      "runs": [
+        {
+          "text": "Badre: Sono marocchino e voi?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Badr: I am Moroccan, and you all?",
+        "ar": "بدر: أنا مغربي، وأنتم؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i10",
+      "it": "Paolo & Souhail : Anch’io sono marocchino. Ma Paolo é italiano.",
+      "runs": [
+        {
+          "text": "Paolo & Souhail : Anch’io sono marocchino. Ma Paolo é italiano."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Paolo & Souhail: I am Moroccan too. But Paolo is Italian.",
+        "ar": "باولو وسهيل: أنا أيضاً مغربي. لكن باولو إيطالي."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i11",
+      "it": "Piacere",
+      "runs": [
+        {
+          "text": "Piacere"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Nice to meet you",
+        "ar": "تشرفنا / سررت بلقائك"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i12",
+      "it": "Insh’Allah",
+      "runs": [
+        {
+          "text": "Insh’Allah"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "God willing (Insh'Allah)",
+        "ar": "إن شاء الله"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i0",
+      "it": "il tuo microfono è disattivato.",
+      "runs": [
+        {
+          "text": "il tuo microfono è disattivato."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Your microphone is muted / disabled.",
+        "ar": "الميكروفون الخاص بك مكتوم / معطل."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i1",
+      "it": "La tua casa è grande.",
+      "runs": [
+        {
+          "text": "La tua casa è grande."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Your house is big.",
+        "ar": "منزلك كبير."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i2",
+      "it": "La sua casa è molto grande…",
+      "runs": [
+        {
+          "text": "La sua casa è molto grande…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "His/her house is very big...",
+        "ar": "منزله / منزلها كبير جداً..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i3",
+      "it": "La mia macchina è nuova",
+      "runs": [
+        {
+          "text": "La mia macchina è nuova"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "My car is new.",
+        "ar": "سيارتي جديدة."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i4",
+      "it": "il loro libro è interessante",
+      "runs": [
+        {
+          "text": "il loro libro è interessante"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Their book is interesting.",
+        "ar": "كتابهم مثير للاهتمام."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i5",
+      "it": "Carlo, mi senti? — Scusa, non ti sento bene…",
+      "runs": [
+        {
+          "text": "Carlo, mi senti?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Carlo, can you hear me? — Sorry, I can't hear you well...",
+        "ar": "كارلو، هل تسمعني؟ — آسف، لا أسمعك جيداً..."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Carlo, mi senti?",
+        "promptTranslation": {
+          "en": "Carlo, can you hear me?",
+          "ar": "كارلو، هل تسمعني؟"
+        },
+        "replies": [
+          {
+            "it": "Scusa, non ti sento bene…",
+            "translation": {
+              "en": "Sorry, I can't hear you well...",
+              "ar": "آسف، لا أسمعك جيداً..."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i7",
+      "it": "La mia casa ha un giardino…",
+      "runs": [
+        {
+          "text": "La mia casa ha un giardino…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "My house has a garden...",
+        "ar": "بيتي يحتوي على حديقة..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-s4-seq-verb",
+      "it": "Abbinare: io Abbino · Tu Abbini · Lui/ Lei Abbina · Noi Abbiniamo · Voi Abbinate · Loro Abbinano",
+      "runs": [
+        {
+          "text": "Abbinare: io Abbino · Tu Abbini · Lui/ Lei Abbina · Noi Abbiniamo · Voi Abbinate · Loro Abbinano"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "To match / To pair",
+        "ar": "مطابقة / ربط"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "sequenceItems": [
+        {
+          "it": "io Abbino",
+          "translation": {
+            "en": "I match",
+            "ar": "أنا أطابق"
+          }
+        },
+        {
+          "it": "Tu Abbini",
+          "translation": {
+            "en": "You match",
+            "ar": "أنت تطابق"
+          }
+        },
+        {
+          "it": "Lui/ Lei Abbina",
+          "translation": {
+            "en": "He / She matches",
+            "ar": "هو / هي يطابق"
+          }
+        },
+        {
+          "it": "Noi Abbiniamo",
+          "translation": {
+            "en": "We match",
+            "ar": "نحن نطابق"
+          }
+        },
+        {
+          "it": "Voi Abbinate",
+          "translation": {
+            "en": "You (plural) match",
+            "ar": "أنتم تطابقون"
+          }
+        },
+        {
+          "it": "Loro Abbinano",
+          "translation": {
+            "en": "They match",
+            "ar": "هم يطابقون"
+          }
+        }
+      ],
+      "slideNumber": 4,
+      "lessonId": "lezioni-9-10-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezioni-9-10-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "tua",
+        "sua"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "Questo",
+        "Due",
+        "Cinque",
+        "Quest'anno"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    },
+    {
+      "id": "lezioni-9-10-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "Lui"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-9-10-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezioni-9-10-g9-s2-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-9-10-g9",
+      "promptIt": "Lunedi e Mercoldi Souhail impara l’italiano",
+      "promptTranslation": {
+        "en": "On Monday and Wednesday Souhail learns Italian.",
+        "ar": "يوم الإثنين والأربعاء يتعلم سهيل الإيطالية."
+      },
+      "blankSentence": "Lunedi e Mercoldi ___ impara l’italiano",
+      "options": [
+        "Souhail",
+        "Marco",
+        "si impara",
+        "si"
+      ],
+      "correctAnswer": "Souhail"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-9-10-g9",
+      "promptIt": "Lunedi e Mercoledi si impara l’italiano.",
+      "promptTranslation": {
+        "en": "On Monday and Wednesday one learns Italian.",
+        "ar": "يوم الإثنين والأربعاء يتم تعلم الإيطالية."
+      },
+      "blankSentence": "Lunedi e Mercoledi ___ l’italiano.",
+      "options": [
+        "Souhail",
+        "si",
+        "Marco",
+        "si impara"
+      ],
+      "correctAnswer": "si impara"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-9-10-g9",
+      "promptIt": "Marco impara a leggere e a scrivere a scuola",
+      "promptTranslation": {
+        "en": "Marco learns to read and write at school.",
+        "ar": "يتعلم ماركو القراءة والكتابة في المدرسة."
+      },
+      "blankSentence": "___ impara a leggere e a scrivere a scuola",
+      "options": [
+        "si impara",
+        "si",
+        "Marco",
+        "Souhail"
+      ],
+      "correctAnswer": "Marco"
+    },
+    {
+      "id": "lezioni-9-10-g9-s2-i6-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-9-10-g9",
+      "promptIt": "A scuola si impara a scrivere e a leggere…",
+      "promptTranslation": {
+        "en": "At school one learns to write and read...",
+        "ar": "في المدرسة يتعلم المرء الكتابة والقراءة..."
+      },
+      "blankSentence": "A scuola ___ impara a scrivere e a leggere…",
+      "options": [
+        "Marco",
+        "si",
+        "Souhail",
+        "si impara"
+      ],
+      "correctAnswer": "si"
+    },
+    {
+      "id": "lezioni-9-10-g9-s3-i5-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-9-10-g9",
+      "promptIt": "Carlo, mi senti?",
+      "promptTranslation": {
+        "en": "Carlo, can you hear me?",
+        "ar": "كارلو، هل تسمعني؟"
+      },
+      "options": [
+        "Scusa, non ti sento bene…",
+        "Non c'è problema!",
+        "Sì, tutto è chiaro.",
+        "Sto bene, grazie."
+      ],
+      "correctAnswer": "Scusa, non ti sento bene…"
+    }
+  ]
+}

@@ -1,0 +1,5135 @@
+{
+  "id": "lezioni-5-6-g9",
+  "order": 4,
+  "title": "Lezioni 5 & 6",
+  "subtitle": {
+    "en": "Definite Articles (il, lo, la, l') & Call Audio Checks",
+    "ar": "أدوات التعريف والتحقق من الصوت في المكالمات"
+  },
+  "sourceFile": "Lezioni 5 & 6 G9.pptx",
+  "slideCount": 13,
+  "wordCount": 163,
+  "clientPhraseCount": 9,
+  "imageCount": 0,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Oggi piove a Casablanca.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s2-i0",
+          "it": "Oggi piove a Casablanca.",
+          "runs": [
+            {
+              "text": "Oggi "
+            },
+            {
+              "text": "piove",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " a Casablanca."
+            }
+          ],
+          "grammarTargets": [
+            "piove"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Today it is raining in Casablanca.",
+            "ar": "اليوم تمطر في الدار البيضاء."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s2-i1",
+          "it": "Anche qui, a Tetouan, piove.",
+          "runs": [
+            {
+              "text": "Anche q"
+            },
+            {
+              "text": "ui",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": ", a Tetouan, "
+            },
+            {
+              "text": "pio",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "ve",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "."
+            }
+          ],
+          "grammarTargets": [
+            "qui",
+            "piove"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Here in Tetouan, it is raining too.",
+            "ar": "هنا في تطوان تمطر أيضاً."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s2-i2",
+          "it": "Anche qui piove a Tetouan.",
+          "runs": [
+            {
+              "text": "Anche q"
+            },
+            {
+              "text": "ui",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "pio",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "ve ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "a Tetouan."
+            }
+          ],
+          "grammarTargets": [
+            "qui",
+            "piove"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It is raining here in Tetouan too.",
+            "ar": "تمطر هنا في تطوان أيضاً."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s2-i3",
+          "it": "Non è un problema…",
+          "runs": [
+            {
+              "text": "Non è un problema…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It is not a problem...",
+            "ar": "ليست مشكلة..."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s2-i4",
+          "it": "La squadra italiana di calcio ha perso tre a zero contro il Belgio e ha vinto quattro a uno contro la Turchia.",
+          "runs": [
+            {
+              "text": "La squadra italiana di cal"
+            },
+            {
+              "text": "cio",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "ha perso ",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": "tre a zero contro il Bel"
+            },
+            {
+              "text": "gio ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "e"
+            },
+            {
+              "text": " ha vinto ",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": "quattro a uno contro la Tur"
+            },
+            {
+              "text": "chia",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "."
+            }
+          ],
+          "grammarTargets": [
+            "calcio",
+            "ha perso",
+            "Belgio",
+            "ha vinto",
+            "Turchia"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The Italian football team lost 3-0 against Belgium and won 4-1 against Turkey.",
+            "ar": "خسر المنتخب الإيطالي لكرة القدم ثلاثة لصفر أمام بلجيكا وفاز أربعة لواحد على تركيا."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s2-i5",
+          "it": "Giorno/ Giallo/ Ciao/ Cioccolato/ Giovanni",
+          "runs": [
+            {
+              "text": "Gio",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "rno/ "
+            },
+            {
+              "text": "Gia",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "llo/ "
+            },
+            {
+              "text": "Cia",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "o/ "
+            },
+            {
+              "text": "Cio",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "ccolato/ "
+            },
+            {
+              "text": "Gio",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "vanni"
+            }
+          ],
+          "grammarTargets": [
+            "Giorno",
+            "Giallo",
+            "Ciao",
+            "Cioccolato",
+            "Giovanni"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Day / Yellow / Hello / Chocolate / Giovanni (soft sounds)",
+            "ar": "يوم / أصفر / مرحباً / شوكولاتة / جوفاني"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Giorno",
+            "definition": "Giorno/ Giallo/ Ciao/ Cioccolato/ Giovanni",
+            "alternatives": [
+              "Giorno",
+              "Giallo",
+              "Ciao",
+              "Cioccolato",
+              "Giovanni"
+            ],
+            "translation": {
+              "en": "Day / Yellow / Hello / Chocolate / Giovanni (soft sounds)",
+              "ar": "يوم / أصفر / مرحباً / شوكولاتة / جوفاني"
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s2-i6",
+          "it": "Chiaro/ Piano/ Piombo/",
+          "runs": [
+            {
+              "text": "Chiaro/ Piano/ Piombo/ "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Clear / Softly-Slow / Lead",
+            "ar": "واضح / ببطء / رصاص"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "vocabEntry": {
+            "term": "Chiaro",
+            "definition": "Chiaro/ Piano/ Piombo/",
+            "alternatives": [
+              "Chiaro",
+              "Piano",
+              "Piombo"
+            ],
+            "translation": {
+              "en": "Clear / Softly-Slow / Lead",
+              "ar": "واضح / ببطء / رصاص"
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s2-i7",
+          "it": "Bene ;)",
+          "runs": [
+            {
+              "text": "Bene ;)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Good! ;)",
+            "ar": "بخير ;)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "Simone non è più con noi…",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s3-i0",
+          "it": "Simone non è più con noi…",
+          "runs": [
+            {
+              "text": "Simone non è più con noi…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Simone is no longer with us...",
+            "ar": "سيموني لم يعد معنا..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s3-i1",
+          "it": "Souhail, mi senti? — Si, ti sento.",
+          "runs": [
+            {
+              "text": "Souhail, mi senti?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Souhail, can you hear me? — Yes, I hear you.",
+            "ar": "سهيل، هل تسمعني؟ — نعم، أسمعك."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Souhail, mi senti?",
+            "promptTranslation": {
+              "en": "Souhail, can you hear me?",
+              "ar": "سهيل، هل تسمعني؟"
+            },
+            "replies": [
+              {
+                "it": "Si, ti sento.",
+                "translation": {
+                  "en": "Yes, I hear you.",
+                  "ar": "نعم، أسمعك."
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s3-i3",
+          "it": "Ragazzi, mi sentite? — No, non ti sentiamo.",
+          "runs": [
+            {
+              "text": "Ragazzi, mi sentite?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Guys, can you hear me? — No, we cannot hear you.",
+            "ar": "يا شباب، هل تسمعونني؟ — لا، نحن لا نسمعك."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Ragazzi, mi sentite?",
+            "promptTranslation": {
+              "en": "Guys, can you hear me?",
+              "ar": "يا شباب، هل تسمعونني؟"
+            },
+            "replies": [
+              {
+                "it": "No, non ti sentiamo.",
+                "translation": {
+                  "en": "No, we cannot hear you.",
+                  "ar": "لا، نحن لا نسمعك."
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s3-i5",
+          "it": "Buon pomeriggio",
+          "runs": [
+            {
+              "text": "Buon pomeriggio "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Good afternoon",
+            "ar": "طاب مساؤك (بعد الظهر)"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s3-i6",
+          "it": "Piano piano si va lontano…",
+          "runs": [
+            {
+              "text": "Piano piano si va lontano…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Little by little, one goes far...",
+            "ar": "خطوة بخطوة نصل بعيداً..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s3-i7",
+          "it": "Chi va piano, va sano e va lontano",
+          "runs": [
+            {
+              "text": "Chi va piano, va sano e va lontano"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Slow and steady wins the race (lit. goes safely and far).",
+            "ar": "من سار على مهل وصل سالماً وبعيداً."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s3-i8",
+          "it": "Chi va forte va alla morte.",
+          "runs": [
+            {
+              "text": "Chi va forte va alla morte."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "He who goes too fast meets ruin (Italian proverb).",
+            "ar": "من يسرع كثيراً يقع في الخطر (مثل إيطالي)."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s3-i9",
+          "it": "Non c’è nessuna differenza fra ma e però.",
+          "runs": [
+            {
+              "text": "Non c’è nessuna differenza fra "
+            },
+            {
+              "text": "ma ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "e "
+            },
+            {
+              "text": "però.",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "ma",
+            "però"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "There is no difference between 'ma' and 'però' (but).",
+            "ar": "لا يوجد فرق بين «ma» و«però» (لكن)."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Ragazzino",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s4-i0",
+          "it": "Ragazzino",
+          "runs": [
+            {
+              "text": "Ragazzino "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Little boy",
+            "ar": "ولد صغير"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i1",
+          "it": "Una cosina…",
+          "runs": [
+            {
+              "text": "Una cosina…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "A little thing...",
+            "ar": "شيء صغير..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i2",
+          "it": "Libretto",
+          "runs": [
+            {
+              "text": "Libretto "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Booklet / Small book",
+            "ar": "كتيّب"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i3",
+          "it": "Piccolo/ piccolino",
+          "runs": [
+            {
+              "text": "Piccolo/ piccolino"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Small / tiny (diminutive)",
+            "ar": "صغير / صغيّر"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Piccolo",
+            "definition": "Piccolo/ piccolino",
+            "alternatives": [
+              "Piccolo",
+              "piccolino"
+            ],
+            "translation": {
+              "en": "Small / tiny (diminutive)",
+              "ar": "صغير / صغيّر"
+            }
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i4",
+          "it": "Grazie ai filosofi musulmani, soprattutto Averroè, è avvenuto",
+          "runs": [
+            {
+              "text": "Grazie ai filosofi musulmani, soprattutto Averroè, è avvenuto"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Thanks to Muslim philosophers, especially Averroes, occurred",
+            "ar": "بفضل الفلاسفة المسلمين، وخاصة ابن رشد، حدث"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i5",
+          "it": "il rinascimento.",
+          "runs": [
+            {
+              "text": " il rinascimento."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "the Renaissance.",
+            "ar": "عصر النهضة."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i6",
+          "it": "Grazie Souhail per la proposta… — Prego! È il minimo.",
+          "runs": [
+            {
+              "text": "Grazie Souhail per la proposta…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Thank you, Souhail, for the proposal... — You're welcome! It's the least I can do.",
+            "ar": "شكراً يا سهيل على الاقتراح... — عفواً! هذا أقل واجب."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "dialoguePair": {
+            "prompt": "Grazie Souhail per la proposta…",
+            "promptTranslation": {
+              "en": "Thank you, Souhail, for the proposal...",
+              "ar": "شكراً يا سهيل على الاقتراح..."
+            },
+            "replies": [
+              {
+                "it": "Prego! È il minimo.",
+                "translation": {
+                  "en": "You're welcome! It's the least I can do.",
+                  "ar": "عفواً! هذا أقل واجب."
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i8",
+          "it": "il perdono è impossibile, eseguire la pena di morte.",
+          "runs": [
+            {
+              "text": "il perdono è impossibile, eseguire la pena di morte."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Pardon is impossible, execute the death penalty.",
+            "ar": "العفو مستحيل، نفذوا عقوبة الإعدام."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i9",
+          "it": "il perdono, è impossibile eseguire la pena di morte.",
+          "runs": [
+            {
+              "text": "il perdono, è impossibile eseguire la pena di morte."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Pardon; it is impossible to execute the death penalty (punctuation lesson!).",
+            "ar": "العفو، مستحيل تنفيذ عقوبة الإعدام (تأثير الفاصلة!)."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i10",
+          "it": "Soufiane, mi senti? — Si, ti sento.",
+          "runs": [
+            {
+              "text": "Soufiane, mi senti?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Soufiane, can you hear me? — Yes, I hear you.",
+            "ar": "سفيان، هل تسمعني؟ — نعم، أسمعك."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Soufiane, mi senti?",
+            "promptTranslation": {
+              "en": "Soufiane, can you hear me?",
+              "ar": "سفيان، هل تسمعني؟"
+            },
+            "replies": [
+              {
+                "it": "Si, ti sento.",
+                "translation": {
+                  "en": "Yes, I hear you.",
+                  "ar": "نعم، أسمعك."
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s4-i12",
+          "it": "Ragazzi, mi sentite? — Si, ti sentiamo.",
+          "runs": [
+            {
+              "text": "Ragazzi, mi sentite?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Guys, can you hear me? — Yes, we hear you.",
+            "ar": "يا شباب، هل تسمعونني؟ — نعم، نسمعك."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Ragazzi, mi sentite?",
+            "promptTranslation": {
+              "en": "Guys, can you hear me?",
+              "ar": "يا شباب، هل تسمعونني؟"
+            },
+            "replies": [
+              {
+                "it": "Si, ti sentiamo.",
+                "translation": {
+                  "en": "Yes, we hear you.",
+                  "ar": "نعم، نسمعك."
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "title": "Ecco!",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s5-i0",
+          "it": "Ecco!",
+          "runs": [
+            {
+              "text": "Ecco! "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Here! / Exactly!",
+            "ar": "ها هو! / تماماً!"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s5-i1",
+          "it": "Eccomi ( sono tornato)",
+          "runs": [
+            {
+              "text": "Eccomi ( sono tornato)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Here I am (I'm back)",
+            "ar": "ها أنا ذا (لقد عدت)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s5-i2",
+          "it": "Eccoci ( siamo tornati)",
+          "runs": [
+            {
+              "text": "Eccoci  ( siamo tornati)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Here we are (we're back)",
+            "ar": "ها قد عدنا (رجعنا)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "title": "Gli articoli",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s6-i0",
+          "it": "Gli articoli",
+          "runs": [
+            {
+              "text": "Gli articoli",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The Articles",
+            "ar": "أدوات التعريف"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s6-i1",
+          "it": "determinativi",
+          "runs": [
+            {
+              "text": " determinativi",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Definite (articles)",
+            "ar": "المعرّفة (أدوات التعريف)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "title": "L’articolo determinativo «il»",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s7-i0",
+          "it": "L’articolo determinativo «il»",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «il»"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"il\"",
+            "ar": "أداة التعريف «il»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 7,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s7-i1",
+          "it": "L’articolo determinativo «il» si usa con le parole maschili singolari che cominciano con consonante.",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «il» si usa con le parole maschili singolari che cominciano con "
+            },
+            {
+              "text": "consonante",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "."
+            }
+          ],
+          "grammarTargets": [
+            "consonante"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"il\" is used with masculine singular words starting with a consonant.",
+            "ar": "تُستخدم أداة التعريف «il» مع الأسماء المذكرة المفردة التي تبدأ بحرف ساكن."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 7,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s7-i2",
+          "it": "Esempio: Ragazzo ( il ragazzo/ i ragazzi);",
+          "runs": [
+            {
+              "text": "Esempio:  "
+            },
+            {
+              "text": "R",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "agazzo ( il "
+            },
+            {
+              "text": "r",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "agazzo/ i ragazzi); "
+            }
+          ],
+          "grammarTargets": [
+            "Ragazzo",
+            "ragazzo"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Example: Boy (the boy / the boys)",
+            "ar": "مثال: ولد (الولد / الأولاد)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Esempio: Ragazzo ( il ragazzo",
+            "definition": "Esempio: Ragazzo ( il ragazzo/ i ragazzi);",
+            "alternatives": [
+              "Esempio: Ragazzo ( il ragazzo",
+              "i ragazzi);"
+            ],
+            "translation": {
+              "en": "Example: Boy (the boy / the boys)",
+              "ar": "مثال: ولد (الولد / الأولاد)"
+            }
+          },
+          "slideNumber": 7,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s7-i3",
+          "it": "Telefono ( il telefono/i telefoni),",
+          "runs": [
+            {
+              "text": "T",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "elefono ( il "
+            },
+            {
+              "text": "t",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "elefono/i telefoni), "
+            }
+          ],
+          "grammarTargets": [
+            "Telefono",
+            "telefono"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Telephone (the phone / the phones)",
+            "ar": "هاتف (الهاتف / الهواتف)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Telefono ( il telefono",
+            "definition": "Telefono ( il telefono/i telefoni),",
+            "alternatives": [
+              "Telefono ( il telefono",
+              "i telefoni),"
+            ],
+            "translation": {
+              "en": "Telephone (the phone / the phones)",
+              "ar": "هاتف (الهاتف / الهواتف)"
+            }
+          },
+          "slideNumber": 7,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s7-i4",
+          "it": "Mare ( il mare/i mari)",
+          "runs": [
+            {
+              "text": "M",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "are ( il "
+            },
+            {
+              "text": "m",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "are/i mari)"
+            }
+          ],
+          "grammarTargets": [
+            "Mare",
+            "mare"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Sea (the sea / the seas)",
+            "ar": "بحر (البحر / البحار)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Mare ( il mare",
+            "definition": "Mare ( il mare/i mari)",
+            "alternatives": [
+              "Mare ( il mare",
+              "i mari)"
+            ],
+            "translation": {
+              "en": "Sea (the sea / the seas)",
+              "ar": "بحر (البحر / البحار)"
+            }
+          },
+          "slideNumber": 7,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s7-i5",
+          "it": "Al plurale, l’articolo determinativo «il» diventa «i»",
+          "runs": [
+            {
+              "text": "Al plurale, l’articolo determinativo "
+            },
+            {
+              "text": "«il» ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "diventa "
+            },
+            {
+              "text": "«i» ",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "«il»",
+            "«i»"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the definite article \"il\" becomes \"i\"",
+            "ar": "في الجمع، تصبح أداة التعريف «il» هي «i»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 7,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s7-i6",
+          "it": "( au pluriel, l’article «il» devient «i»)",
+          "runs": [
+            {
+              "text": "( au pluriel, l’article «il» devient «i»)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the article \"il\" becomes \"i\"",
+            "ar": "في الجمع، تصبح أداة التعريف «il» هي «i»"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 7,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "title": "L’articolo determinativo «Lo»",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s8-i0",
+          "it": "L’articolo determinativo «Lo»",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «Lo»"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"Lo\"",
+            "ar": "أداة التعريف «Lo»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 8,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s8-i1",
+          "it": "L’articolo determinativo «Lo» si usa con le parole maschili singolari che cominciano con",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «"
+            },
+            {
+              "text": "Lo» ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "si usa con le parole maschili singolari che cominciano con"
+            }
+          ],
+          "grammarTargets": [
+            "Lo»"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"Lo\" is used with masculine singular words starting with...",
+            "ar": "تُستخدم أداة التعريف «Lo» مع الأسماء المذكرة المفردة التي تبدأ بـ..."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 8,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s8-i2",
+          "it": "( S+consonante/ PS/ Z)",
+          "runs": [
+            {
+              "text": "   ( "
+            },
+            {
+              "text": "S+consonante/ PS/ Z",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": ")"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "(S + consonant / PS / Z)",
+            "ar": "(S + حرف ساكن / PS / Z)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "( S+consonante",
+            "definition": "( S+consonante/ PS/ Z)",
+            "alternatives": [
+              "( S+consonante",
+              "PS",
+              "Z)"
+            ],
+            "translation": {
+              "en": "(S + consonant / PS / Z)",
+              "ar": "(S + حرف ساكن / PS / Z)"
+            }
+          },
+          "slideNumber": 8,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s8-i3",
+          "it": "Esempio: Schermo ( Lo schermo/ gli schermi), Psicologo ( Lo Psicologo/ gli psicologhi)",
+          "runs": [
+            {
+              "text": "   Esempio: "
+            },
+            {
+              "text": "Sc",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "hermo ( Lo "
+            },
+            {
+              "text": "sc",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "hermo/ gli schermi), Psicologo  ( Lo "
+            },
+            {
+              "text": "Ps",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "icologo/ gli psicologhi)"
+            }
+          ],
+          "grammarTargets": [
+            "Schermo",
+            "schermo",
+            "Psicologo"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Example: Screen (the screen / the screens), Psychologist",
+            "ar": "مثال: شاشة (الشاشة / الشاشات)، طبيب نفسي"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Esempio: Schermo ( Lo schermo",
+            "definition": "Esempio: Schermo ( Lo schermo/ gli schermi), Psicologo ( Lo Psicologo/ gli psicologhi)",
+            "alternatives": [
+              "Esempio: Schermo ( Lo schermo",
+              "gli schermi), Psicologo ( Lo Psicologo",
+              "gli psicologhi)"
+            ],
+            "translation": {
+              "en": "Example: Screen (the screen / the screens), Psychologist",
+              "ar": "مثال: شاشة (الشاشة / الشاشات)، طبيب نفسي"
+            }
+          },
+          "slideNumber": 8,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s8-i4",
+          "it": "Zio ( Lo zio/ gli zii)",
+          "runs": [
+            {
+              "text": " Zio ( Lo "
+            },
+            {
+              "text": "z",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "io/ gli zii)"
+            }
+          ],
+          "grammarTargets": [
+            "zio"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Uncle (the uncle / the uncles)",
+            "ar": "عم / خال (العم / الأعمام)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Zio ( Lo zio",
+            "definition": "Zio ( Lo zio/ gli zii)",
+            "alternatives": [
+              "Zio ( Lo zio",
+              "gli zii)"
+            ],
+            "translation": {
+              "en": "Uncle (the uncle / the uncles)",
+              "ar": "عم / خال (العم / الأعمام)"
+            }
+          },
+          "slideNumber": 8,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s8-i5",
+          "it": "Al plurale l’articolo determinativo «Lo» diventa «Gli»",
+          "runs": [
+            {
+              "text": "Al plurale l’articolo determinativo "
+            },
+            {
+              "text": "«Lo» ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "diventa "
+            },
+            {
+              "text": "«Gli»",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "«Lo»",
+            "«Gli»"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the definite article \"Lo\" becomes \"Gli\"",
+            "ar": "في الجمع، تصبح أداة التعريف «Lo» هي «Gli»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 8,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s8-i6",
+          "it": "( au pluriel, l’article «Lo» devient «gli»)",
+          "runs": [
+            {
+              "text": "( au pluriel, l’article «Lo» devient «gli»)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the article \"Lo\" becomes \"Gli\"",
+            "ar": "في الجمع، تصبح أداة التعريف «Lo» هي «Gli»"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 8,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 9,
+      "title": "L’articolo determinativo « L’»",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s9-i0",
+          "it": "L’articolo determinativo « L’»",
+          "runs": [
+            {
+              "text": "L’articolo determinativo « L’»"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"L'\"",
+            "ar": "أداة التعريف «L'»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 9,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s9-i1",
+          "it": "L’articolo determinativo «L’» si usa con le parole maschili singolari che cominciano con vocale.",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «L’» si usa con le parole maschili singolari che cominciano con "
+            },
+            {
+              "text": "vocale.",
+              "color": "#FF0000",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "vocale"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"L'\" is used with masculine singular words starting with a vowel.",
+            "ar": "تُستخدم أداة التعريف «L'» مع الأسماء المذكرة المفردة التي تبدأ بحرف متحرك."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 9,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s9-i2",
+          "it": "Esempio : Amico ( L’amico/ gli amici),",
+          "runs": [
+            {
+              "text": "Esempio : "
+            },
+            {
+              "text": "A",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "mico ( L’"
+            },
+            {
+              "text": "a",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "mico/ gli amici), "
+            }
+          ],
+          "grammarTargets": [
+            "Amico",
+            "L'amico"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Example: Friend (the friend / the friends)",
+            "ar": "مثال: صديق (الصديق / الأصدقاء)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Esempio : Amico ( L’amico",
+            "definition": "Esempio : Amico ( L’amico/ gli amici),",
+            "alternatives": [
+              "Esempio : Amico ( L’amico",
+              "gli amici),"
+            ],
+            "translation": {
+              "en": "Example: Friend (the friend / the friends)",
+              "ar": "مثال: صديق (الصديق / الأصدقاء)"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s9-i3",
+          "it": "Albero ( L’albero/ gli alberi)",
+          "runs": [
+            {
+              "text": "A",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "lbero ( L"
+            },
+            {
+              "text": "’a",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "lbero/ gli alberi) "
+            }
+          ],
+          "grammarTargets": [
+            "Albero",
+            "L'albero"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Tree (the tree / the trees)",
+            "ar": "شجرة (الشجرة / الأشجار)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Albero ( L’albero",
+            "definition": "Albero ( L’albero/ gli alberi)",
+            "alternatives": [
+              "Albero ( L’albero",
+              "gli alberi)"
+            ],
+            "translation": {
+              "en": "Tree (the tree / the trees)",
+              "ar": "شجرة (الشجرة / الأشجار)"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s9-i4",
+          "it": "Elefante ( L’elefante/ gli elefanti)",
+          "runs": [
+            {
+              "text": "E",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "lefante ( L’"
+            },
+            {
+              "text": "e",
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "lefante/ gli elefanti)"
+            }
+          ],
+          "grammarTargets": [
+            "Elefante",
+            "L'elefante"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Elephant (the elephant / the elephants)",
+            "ar": "فيل (الفيل / الأفيال)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Elefante ( L’elefante",
+            "definition": "Elefante ( L’elefante/ gli elefanti)",
+            "alternatives": [
+              "Elefante ( L’elefante",
+              "gli elefanti)"
+            ],
+            "translation": {
+              "en": "Elephant (the elephant / the elephants)",
+              "ar": "فيل (الفيل / الأفيال)"
+            }
+          },
+          "slideNumber": 9,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s9-i5",
+          "it": "Al plurale, l’articolo determinativo «L’» diventa «Gli»",
+          "runs": [
+            {
+              "text": "Al plurale, l’articolo determinativo "
+            },
+            {
+              "text": "«L’» ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "diventa "
+            },
+            {
+              "text": "«Gli»",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "«L'»",
+            "«Gli»"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the definite article \"L'\" (masc.) becomes \"Gli\"",
+            "ar": "في الجمع، تصبح أداة التعريف «L'» للمذكر هي «Gli»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 9,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s9-i6",
+          "it": "( au pluriel, l’article «L’» devient «Gli»)",
+          "runs": [
+            {
+              "text": "( au pluriel, l’article «L’» devient «Gli»)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the article \"L'\" (masculine) becomes \"Gli\"",
+            "ar": "في الجمع، تصبح أداة التعريف «L'» للمذكر هي «Gli»"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 9,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 10,
+      "title": "L’articolo determinativo «La»",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s10-i0",
+          "it": "L’articolo determinativo «La»",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «La»"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"La\"",
+            "ar": "أداة التعريف «La»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 10,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s10-i1",
+          "it": "L’articolo determinativo «la» si usa con le parole femminili singolari che cominciano con consonante",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «la» si usa con le parole "
+            },
+            {
+              "text": "femminili singolari",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "  che cominciano con "
+            },
+            {
+              "text": "consonante",
+              "color": "#7030A0",
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "femminili singolari",
+            "consonante"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"la\" is used with feminine singular words starting with a consonant.",
+            "ar": "تُستخدم أداة التعريف «la» مع الأسماء المؤنثة المفردة التي تبدأ بحرف ساكن."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 10,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s10-i2",
+          "it": "Esempio: Figlia ( La figlia/ Le figlie),",
+          "runs": [
+            {
+              "text": "Esempio: "
+            },
+            {
+              "text": "F",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "iglia ( La "
+            },
+            {
+              "text": "f",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "iglia/ Le figlie), "
+            }
+          ],
+          "grammarTargets": [
+            "Figlia",
+            "figlia"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Example: Daughter (the daughter / the daughters)",
+            "ar": "مثال: ابنة (الابنة / البنات)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Esempio: Figlia ( La figlia",
+            "definition": "Esempio: Figlia ( La figlia/ Le figlie),",
+            "alternatives": [
+              "Esempio: Figlia ( La figlia",
+              "Le figlie),"
+            ],
+            "translation": {
+              "en": "Example: Daughter (the daughter / the daughters)",
+              "ar": "مثال: ابنة (الابنة / البنات)"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s10-i3",
+          "it": "Casa ( La casa/ Le case) ,",
+          "runs": [
+            {
+              "text": "C",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "asa ( La "
+            },
+            {
+              "text": "c",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "asa/ Le case) , "
+            }
+          ],
+          "grammarTargets": [
+            "Casa",
+            "casa"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "House (the house / the houses)",
+            "ar": "منزل (المنزل / المنازل)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Casa ( La casa",
+            "definition": "Casa ( La casa/ Le case) ,",
+            "alternatives": [
+              "Casa ( La casa",
+              "Le case) ,"
+            ],
+            "translation": {
+              "en": "House (the house / the houses)",
+              "ar": "منزل (المنزل / المنازل)"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s10-i4",
+          "it": "Macchina ( La macchina/ Le macchine)",
+          "runs": [
+            {
+              "text": "M",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "acchina ( La "
+            },
+            {
+              "text": "m",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "acchina/ Le macchine)"
+            }
+          ],
+          "grammarTargets": [
+            "Macchina",
+            "macchina"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Car (the car / the cars)",
+            "ar": "سيارة (السيارة / السيارات)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Macchina ( La macchina",
+            "definition": "Macchina ( La macchina/ Le macchine)",
+            "alternatives": [
+              "Macchina ( La macchina",
+              "Le macchine)"
+            ],
+            "translation": {
+              "en": "Car (the car / the cars)",
+              "ar": "سيارة (السيارة / السيارات)"
+            }
+          },
+          "slideNumber": 10,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s10-i5",
+          "it": "Al plurale l’articolo determinativo «La» diventa «Le»",
+          "runs": [
+            {
+              "text": "Al plurale l’articolo determinativo "
+            },
+            {
+              "text": "«La» ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "diventa "
+            },
+            {
+              "text": "«Le»",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "«La»",
+            "«Le»"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the definite article \"La\" becomes \"Le\"",
+            "ar": "في الجمع، تصبح أداة التعريف «La» هي «Le»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 10,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s10-i6",
+          "it": "( au pluriel, l’article «La» devient «Le»)",
+          "runs": [
+            {
+              "text": "( au pluriel, l’article «La» devient «Le»)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the article \"La\" becomes \"Le\"",
+            "ar": "في الجمع، تصبح أداة التعريف «La» هي «Le»"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 10,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 11,
+      "title": "L’articolo determinativo «L’»",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-5-6-g9-s11-i0",
+          "it": "L’articolo determinativo «L’»",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «L’»"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"L'\"",
+            "ar": "أداة التعريف «L'»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 11,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s11-i1",
+          "it": "L’articolo determinativo «L’» si usa con le parole femminili singolari che cominciano con vocale.",
+          "runs": [
+            {
+              "text": "L’articolo determinativo «L’» si usa con le parole "
+            },
+            {
+              "text": "femminili singolari ",
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": "che cominciano con "
+            },
+            {
+              "text": "vocale",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "."
+            }
+          ],
+          "grammarTargets": [
+            "femminili singolari",
+            "vocale"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The definite article \"L'\" is used with feminine singular words starting with a vowel.",
+            "ar": "تُستخدم أداة التعريف «L'» مع الأسماء المؤنثة المفردة التي تبدأ بحرف متحرك."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 11,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s11-i2",
+          "it": "Esempio: Infermiera ( L’infermiera/ Le infermiere),",
+          "runs": [
+            {
+              "text": "Esempio: "
+            },
+            {
+              "text": "I",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "nfermiera ( L’"
+            },
+            {
+              "text": "i",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "nfermiera/ Le infermiere), "
+            }
+          ],
+          "grammarTargets": [
+            "Infermiera",
+            "L'infermiera"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Example: Nurse (the nurse / the nurses)",
+            "ar": "مثال: ممرضة (الممرضة / الممرضات)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Esempio: Infermiera ( L’infermiera",
+            "definition": "Esempio: Infermiera ( L’infermiera/ Le infermiere),",
+            "alternatives": [
+              "Esempio: Infermiera ( L’infermiera",
+              "Le infermiere),"
+            ],
+            "translation": {
+              "en": "Example: Nurse (the nurse / the nurses)",
+              "ar": "مثال: ممرضة (الممرضة / الممرضات)"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s11-i3",
+          "it": "Amica ( L’amica/Le amiche),",
+          "runs": [
+            {
+              "text": "A",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "mica ( L’"
+            },
+            {
+              "text": "a",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "mica/Le amiche), "
+            }
+          ],
+          "grammarTargets": [
+            "Amica",
+            "L'amica"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Female friend (the friend / the friends)",
+            "ar": "صديقة (الصديقة / الصديقات)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Amica ( L’amica",
+            "definition": "Amica ( L’amica/Le amiche),",
+            "alternatives": [
+              "Amica ( L’amica",
+              "Le amiche),"
+            ],
+            "translation": {
+              "en": "Female friend (the friend / the friends)",
+              "ar": "صديقة (الصديقة / الصديقات)"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s11-i4",
+          "it": "Isola ( L’isola/ Le isole)",
+          "runs": [
+            {
+              "text": "I",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "sola ( L’"
+            },
+            {
+              "text": "i",
+              "color": "#7030A0",
+              "isTarget": true
+            },
+            {
+              "text": "sola/ Le isole)"
+            }
+          ],
+          "grammarTargets": [
+            "Isola",
+            "L'isola"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Island (the island / the islands)",
+            "ar": "جزيرة (الجزيرة / الجزر)"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Isola ( L’isola",
+            "definition": "Isola ( L’isola/ Le isole)",
+            "alternatives": [
+              "Isola ( L’isola",
+              "Le isole)"
+            ],
+            "translation": {
+              "en": "Island (the island / the islands)",
+              "ar": "جزيرة (الجزيرة / الجزر)"
+            }
+          },
+          "slideNumber": 11,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s11-i5",
+          "it": "Al plurale, l’articolo determinativo «L’» diventa «Le»",
+          "runs": [
+            {
+              "text": "Al plurale, l’articolo determinativo «"
+            },
+            {
+              "text": "L’",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "» diventa «"
+            },
+            {
+              "text": "Le",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "»"
+            }
+          ],
+          "grammarTargets": [
+            "L'",
+            "Le"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the definite article \"L'\" (fem.) becomes \"Le\"",
+            "ar": "في الجمع، تصبح أداة التعريف «L'» للمؤنث هي «Le»"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 11,
+          "lessonId": "lezioni-5-6-g9"
+        },
+        {
+          "id": "lezioni-5-6-g9-s11-i6",
+          "it": "( au pluriel, l’article «L’» devient «Le»)",
+          "runs": [
+            {
+              "text": "( au pluriel, l’article «L’» devient «Le»)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In the plural, the article \"L'\" (feminine) becomes \"Le\"",
+            "ar": "في الجمع، تصبح أداة التعريف «L'» للمؤنث هي «Le»"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 11,
+          "lessonId": "lezioni-5-6-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 12,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 13,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezioni-5-6-g9-s2-i0",
+      "it": "Oggi piove a Casablanca.",
+      "runs": [
+        {
+          "text": "Oggi "
+        },
+        {
+          "text": "piove",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " a Casablanca."
+        }
+      ],
+      "grammarTargets": [
+        "piove"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Today it is raining in Casablanca.",
+        "ar": "اليوم تمطر في الدار البيضاء."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i1",
+      "it": "Anche qui, a Tetouan, piove.",
+      "runs": [
+        {
+          "text": "Anche q"
+        },
+        {
+          "text": "ui",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": ", a Tetouan, "
+        },
+        {
+          "text": "pio",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "ve",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "."
+        }
+      ],
+      "grammarTargets": [
+        "qui",
+        "piove"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Here in Tetouan, it is raining too.",
+        "ar": "هنا في تطوان تمطر أيضاً."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i2",
+      "it": "Anche qui piove a Tetouan.",
+      "runs": [
+        {
+          "text": "Anche q"
+        },
+        {
+          "text": "ui",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "pio",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "ve ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "a Tetouan."
+        }
+      ],
+      "grammarTargets": [
+        "qui",
+        "piove"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is raining here in Tetouan too.",
+        "ar": "تمطر هنا في تطوان أيضاً."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i3",
+      "it": "Non è un problema…",
+      "runs": [
+        {
+          "text": "Non è un problema…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is not a problem...",
+        "ar": "ليست مشكلة..."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i4",
+      "it": "La squadra italiana di calcio ha perso tre a zero contro il Belgio e ha vinto quattro a uno contro la Turchia.",
+      "runs": [
+        {
+          "text": "La squadra italiana di cal"
+        },
+        {
+          "text": "cio",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "ha perso ",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "tre a zero contro il Bel"
+        },
+        {
+          "text": "gio ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "e"
+        },
+        {
+          "text": " ha vinto ",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "quattro a uno contro la Tur"
+        },
+        {
+          "text": "chia",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "."
+        }
+      ],
+      "grammarTargets": [
+        "calcio",
+        "ha perso",
+        "Belgio",
+        "ha vinto",
+        "Turchia"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The Italian football team lost 3-0 against Belgium and won 4-1 against Turkey.",
+        "ar": "خسر المنتخب الإيطالي لكرة القدم ثلاثة لصفر أمام بلجيكا وفاز أربعة لواحد على تركيا."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i5",
+      "it": "Giorno/ Giallo/ Ciao/ Cioccolato/ Giovanni",
+      "runs": [
+        {
+          "text": "Gio",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "rno/ "
+        },
+        {
+          "text": "Gia",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "llo/ "
+        },
+        {
+          "text": "Cia",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "o/ "
+        },
+        {
+          "text": "Cio",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "ccolato/ "
+        },
+        {
+          "text": "Gio",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "vanni"
+        }
+      ],
+      "grammarTargets": [
+        "Giorno",
+        "Giallo",
+        "Ciao",
+        "Cioccolato",
+        "Giovanni"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Day / Yellow / Hello / Chocolate / Giovanni (soft sounds)",
+        "ar": "يوم / أصفر / مرحباً / شوكولاتة / جوفاني"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Giorno",
+        "definition": "Giorno/ Giallo/ Ciao/ Cioccolato/ Giovanni",
+        "alternatives": [
+          "Giorno",
+          "Giallo",
+          "Ciao",
+          "Cioccolato",
+          "Giovanni"
+        ],
+        "translation": {
+          "en": "Day / Yellow / Hello / Chocolate / Giovanni (soft sounds)",
+          "ar": "يوم / أصفر / مرحباً / شوكولاتة / جوفاني"
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i6",
+      "it": "Chiaro/ Piano/ Piombo/",
+      "runs": [
+        {
+          "text": "Chiaro/ Piano/ Piombo/ "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Clear / Softly-Slow / Lead",
+        "ar": "واضح / ببطء / رصاص"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "Chiaro",
+        "definition": "Chiaro/ Piano/ Piombo/",
+        "alternatives": [
+          "Chiaro",
+          "Piano",
+          "Piombo"
+        ],
+        "translation": {
+          "en": "Clear / Softly-Slow / Lead",
+          "ar": "واضح / ببطء / رصاص"
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i7",
+      "it": "Bene ;)",
+      "runs": [
+        {
+          "text": "Bene ;)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good! ;)",
+        "ar": "بخير ;)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i0",
+      "it": "Simone non è più con noi…",
+      "runs": [
+        {
+          "text": "Simone non è più con noi…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Simone is no longer with us...",
+        "ar": "سيموني لم يعد معنا..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i1",
+      "it": "Souhail, mi senti? — Si, ti sento.",
+      "runs": [
+        {
+          "text": "Souhail, mi senti?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, can you hear me? — Yes, I hear you.",
+        "ar": "سهيل، هل تسمعني؟ — نعم، أسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Souhail, mi senti?",
+        "promptTranslation": {
+          "en": "Souhail, can you hear me?",
+          "ar": "سهيل، هل تسمعني؟"
+        },
+        "replies": [
+          {
+            "it": "Si, ti sento.",
+            "translation": {
+              "en": "Yes, I hear you.",
+              "ar": "نعم، أسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i3",
+      "it": "Ragazzi, mi sentite? — No, non ti sentiamo.",
+      "runs": [
+        {
+          "text": "Ragazzi, mi sentite?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Guys, can you hear me? — No, we cannot hear you.",
+        "ar": "يا شباب، هل تسمعونني؟ — لا، نحن لا نسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ragazzi, mi sentite?",
+        "promptTranslation": {
+          "en": "Guys, can you hear me?",
+          "ar": "يا شباب، هل تسمعونني؟"
+        },
+        "replies": [
+          {
+            "it": "No, non ti sentiamo.",
+            "translation": {
+              "en": "No, we cannot hear you.",
+              "ar": "لا، نحن لا نسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i5",
+      "it": "Buon pomeriggio",
+      "runs": [
+        {
+          "text": "Buon pomeriggio "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Good afternoon",
+        "ar": "طاب مساؤك (بعد الظهر)"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i6",
+      "it": "Piano piano si va lontano…",
+      "runs": [
+        {
+          "text": "Piano piano si va lontano…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Little by little, one goes far...",
+        "ar": "خطوة بخطوة نصل بعيداً..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i7",
+      "it": "Chi va piano, va sano e va lontano",
+      "runs": [
+        {
+          "text": "Chi va piano, va sano e va lontano"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Slow and steady wins the race (lit. goes safely and far).",
+        "ar": "من سار على مهل وصل سالماً وبعيداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i8",
+      "it": "Chi va forte va alla morte.",
+      "runs": [
+        {
+          "text": "Chi va forte va alla morte."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "He who goes too fast meets ruin (Italian proverb).",
+        "ar": "من يسرع كثيراً يقع في الخطر (مثل إيطالي)."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i9",
+      "it": "Non c’è nessuna differenza fra ma e però.",
+      "runs": [
+        {
+          "text": "Non c’è nessuna differenza fra "
+        },
+        {
+          "text": "ma ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "e "
+        },
+        {
+          "text": "però.",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "ma",
+        "però"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "There is no difference between 'ma' and 'però' (but).",
+        "ar": "لا يوجد فرق بين «ma» و«però» (لكن)."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i0",
+      "it": "Ragazzino",
+      "runs": [
+        {
+          "text": "Ragazzino "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Little boy",
+        "ar": "ولد صغير"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i1",
+      "it": "Una cosina…",
+      "runs": [
+        {
+          "text": "Una cosina…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "A little thing...",
+        "ar": "شيء صغير..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i2",
+      "it": "Libretto",
+      "runs": [
+        {
+          "text": "Libretto "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Booklet / Small book",
+        "ar": "كتيّب"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i3",
+      "it": "Piccolo/ piccolino",
+      "runs": [
+        {
+          "text": "Piccolo/ piccolino"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Small / tiny (diminutive)",
+        "ar": "صغير / صغيّر"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Piccolo",
+        "definition": "Piccolo/ piccolino",
+        "alternatives": [
+          "Piccolo",
+          "piccolino"
+        ],
+        "translation": {
+          "en": "Small / tiny (diminutive)",
+          "ar": "صغير / صغيّر"
+        }
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i4",
+      "it": "Grazie ai filosofi musulmani, soprattutto Averroè, è avvenuto",
+      "runs": [
+        {
+          "text": "Grazie ai filosofi musulmani, soprattutto Averroè, è avvenuto"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thanks to Muslim philosophers, especially Averroes, occurred",
+        "ar": "بفضل الفلاسفة المسلمين، وخاصة ابن رشد، حدث"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i5",
+      "it": "il rinascimento.",
+      "runs": [
+        {
+          "text": " il rinascimento."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "the Renaissance.",
+        "ar": "عصر النهضة."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i6",
+      "it": "Grazie Souhail per la proposta… — Prego! È il minimo.",
+      "runs": [
+        {
+          "text": "Grazie Souhail per la proposta…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you, Souhail, for the proposal... — You're welcome! It's the least I can do.",
+        "ar": "شكراً يا سهيل على الاقتراح... — عفواً! هذا أقل واجب."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "dialoguePair": {
+        "prompt": "Grazie Souhail per la proposta…",
+        "promptTranslation": {
+          "en": "Thank you, Souhail, for the proposal...",
+          "ar": "شكراً يا سهيل على الاقتراح..."
+        },
+        "replies": [
+          {
+            "it": "Prego! È il minimo.",
+            "translation": {
+              "en": "You're welcome! It's the least I can do.",
+              "ar": "عفواً! هذا أقل واجب."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i8",
+      "it": "il perdono è impossibile, eseguire la pena di morte.",
+      "runs": [
+        {
+          "text": "il perdono è impossibile, eseguire la pena di morte."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Pardon is impossible, execute the death penalty.",
+        "ar": "العفو مستحيل، نفذوا عقوبة الإعدام."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i9",
+      "it": "il perdono, è impossibile eseguire la pena di morte.",
+      "runs": [
+        {
+          "text": "il perdono, è impossibile eseguire la pena di morte."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Pardon; it is impossible to execute the death penalty (punctuation lesson!).",
+        "ar": "العفو، مستحيل تنفيذ عقوبة الإعدام (تأثير الفاصلة!)."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i10",
+      "it": "Soufiane, mi senti? — Si, ti sento.",
+      "runs": [
+        {
+          "text": "Soufiane, mi senti?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Soufiane, can you hear me? — Yes, I hear you.",
+        "ar": "سفيان، هل تسمعني؟ — نعم، أسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Soufiane, mi senti?",
+        "promptTranslation": {
+          "en": "Soufiane, can you hear me?",
+          "ar": "سفيان، هل تسمعني؟"
+        },
+        "replies": [
+          {
+            "it": "Si, ti sento.",
+            "translation": {
+              "en": "Yes, I hear you.",
+              "ar": "نعم، أسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i12",
+      "it": "Ragazzi, mi sentite? — Si, ti sentiamo.",
+      "runs": [
+        {
+          "text": "Ragazzi, mi sentite?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Guys, can you hear me? — Yes, we hear you.",
+        "ar": "يا شباب، هل تسمعونني؟ — نعم، نسمعك."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Ragazzi, mi sentite?",
+        "promptTranslation": {
+          "en": "Guys, can you hear me?",
+          "ar": "يا شباب، هل تسمعونني؟"
+        },
+        "replies": [
+          {
+            "it": "Si, ti sentiamo.",
+            "translation": {
+              "en": "Yes, we hear you.",
+              "ar": "نعم، نسمعك."
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s5-i0",
+      "it": "Ecco!",
+      "runs": [
+        {
+          "text": "Ecco! "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Here! / Exactly!",
+        "ar": "ها هو! / تماماً!"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s5-i1",
+      "it": "Eccomi ( sono tornato)",
+      "runs": [
+        {
+          "text": "Eccomi ( sono tornato)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Here I am (I'm back)",
+        "ar": "ها أنا ذا (لقد عدت)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s5-i2",
+      "it": "Eccoci ( siamo tornati)",
+      "runs": [
+        {
+          "text": "Eccoci  ( siamo tornati)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Here we are (we're back)",
+        "ar": "ها قد عدنا (رجعنا)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s6-i0",
+      "it": "Gli articoli",
+      "runs": [
+        {
+          "text": "Gli articoli",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The Articles",
+        "ar": "أدوات التعريف"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s6-i1",
+      "it": "determinativi",
+      "runs": [
+        {
+          "text": " determinativi",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Definite (articles)",
+        "ar": "المعرّفة (أدوات التعريف)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i0",
+      "it": "L’articolo determinativo «il»",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «il»"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"il\"",
+        "ar": "أداة التعريف «il»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 7,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i1",
+      "it": "L’articolo determinativo «il» si usa con le parole maschili singolari che cominciano con consonante.",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «il» si usa con le parole maschili singolari che cominciano con "
+        },
+        {
+          "text": "consonante",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "."
+        }
+      ],
+      "grammarTargets": [
+        "consonante"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"il\" is used with masculine singular words starting with a consonant.",
+        "ar": "تُستخدم أداة التعريف «il» مع الأسماء المذكرة المفردة التي تبدأ بحرف ساكن."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 7,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i2",
+      "it": "Esempio: Ragazzo ( il ragazzo/ i ragazzi);",
+      "runs": [
+        {
+          "text": "Esempio:  "
+        },
+        {
+          "text": "R",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "agazzo ( il "
+        },
+        {
+          "text": "r",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "agazzo/ i ragazzi); "
+        }
+      ],
+      "grammarTargets": [
+        "Ragazzo",
+        "ragazzo"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Example: Boy (the boy / the boys)",
+        "ar": "مثال: ولد (الولد / الأولاد)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Esempio: Ragazzo ( il ragazzo",
+        "definition": "Esempio: Ragazzo ( il ragazzo/ i ragazzi);",
+        "alternatives": [
+          "Esempio: Ragazzo ( il ragazzo",
+          "i ragazzi);"
+        ],
+        "translation": {
+          "en": "Example: Boy (the boy / the boys)",
+          "ar": "مثال: ولد (الولد / الأولاد)"
+        }
+      },
+      "slideNumber": 7,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i3",
+      "it": "Telefono ( il telefono/i telefoni),",
+      "runs": [
+        {
+          "text": "T",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "elefono ( il "
+        },
+        {
+          "text": "t",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "elefono/i telefoni), "
+        }
+      ],
+      "grammarTargets": [
+        "Telefono",
+        "telefono"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Telephone (the phone / the phones)",
+        "ar": "هاتف (الهاتف / الهواتف)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Telefono ( il telefono",
+        "definition": "Telefono ( il telefono/i telefoni),",
+        "alternatives": [
+          "Telefono ( il telefono",
+          "i telefoni),"
+        ],
+        "translation": {
+          "en": "Telephone (the phone / the phones)",
+          "ar": "هاتف (الهاتف / الهواتف)"
+        }
+      },
+      "slideNumber": 7,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i4",
+      "it": "Mare ( il mare/i mari)",
+      "runs": [
+        {
+          "text": "M",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "are ( il "
+        },
+        {
+          "text": "m",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "are/i mari)"
+        }
+      ],
+      "grammarTargets": [
+        "Mare",
+        "mare"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Sea (the sea / the seas)",
+        "ar": "بحر (البحر / البحار)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Mare ( il mare",
+        "definition": "Mare ( il mare/i mari)",
+        "alternatives": [
+          "Mare ( il mare",
+          "i mari)"
+        ],
+        "translation": {
+          "en": "Sea (the sea / the seas)",
+          "ar": "بحر (البحر / البحار)"
+        }
+      },
+      "slideNumber": 7,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i5",
+      "it": "Al plurale, l’articolo determinativo «il» diventa «i»",
+      "runs": [
+        {
+          "text": "Al plurale, l’articolo determinativo "
+        },
+        {
+          "text": "«il» ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "diventa "
+        },
+        {
+          "text": "«i» ",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "«il»",
+        "«i»"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the definite article \"il\" becomes \"i\"",
+        "ar": "في الجمع، تصبح أداة التعريف «il» هي «i»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 7,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i6",
+      "it": "( au pluriel, l’article «il» devient «i»)",
+      "runs": [
+        {
+          "text": "( au pluriel, l’article «il» devient «i»)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the article \"il\" becomes \"i\"",
+        "ar": "في الجمع، تصبح أداة التعريف «il» هي «i»"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 7,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i0",
+      "it": "L’articolo determinativo «Lo»",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «Lo»"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"Lo\"",
+        "ar": "أداة التعريف «Lo»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 8,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i1",
+      "it": "L’articolo determinativo «Lo» si usa con le parole maschili singolari che cominciano con",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «"
+        },
+        {
+          "text": "Lo» ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "si usa con le parole maschili singolari che cominciano con"
+        }
+      ],
+      "grammarTargets": [
+        "Lo»"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"Lo\" is used with masculine singular words starting with...",
+        "ar": "تُستخدم أداة التعريف «Lo» مع الأسماء المذكرة المفردة التي تبدأ بـ..."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 8,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i2",
+      "it": "( S+consonante/ PS/ Z)",
+      "runs": [
+        {
+          "text": "   ( "
+        },
+        {
+          "text": "S+consonante/ PS/ Z",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": ")"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "(S + consonant / PS / Z)",
+        "ar": "(S + حرف ساكن / PS / Z)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "( S+consonante",
+        "definition": "( S+consonante/ PS/ Z)",
+        "alternatives": [
+          "( S+consonante",
+          "PS",
+          "Z)"
+        ],
+        "translation": {
+          "en": "(S + consonant / PS / Z)",
+          "ar": "(S + حرف ساكن / PS / Z)"
+        }
+      },
+      "slideNumber": 8,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i3",
+      "it": "Esempio: Schermo ( Lo schermo/ gli schermi), Psicologo ( Lo Psicologo/ gli psicologhi)",
+      "runs": [
+        {
+          "text": "   Esempio: "
+        },
+        {
+          "text": "Sc",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "hermo ( Lo "
+        },
+        {
+          "text": "sc",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "hermo/ gli schermi), Psicologo  ( Lo "
+        },
+        {
+          "text": "Ps",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "icologo/ gli psicologhi)"
+        }
+      ],
+      "grammarTargets": [
+        "Schermo",
+        "schermo",
+        "Psicologo"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Example: Screen (the screen / the screens), Psychologist",
+        "ar": "مثال: شاشة (الشاشة / الشاشات)، طبيب نفسي"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Esempio: Schermo ( Lo schermo",
+        "definition": "Esempio: Schermo ( Lo schermo/ gli schermi), Psicologo ( Lo Psicologo/ gli psicologhi)",
+        "alternatives": [
+          "Esempio: Schermo ( Lo schermo",
+          "gli schermi), Psicologo ( Lo Psicologo",
+          "gli psicologhi)"
+        ],
+        "translation": {
+          "en": "Example: Screen (the screen / the screens), Psychologist",
+          "ar": "مثال: شاشة (الشاشة / الشاشات)، طبيب نفسي"
+        }
+      },
+      "slideNumber": 8,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i4",
+      "it": "Zio ( Lo zio/ gli zii)",
+      "runs": [
+        {
+          "text": " Zio ( Lo "
+        },
+        {
+          "text": "z",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "io/ gli zii)"
+        }
+      ],
+      "grammarTargets": [
+        "zio"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Uncle (the uncle / the uncles)",
+        "ar": "عم / خال (العم / الأعمام)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Zio ( Lo zio",
+        "definition": "Zio ( Lo zio/ gli zii)",
+        "alternatives": [
+          "Zio ( Lo zio",
+          "gli zii)"
+        ],
+        "translation": {
+          "en": "Uncle (the uncle / the uncles)",
+          "ar": "عم / خال (العم / الأعمام)"
+        }
+      },
+      "slideNumber": 8,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i5",
+      "it": "Al plurale l’articolo determinativo «Lo» diventa «Gli»",
+      "runs": [
+        {
+          "text": "Al plurale l’articolo determinativo "
+        },
+        {
+          "text": "«Lo» ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "diventa "
+        },
+        {
+          "text": "«Gli»",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "«Lo»",
+        "«Gli»"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the definite article \"Lo\" becomes \"Gli\"",
+        "ar": "في الجمع، تصبح أداة التعريف «Lo» هي «Gli»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 8,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i6",
+      "it": "( au pluriel, l’article «Lo» devient «gli»)",
+      "runs": [
+        {
+          "text": "( au pluriel, l’article «Lo» devient «gli»)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the article \"Lo\" becomes \"Gli\"",
+        "ar": "في الجمع، تصبح أداة التعريف «Lo» هي «Gli»"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 8,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i0",
+      "it": "L’articolo determinativo « L’»",
+      "runs": [
+        {
+          "text": "L’articolo determinativo « L’»"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"L'\"",
+        "ar": "أداة التعريف «L'»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 9,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i1",
+      "it": "L’articolo determinativo «L’» si usa con le parole maschili singolari che cominciano con vocale.",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «L’» si usa con le parole maschili singolari che cominciano con "
+        },
+        {
+          "text": "vocale.",
+          "color": "#FF0000",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "vocale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"L'\" is used with masculine singular words starting with a vowel.",
+        "ar": "تُستخدم أداة التعريف «L'» مع الأسماء المذكرة المفردة التي تبدأ بحرف متحرك."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 9,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i2",
+      "it": "Esempio : Amico ( L’amico/ gli amici),",
+      "runs": [
+        {
+          "text": "Esempio : "
+        },
+        {
+          "text": "A",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "mico ( L’"
+        },
+        {
+          "text": "a",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "mico/ gli amici), "
+        }
+      ],
+      "grammarTargets": [
+        "Amico",
+        "L'amico"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Example: Friend (the friend / the friends)",
+        "ar": "مثال: صديق (الصديق / الأصدقاء)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Esempio : Amico ( L’amico",
+        "definition": "Esempio : Amico ( L’amico/ gli amici),",
+        "alternatives": [
+          "Esempio : Amico ( L’amico",
+          "gli amici),"
+        ],
+        "translation": {
+          "en": "Example: Friend (the friend / the friends)",
+          "ar": "مثال: صديق (الصديق / الأصدقاء)"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i3",
+      "it": "Albero ( L’albero/ gli alberi)",
+      "runs": [
+        {
+          "text": "A",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "lbero ( L"
+        },
+        {
+          "text": "’a",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "lbero/ gli alberi) "
+        }
+      ],
+      "grammarTargets": [
+        "Albero",
+        "L'albero"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Tree (the tree / the trees)",
+        "ar": "شجرة (الشجرة / الأشجار)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Albero ( L’albero",
+        "definition": "Albero ( L’albero/ gli alberi)",
+        "alternatives": [
+          "Albero ( L’albero",
+          "gli alberi)"
+        ],
+        "translation": {
+          "en": "Tree (the tree / the trees)",
+          "ar": "شجرة (الشجرة / الأشجار)"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i4",
+      "it": "Elefante ( L’elefante/ gli elefanti)",
+      "runs": [
+        {
+          "text": "E",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "lefante ( L’"
+        },
+        {
+          "text": "e",
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "lefante/ gli elefanti)"
+        }
+      ],
+      "grammarTargets": [
+        "Elefante",
+        "L'elefante"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Elephant (the elephant / the elephants)",
+        "ar": "فيل (الفيل / الأفيال)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Elefante ( L’elefante",
+        "definition": "Elefante ( L’elefante/ gli elefanti)",
+        "alternatives": [
+          "Elefante ( L’elefante",
+          "gli elefanti)"
+        ],
+        "translation": {
+          "en": "Elephant (the elephant / the elephants)",
+          "ar": "فيل (الفيل / الأفيال)"
+        }
+      },
+      "slideNumber": 9,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i5",
+      "it": "Al plurale, l’articolo determinativo «L’» diventa «Gli»",
+      "runs": [
+        {
+          "text": "Al plurale, l’articolo determinativo "
+        },
+        {
+          "text": "«L’» ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "diventa "
+        },
+        {
+          "text": "«Gli»",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "«L'»",
+        "«Gli»"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the definite article \"L'\" (masc.) becomes \"Gli\"",
+        "ar": "في الجمع، تصبح أداة التعريف «L'» للمذكر هي «Gli»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 9,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i6",
+      "it": "( au pluriel, l’article «L’» devient «Gli»)",
+      "runs": [
+        {
+          "text": "( au pluriel, l’article «L’» devient «Gli»)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the article \"L'\" (masculine) becomes \"Gli\"",
+        "ar": "في الجمع، تصبح أداة التعريف «L'» للمذكر هي «Gli»"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 9,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i0",
+      "it": "L’articolo determinativo «La»",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «La»"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"La\"",
+        "ar": "أداة التعريف «La»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 10,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i1",
+      "it": "L’articolo determinativo «la» si usa con le parole femminili singolari che cominciano con consonante",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «la» si usa con le parole "
+        },
+        {
+          "text": "femminili singolari",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "  che cominciano con "
+        },
+        {
+          "text": "consonante",
+          "color": "#7030A0",
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "femminili singolari",
+        "consonante"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"la\" is used with feminine singular words starting with a consonant.",
+        "ar": "تُستخدم أداة التعريف «la» مع الأسماء المؤنثة المفردة التي تبدأ بحرف ساكن."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 10,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i2",
+      "it": "Esempio: Figlia ( La figlia/ Le figlie),",
+      "runs": [
+        {
+          "text": "Esempio: "
+        },
+        {
+          "text": "F",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "iglia ( La "
+        },
+        {
+          "text": "f",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "iglia/ Le figlie), "
+        }
+      ],
+      "grammarTargets": [
+        "Figlia",
+        "figlia"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Example: Daughter (the daughter / the daughters)",
+        "ar": "مثال: ابنة (الابنة / البنات)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Esempio: Figlia ( La figlia",
+        "definition": "Esempio: Figlia ( La figlia/ Le figlie),",
+        "alternatives": [
+          "Esempio: Figlia ( La figlia",
+          "Le figlie),"
+        ],
+        "translation": {
+          "en": "Example: Daughter (the daughter / the daughters)",
+          "ar": "مثال: ابنة (الابنة / البنات)"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i3",
+      "it": "Casa ( La casa/ Le case) ,",
+      "runs": [
+        {
+          "text": "C",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "asa ( La "
+        },
+        {
+          "text": "c",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "asa/ Le case) , "
+        }
+      ],
+      "grammarTargets": [
+        "Casa",
+        "casa"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "House (the house / the houses)",
+        "ar": "منزل (المنزل / المنازل)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Casa ( La casa",
+        "definition": "Casa ( La casa/ Le case) ,",
+        "alternatives": [
+          "Casa ( La casa",
+          "Le case) ,"
+        ],
+        "translation": {
+          "en": "House (the house / the houses)",
+          "ar": "منزل (المنزل / المنازل)"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i4",
+      "it": "Macchina ( La macchina/ Le macchine)",
+      "runs": [
+        {
+          "text": "M",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "acchina ( La "
+        },
+        {
+          "text": "m",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "acchina/ Le macchine)"
+        }
+      ],
+      "grammarTargets": [
+        "Macchina",
+        "macchina"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Car (the car / the cars)",
+        "ar": "سيارة (السيارة / السيارات)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Macchina ( La macchina",
+        "definition": "Macchina ( La macchina/ Le macchine)",
+        "alternatives": [
+          "Macchina ( La macchina",
+          "Le macchine)"
+        ],
+        "translation": {
+          "en": "Car (the car / the cars)",
+          "ar": "سيارة (السيارة / السيارات)"
+        }
+      },
+      "slideNumber": 10,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i5",
+      "it": "Al plurale l’articolo determinativo «La» diventa «Le»",
+      "runs": [
+        {
+          "text": "Al plurale l’articolo determinativo "
+        },
+        {
+          "text": "«La» ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "diventa "
+        },
+        {
+          "text": "«Le»",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "«La»",
+        "«Le»"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the definite article \"La\" becomes \"Le\"",
+        "ar": "في الجمع، تصبح أداة التعريف «La» هي «Le»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 10,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i6",
+      "it": "( au pluriel, l’article «La» devient «Le»)",
+      "runs": [
+        {
+          "text": "( au pluriel, l’article «La» devient «Le»)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the article \"La\" becomes \"Le\"",
+        "ar": "في الجمع، تصبح أداة التعريف «La» هي «Le»"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 10,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i0",
+      "it": "L’articolo determinativo «L’»",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «L’»"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"L'\"",
+        "ar": "أداة التعريف «L'»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 11,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i1",
+      "it": "L’articolo determinativo «L’» si usa con le parole femminili singolari che cominciano con vocale.",
+      "runs": [
+        {
+          "text": "L’articolo determinativo «L’» si usa con le parole "
+        },
+        {
+          "text": "femminili singolari ",
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": "che cominciano con "
+        },
+        {
+          "text": "vocale",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "."
+        }
+      ],
+      "grammarTargets": [
+        "femminili singolari",
+        "vocale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The definite article \"L'\" is used with feminine singular words starting with a vowel.",
+        "ar": "تُستخدم أداة التعريف «L'» مع الأسماء المؤنثة المفردة التي تبدأ بحرف متحرك."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 11,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i2",
+      "it": "Esempio: Infermiera ( L’infermiera/ Le infermiere),",
+      "runs": [
+        {
+          "text": "Esempio: "
+        },
+        {
+          "text": "I",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "nfermiera ( L’"
+        },
+        {
+          "text": "i",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "nfermiera/ Le infermiere), "
+        }
+      ],
+      "grammarTargets": [
+        "Infermiera",
+        "L'infermiera"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Example: Nurse (the nurse / the nurses)",
+        "ar": "مثال: ممرضة (الممرضة / الممرضات)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Esempio: Infermiera ( L’infermiera",
+        "definition": "Esempio: Infermiera ( L’infermiera/ Le infermiere),",
+        "alternatives": [
+          "Esempio: Infermiera ( L’infermiera",
+          "Le infermiere),"
+        ],
+        "translation": {
+          "en": "Example: Nurse (the nurse / the nurses)",
+          "ar": "مثال: ممرضة (الممرضة / الممرضات)"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i3",
+      "it": "Amica ( L’amica/Le amiche),",
+      "runs": [
+        {
+          "text": "A",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "mica ( L’"
+        },
+        {
+          "text": "a",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "mica/Le amiche), "
+        }
+      ],
+      "grammarTargets": [
+        "Amica",
+        "L'amica"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Female friend (the friend / the friends)",
+        "ar": "صديقة (الصديقة / الصديقات)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Amica ( L’amica",
+        "definition": "Amica ( L’amica/Le amiche),",
+        "alternatives": [
+          "Amica ( L’amica",
+          "Le amiche),"
+        ],
+        "translation": {
+          "en": "Female friend (the friend / the friends)",
+          "ar": "صديقة (الصديقة / الصديقات)"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i4",
+      "it": "Isola ( L’isola/ Le isole)",
+      "runs": [
+        {
+          "text": "I",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "sola ( L’"
+        },
+        {
+          "text": "i",
+          "color": "#7030A0",
+          "isTarget": true
+        },
+        {
+          "text": "sola/ Le isole)"
+        }
+      ],
+      "grammarTargets": [
+        "Isola",
+        "L'isola"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Island (the island / the islands)",
+        "ar": "جزيرة (الجزيرة / الجزر)"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Isola ( L’isola",
+        "definition": "Isola ( L’isola/ Le isole)",
+        "alternatives": [
+          "Isola ( L’isola",
+          "Le isole)"
+        ],
+        "translation": {
+          "en": "Island (the island / the islands)",
+          "ar": "جزيرة (الجزيرة / الجزر)"
+        }
+      },
+      "slideNumber": 11,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i5",
+      "it": "Al plurale, l’articolo determinativo «L’» diventa «Le»",
+      "runs": [
+        {
+          "text": "Al plurale, l’articolo determinativo «"
+        },
+        {
+          "text": "L’",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "» diventa «"
+        },
+        {
+          "text": "Le",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "»"
+        }
+      ],
+      "grammarTargets": [
+        "L'",
+        "Le"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the definite article \"L'\" (fem.) becomes \"Le\"",
+        "ar": "في الجمع، تصبح أداة التعريف «L'» للمؤنث هي «Le»"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 11,
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i6",
+      "it": "( au pluriel, l’article «L’» devient «Le»)",
+      "runs": [
+        {
+          "text": "( au pluriel, l’article «L’» devient «Le»)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In the plural, the article \"L'\" (feminine) becomes \"Le\"",
+        "ar": "في الجمع، تصبح أداة التعريف «L'» للمؤنث هي «Le»"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 11,
+      "lessonId": "lezioni-5-6-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezioni-5-6-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "rinascimento",
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "Tetouan",
+        "Tetouan",
+        "squadra"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "Questo",
+        "Due",
+        "Cinque",
+        "Quest'anno"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    },
+    {
+      "id": "lezioni-5-6-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "qui",
+        "qui",
+        "eseguire",
+        "eseguire"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-5-6-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezioni-5-6-g9-s2-i0-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Oggi piove a Casablanca.",
+      "promptTranslation": {
+        "en": "Today it is raining in Casablanca.",
+        "ar": "اليوم تمطر في الدار البيضاء."
+      },
+      "blankSentence": "Oggi ___ a Casablanca.",
+      "options": [
+        "piove",
+        "calcio",
+        "qui",
+        "ha perso"
+      ],
+      "correctAnswer": "piove"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Anche qui, a Tetouan, piove.",
+      "promptTranslation": {
+        "en": "Here in Tetouan, it is raining too.",
+        "ar": "هنا في تطوان تمطر أيضاً."
+      },
+      "blankSentence": "Anche ___, a Tetouan, piove.",
+      "options": [
+        "piove",
+        "ha perso",
+        "calcio",
+        "qui"
+      ],
+      "correctAnswer": "qui"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Anche qui piove a Tetouan.",
+      "promptTranslation": {
+        "en": "It is raining here in Tetouan too.",
+        "ar": "تمطر هنا في تطوان أيضاً."
+      },
+      "blankSentence": "Anche ___ piove a Tetouan.",
+      "options": [
+        "calcio",
+        "ha perso",
+        "qui",
+        "piove"
+      ],
+      "correctAnswer": "qui"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "La squadra italiana di calcio ha perso tre a zero contro il Belgio e ha vinto quattro a uno contro la Turchia.",
+      "promptTranslation": {
+        "en": "The Italian football team lost 3-0 against Belgium and won 4-1 against Turkey.",
+        "ar": "خسر المنتخب الإيطالي لكرة القدم ثلاثة لصفر أمام بلجيكا وفاز أربعة لواحد على تركيا."
+      },
+      "blankSentence": "La squadra italiana di ___ ha perso tre a zero contro il Belgio e ha vinto quattro a uno contro la Turchia.",
+      "options": [
+        "calcio",
+        "qui",
+        "piove",
+        "ha perso"
+      ],
+      "correctAnswer": "calcio"
+    },
+    {
+      "id": "lezioni-5-6-g9-s2-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Giorno/ Giallo/ Ciao/ Cioccolato/ Giovanni",
+      "promptTranslation": {
+        "en": "Day / Yellow / Hello / Chocolate / Giovanni (soft sounds)",
+        "ar": "يوم / أصفر / مرحباً / شوكولاتة / جوفاني"
+      },
+      "blankSentence": "___/ Giallo/ Ciao/ Cioccolato/ Giovanni",
+      "options": [
+        "piove",
+        "calcio",
+        "qui",
+        "Giorno"
+      ],
+      "correctAnswer": "Giorno"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i9-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Non c’è nessuna differenza fra ma e però.",
+      "promptTranslation": {
+        "en": "There is no difference between 'ma' and 'però' (but).",
+        "ar": "لا يوجد فرق بين «ma» و«però» (لكن)."
+      },
+      "blankSentence": "Non c’è nessuna differenza fra ___ e però.",
+      "options": [
+        "ma",
+        "o",
+        "oppure",
+        "e"
+      ],
+      "correctAnswer": "ma"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "L’articolo determinativo «il» si usa con le parole maschili singolari che cominciano con consonante.",
+      "promptTranslation": {
+        "en": "The definite article \"il\" is used with masculine singular words starting with a consonant.",
+        "ar": "تُستخدم أداة التعريف «il» مع الأسماء المذكرة المفردة التي تبدأ بحرف ساكن."
+      },
+      "blankSentence": "L’articolo determinativo «il» si usa con le parole maschili singolari che cominciano con ___.",
+      "options": [
+        "consonante",
+        "piove",
+        "qui",
+        "calcio"
+      ],
+      "correctAnswer": "consonante"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Esempio: Ragazzo ( il ragazzo/ i ragazzi);",
+      "promptTranslation": {
+        "en": "Example: Boy (the boy / the boys)",
+        "ar": "مثال: ولد (الولد / الأولاد)"
+      },
+      "blankSentence": "Esempio: ___ ( il ragazzo/ i ragazzi);",
+      "options": [
+        "piove",
+        "qui",
+        "calcio",
+        "Ragazzo"
+      ],
+      "correctAnswer": "Ragazzo"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Telefono ( il telefono/i telefoni),",
+      "promptTranslation": {
+        "en": "Telephone (the phone / the phones)",
+        "ar": "هاتف (الهاتف / الهواتف)"
+      },
+      "blankSentence": "___ ( il telefono/i telefoni),",
+      "options": [
+        "Telefono",
+        "qui",
+        "calcio",
+        "piove"
+      ],
+      "correctAnswer": "Telefono"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Mare ( il mare/i mari)",
+      "promptTranslation": {
+        "en": "Sea (the sea / the seas)",
+        "ar": "بحر (البحر / البحار)"
+      },
+      "blankSentence": "___ ( il mare/i mari)",
+      "options": [
+        "piove",
+        "Mare",
+        "calcio",
+        "qui"
+      ],
+      "correctAnswer": "Mare"
+    },
+    {
+      "id": "lezioni-5-6-g9-s7-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Al plurale, l’articolo determinativo «il» diventa «i»",
+      "promptTranslation": {
+        "en": "In the plural, the definite article \"il\" becomes \"i\"",
+        "ar": "في الجمع، تصبح أداة التعريف «il» هي «i»"
+      },
+      "blankSentence": "Al plurale, l’articolo determinativo ___ diventa «i»",
+      "options": [
+        "qui",
+        "piove",
+        "«il»",
+        "calcio"
+      ],
+      "correctAnswer": "«il»"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "L’articolo determinativo «Lo» si usa con le parole maschili singolari che cominciano con",
+      "promptTranslation": {
+        "en": "The definite article \"Lo\" is used with masculine singular words starting with...",
+        "ar": "تُستخدم أداة التعريف «Lo» مع الأسماء المذكرة المفردة التي تبدأ بـ..."
+      },
+      "blankSentence": "L’articolo determinativo «___ si usa con le parole maschili singolari che cominciano con",
+      "options": [
+        "calcio",
+        "Lo»",
+        "piove",
+        "qui"
+      ],
+      "correctAnswer": "Lo»"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Esempio: Schermo ( Lo schermo/ gli schermi), Psicologo ( Lo Psicologo/ gli psicologhi)",
+      "promptTranslation": {
+        "en": "Example: Screen (the screen / the screens), Psychologist",
+        "ar": "مثال: شاشة (الشاشة / الشاشات)، طبيب نفسي"
+      },
+      "blankSentence": "Esempio: ___ ( Lo schermo/ gli schermi), Psicologo ( Lo Psicologo/ gli psicologhi)",
+      "options": [
+        "piove",
+        "qui",
+        "calcio",
+        "Schermo"
+      ],
+      "correctAnswer": "Schermo"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Zio ( Lo zio/ gli zii)",
+      "promptTranslation": {
+        "en": "Uncle (the uncle / the uncles)",
+        "ar": "عم / خال (العم / الأعمام)"
+      },
+      "blankSentence": "___ ( Lo zio/ gli zii)",
+      "options": [
+        "zio",
+        "qui",
+        "calcio",
+        "piove"
+      ],
+      "correctAnswer": "zio"
+    },
+    {
+      "id": "lezioni-5-6-g9-s8-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Al plurale l’articolo determinativo «Lo» diventa «Gli»",
+      "promptTranslation": {
+        "en": "In the plural, the definite article \"Lo\" becomes \"Gli\"",
+        "ar": "في الجمع، تصبح أداة التعريف «Lo» هي «Gli»"
+      },
+      "blankSentence": "Al plurale l’articolo determinativo ___ diventa «Gli»",
+      "options": [
+        "calcio",
+        "«Lo»",
+        "piove",
+        "qui"
+      ],
+      "correctAnswer": "«Lo»"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "L’articolo determinativo «L’» si usa con le parole maschili singolari che cominciano con vocale.",
+      "promptTranslation": {
+        "en": "The definite article \"L'\" is used with masculine singular words starting with a vowel.",
+        "ar": "تُستخدم أداة التعريف «L'» مع الأسماء المذكرة المفردة التي تبدأ بحرف متحرك."
+      },
+      "blankSentence": "L’articolo determinativo «L’» si usa con le parole maschili singolari che cominciano con ___.",
+      "options": [
+        "qui",
+        "calcio",
+        "vocale",
+        "piove"
+      ],
+      "correctAnswer": "vocale"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Esempio : Amico ( L’amico/ gli amici),",
+      "promptTranslation": {
+        "en": "Example: Friend (the friend / the friends)",
+        "ar": "مثال: صديق (الصديق / الأصدقاء)"
+      },
+      "blankSentence": "Esempio : ___ ( L’amico/ gli amici),",
+      "options": [
+        "calcio",
+        "Amico",
+        "piove",
+        "qui"
+      ],
+      "correctAnswer": "Amico"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Albero ( L’albero/ gli alberi)",
+      "promptTranslation": {
+        "en": "Tree (the tree / the trees)",
+        "ar": "شجرة (الشجرة / الأشجار)"
+      },
+      "blankSentence": "___ ( L’albero/ gli alberi)",
+      "options": [
+        "Albero",
+        "qui",
+        "piove",
+        "calcio"
+      ],
+      "correctAnswer": "Albero"
+    },
+    {
+      "id": "lezioni-5-6-g9-s9-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Elefante ( L’elefante/ gli elefanti)",
+      "promptTranslation": {
+        "en": "Elephant (the elephant / the elephants)",
+        "ar": "فيل (الفيل / الأفيال)"
+      },
+      "blankSentence": "___ ( L’elefante/ gli elefanti)",
+      "options": [
+        "piove",
+        "calcio",
+        "qui",
+        "Elefante"
+      ],
+      "correctAnswer": "Elefante"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "L’articolo determinativo «la» si usa con le parole femminili singolari che cominciano con consonante",
+      "promptTranslation": {
+        "en": "The definite article \"la\" is used with feminine singular words starting with a consonant.",
+        "ar": "تُستخدم أداة التعريف «la» مع الأسماء المؤنثة المفردة التي تبدأ بحرف ساكن."
+      },
+      "blankSentence": "L’articolo determinativo «la» si usa con le parole ___ che cominciano con consonante",
+      "options": [
+        "femminili singolari",
+        "piove",
+        "qui",
+        "calcio"
+      ],
+      "correctAnswer": "femminili singolari"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Esempio: Figlia ( La figlia/ Le figlie),",
+      "promptTranslation": {
+        "en": "Example: Daughter (the daughter / the daughters)",
+        "ar": "مثال: ابنة (الابنة / البنات)"
+      },
+      "blankSentence": "Esempio: ___ ( La figlia/ Le figlie),",
+      "options": [
+        "piove",
+        "qui",
+        "calcio",
+        "Figlia"
+      ],
+      "correctAnswer": "Figlia"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Casa ( La casa/ Le case) ,",
+      "promptTranslation": {
+        "en": "House (the house / the houses)",
+        "ar": "منزل (المنزل / المنازل)"
+      },
+      "blankSentence": "___ ( La casa/ Le case) ,",
+      "options": [
+        "Casa",
+        "qui",
+        "calcio",
+        "piove"
+      ],
+      "correctAnswer": "Casa"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Macchina ( La macchina/ Le macchine)",
+      "promptTranslation": {
+        "en": "Car (the car / the cars)",
+        "ar": "سيارة (السيارة / السيارات)"
+      },
+      "blankSentence": "___ ( La macchina/ Le macchine)",
+      "options": [
+        "piove",
+        "Macchina",
+        "calcio",
+        "qui"
+      ],
+      "correctAnswer": "Macchina"
+    },
+    {
+      "id": "lezioni-5-6-g9-s10-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Al plurale l’articolo determinativo «La» diventa «Le»",
+      "promptTranslation": {
+        "en": "In the plural, the definite article \"La\" becomes \"Le\"",
+        "ar": "في الجمع، تصبح أداة التعريف «La» هي «Le»"
+      },
+      "blankSentence": "Al plurale l’articolo determinativo ___ diventa «Le»",
+      "options": [
+        "qui",
+        "piove",
+        "«La»",
+        "calcio"
+      ],
+      "correctAnswer": "«La»"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "L’articolo determinativo «L’» si usa con le parole femminili singolari che cominciano con vocale.",
+      "promptTranslation": {
+        "en": "The definite article \"L'\" is used with feminine singular words starting with a vowel.",
+        "ar": "تُستخدم أداة التعريف «L'» مع الأسماء المؤنثة المفردة التي تبدأ بحرف متحرك."
+      },
+      "blankSentence": "L’articolo determinativo «L’» si usa con le parole ___ che cominciano con vocale.",
+      "options": [
+        "calcio",
+        "femminili singolari",
+        "piove",
+        "qui"
+      ],
+      "correctAnswer": "femminili singolari"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Esempio: Infermiera ( L’infermiera/ Le infermiere),",
+      "promptTranslation": {
+        "en": "Example: Nurse (the nurse / the nurses)",
+        "ar": "مثال: ممرضة (الممرضة / الممرضات)"
+      },
+      "blankSentence": "Esempio: ___ ( L’infermiera/ Le infermiere),",
+      "options": [
+        "Infermiera",
+        "piove",
+        "qui",
+        "calcio"
+      ],
+      "correctAnswer": "Infermiera"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Amica ( L’amica/Le amiche),",
+      "promptTranslation": {
+        "en": "Female friend (the friend / the friends)",
+        "ar": "صديقة (الصديقة / الصديقات)"
+      },
+      "blankSentence": "___ ( L’amica/Le amiche),",
+      "options": [
+        "piove",
+        "qui",
+        "calcio",
+        "Amica"
+      ],
+      "correctAnswer": "Amica"
+    },
+    {
+      "id": "lezioni-5-6-g9-s11-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Isola ( L’isola/ Le isole)",
+      "promptTranslation": {
+        "en": "Island (the island / the islands)",
+        "ar": "جزيرة (الجزيرة / الجزر)"
+      },
+      "blankSentence": "___ ( L’isola/ Le isole)",
+      "options": [
+        "Isola",
+        "qui",
+        "calcio",
+        "piove"
+      ],
+      "correctAnswer": "Isola"
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i1-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Souhail, mi senti?",
+      "promptTranslation": {
+        "en": "Souhail, can you hear me?",
+        "ar": "سهيل، هل تسمعني؟"
+      },
+      "options": [
+        "No, non ti sentiamo.",
+        "Prego! È il minimo.",
+        "Si, ti sentiamo.",
+        "Si, ti sento."
+      ],
+      "correctAnswer": "Si, ti sento."
+    },
+    {
+      "id": "lezioni-5-6-g9-s3-i3-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Ragazzi, mi sentite?",
+      "promptTranslation": {
+        "en": "Guys, can you hear me?",
+        "ar": "يا شباب، هل تسمعونني؟"
+      },
+      "options": [
+        "Si, ti sentiamo.",
+        "No, non ti sentiamo.",
+        "Si, ti sento.",
+        "Prego! È il minimo."
+      ],
+      "correctAnswer": "No, non ti sentiamo."
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i6-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Grazie Souhail per la proposta…",
+      "promptTranslation": {
+        "en": "Thank you, Souhail, for the proposal...",
+        "ar": "شكراً يا سهيل على الاقتراح..."
+      },
+      "options": [
+        "Si, ti sento.",
+        "No, non ti sentiamo.",
+        "Si, ti sentiamo.",
+        "Prego! È il minimo."
+      ],
+      "correctAnswer": "Prego! È il minimo."
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i10-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Soufiane, mi senti?",
+      "promptTranslation": {
+        "en": "Soufiane, can you hear me?",
+        "ar": "سفيان، هل تسمعني؟"
+      },
+      "options": [
+        "Si, ti sento.",
+        "Prego! È il minimo.",
+        "No, non ti sentiamo.",
+        "Si, ti sentiamo."
+      ],
+      "correctAnswer": "Si, ti sento."
+    },
+    {
+      "id": "lezioni-5-6-g9-s4-i12-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-5-6-g9",
+      "promptIt": "Ragazzi, mi sentite?",
+      "promptTranslation": {
+        "en": "Guys, can you hear me?",
+        "ar": "يا شباب، هل تسمعونني؟"
+      },
+      "options": [
+        "Si, ti sentiamo.",
+        "Prego! È il minimo.",
+        "No, non ti sentiamo.",
+        "Si, ti sento."
+      ],
+      "correctAnswer": "Si, ti sentiamo."
+    }
+  ]
+}

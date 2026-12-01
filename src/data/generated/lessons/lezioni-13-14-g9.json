@@ -1,0 +1,2729 @@
+{
+  "id": "lezioni-13-14-g9",
+  "order": 8,
+  "title": "Lezioni 13 & 14",
+  "subtitle": {
+    "en": "Availability, Days of Week & Client Meetings",
+    "ar": "التفرغ وأيام الأسبوع واجتماعات العملاء"
+  },
+  "sourceFile": "Lezioni 13 & 14 G9.pptx",
+  "slideCount": 11,
+  "wordCount": 152,
+  "clientPhraseCount": 23,
+  "imageCount": 3,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Buona guarigione",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-13-14-g9-s2-i0",
+          "it": "Buona guarigione",
+          "runs": [
+            {
+              "text": "Buona guarigione"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Get well soon",
+            "ar": "أتمنى لك الشفاء العاجل"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i1",
+          "it": "ieri Barcellona ha perso contro il Real Madrid",
+          "runs": [
+            {
+              "text": "ieri Barcellona "
+            },
+            {
+              "text": "ha perso ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "contro il Real Madrid"
+            }
+          ],
+          "grammarTargets": [
+            "ha perso"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Yesterday Barcelona lost against Real Madrid.",
+            "ar": "أمس خسر برشلونة أمام ريال مدريد."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i2",
+          "it": "ieri - Oggi - Domani - Dopo domani",
+          "runs": [
+            {
+              "text": "ieri - Oggi - Domani  - Dopo domani"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Yesterday - Today - Tomorrow - Day after tomorrow",
+            "ar": "أمس - اليوم - غداً - بعد غد"
+          },
+          "category": "sequence",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "sequenceItems": [
+            {
+              "it": "ieri",
+              "translation": {
+                "en": "Yesterday",
+                "ar": "أمس"
+              }
+            },
+            {
+              "it": "Oggi",
+              "translation": {
+                "en": "Today",
+                "ar": "اليوم"
+              }
+            },
+            {
+              "it": "Domani",
+              "translation": {
+                "en": "Tomorrow",
+                "ar": "غداً"
+              }
+            },
+            {
+              "it": "Dopo domani",
+              "translation": {
+                "en": "The day after tomorrow",
+                "ar": "بعد غد"
+              }
+            }
+          ],
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i3",
+          "it": "Nella ( in+la ) classe d’italiano c’è un collaboratore che si chiama Badr.",
+          "runs": [
+            {
+              "text": "Nella ( in+la ) classe d’italiano "
+            },
+            {
+              "text": "c’è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " un collaboratore che si chiama Badr."
+            }
+          ],
+          "grammarTargets": [
+            "c'è"
+          ],
+          "grammarBreakdowns": [
+            {
+              "token": "Nella",
+              "explanation": "in + la"
+            }
+          ],
+          "translation": {
+            "en": "In the Italian class there is a collaborator named Badr.",
+            "ar": "في حصة الإيطالية يوجد متعاون اسمه بدر."
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i4",
+          "it": "Nel (in+il) mio giardino c’è un giardiniere.",
+          "runs": [
+            {
+              "text": "Nel (in+il) mio giardino "
+            },
+            {
+              "text": "c’è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " un giardiniere."
+            }
+          ],
+          "grammarTargets": [
+            "c'è"
+          ],
+          "grammarBreakdowns": [
+            {
+              "token": "Nel",
+              "explanation": "in + il"
+            }
+          ],
+          "translation": {
+            "en": "In my garden there is a gardener.",
+            "ar": "في حديقتي يوجد بستاني."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i5",
+          "it": "Nel (in+il) mio giardino ci sono molti giardinieri.",
+          "runs": [
+            {
+              "text": "Nel (in+il) mio giardino "
+            },
+            {
+              "text": "ci sono",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " molti giardinieri."
+            }
+          ],
+          "grammarTargets": [
+            "ci sono"
+          ],
+          "grammarBreakdowns": [
+            {
+              "token": "Nel",
+              "explanation": "in + il"
+            }
+          ],
+          "translation": {
+            "en": "In my garden there are many gardeners.",
+            "ar": "في حديقتي يوجد الكثير من البستانيين."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i6",
+          "it": "Non c’è problema!",
+          "runs": [
+            {
+              "text": "Non "
+            },
+            {
+              "text": "c’è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " problema!"
+            }
+          ],
+          "grammarTargets": [
+            "c'è"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "No problem!",
+            "ar": "لا توجد مشكلة!"
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i7",
+          "it": "Grazie mille/ Grazie infinite — Prego.",
+          "runs": [
+            {
+              "text": "Grazie mille/ Grazie infinite "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Thanks a lot / Thank you infinitely — You're welcome.",
+            "ar": "شكراً جزيلاً / شكراً بلا حدود — عفواً."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "dialoguePair": {
+            "prompt": "Grazie mille/ Grazie infinite",
+            "promptTranslation": {
+              "en": "Thanks a lot / Thank you infinitely",
+              "ar": "شكراً جزيلاً / شكراً بلا حدود"
+            },
+            "replies": [
+              {
+                "it": "Prego.",
+                "translation": {
+                  "en": "You're welcome.",
+                  "ar": "عفواً."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i9",
+          "it": "Debole= Sono malato, mi sento debole e stanco.",
+          "runs": [
+            {
+              "text": "Debole= Sono malato, mi sento debole e stanco. "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Weak = I am sick, I feel weak and tired.",
+            "ar": "ضعيف = أنا مريض، أشعر بالضعف والتعب."
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Debole",
+            "definition": "Sono malato, mi sento debole e stanco.",
+            "translation": {
+              "en": "Weak = I am sick, I feel weak and tired.",
+              "ar": "ضعيف = أنا مريض، أشعر بالضعف والتعب."
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i10",
+          "it": "Scarso= Paolo è scarso in matematica.",
+          "runs": [
+            {
+              "text": "Scarso= Paolo è scarso in matematica. "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Weak/Poor = Paolo is weak at math.",
+            "ar": "ضعيف (في مادة) = باولو ضعيف في الرياضيات."
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Scarso",
+            "definition": "Paolo è scarso in matematica.",
+            "translation": {
+              "en": "Weak/Poor = Paolo is weak at math.",
+              "ar": "ضعيف (في مادة) = باولو ضعيف في الرياضيات."
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s2-i11",
+          "it": "Come stai? — Sto migliorando. — Sto meglio.",
+          "runs": [
+            {
+              "text": "Come stai?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "How are you? — I am improving. — I feel better.",
+            "ar": "كيف حالك؟ — أنا أتحسن. — أشعر بتحسن."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "dialoguePair": {
+            "prompt": "Come stai?",
+            "promptTranslation": {
+              "en": "How are you?",
+              "ar": "كيف حالك؟"
+            },
+            "replies": [
+              {
+                "it": "Sto migliorando.",
+                "translation": {
+                  "en": "I am improving.",
+                  "ar": "أنا أتحسن."
+                }
+              },
+              {
+                "it": "Sto meglio.",
+                "translation": {
+                  "en": "I feel better.",
+                  "ar": "أشعر بتحسن."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-13-14-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "Yassir, come va Giovanni?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-13-14-g9-s3-i0",
+          "it": "Yassir, come va Giovanni? — è in vacanza.",
+          "runs": [
+            {
+              "text": "Yassir, come va Giovanni?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Yassir, how is Giovanni doing? — He/she is on vacation.",
+            "ar": "ياسر، كيف حال جوفاني؟ — هو / هي في عطلة."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "dialoguePair": {
+            "prompt": "Yassir, come va Giovanni?",
+            "promptTranslation": {
+              "en": "Yassir, how is Giovanni doing?",
+              "ar": "ياسر، كيف حال جوفاني؟"
+            },
+            "replies": [
+              {
+                "it": "è in vacanza.",
+                "translation": {
+                  "en": "He/she is on vacation.",
+                  "ar": "هو / هي في عطلة."
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i2",
+          "it": "Souhail, sei in vacanza? — No, non sono in vacanza.",
+          "runs": [
+            {
+              "text": "Souhail, sei in vacanza?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Souhail, are you on vacation? — No, I am not on vacation.",
+            "ar": "سهيل، هل أنت في عطلة؟ — لا، لست في عطلة."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "dialoguePair": {
+            "prompt": "Souhail, sei in vacanza?",
+            "promptTranslation": {
+              "en": "Souhail, are you on vacation?",
+              "ar": "سهيل، هل أنت في عطلة؟"
+            },
+            "replies": [
+              {
+                "it": "No, non sono in vacanza.",
+                "translation": {
+                  "en": "No, I am not on vacation.",
+                  "ar": "لا، لست في عطلة."
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i4",
+          "it": "Souhail è in vacanza.",
+          "runs": [
+            {
+              "text": "Souhail è in vacanza."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Souhail is on vacation.",
+            "ar": "سهيل في عطلة."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i5",
+          "it": "Sì/ No",
+          "runs": [
+            {
+              "text": "Sì/ No"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Yes / No",
+            "ar": "نعم / لا"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Sì",
+            "definition": "Sì/ No",
+            "alternatives": [
+              "Sì",
+              "No"
+            ],
+            "translation": {
+              "en": "Yes / No",
+              "ar": "نعم / لا"
+            }
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i6",
+          "it": "Qualcuno per leggere le frasi",
+          "runs": [
+            {
+              "text": "Qualcuno per leggere le frasi"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Someone to read the sentences",
+            "ar": "شخص ما لقراءة الجمل"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i7",
+          "it": "È molto facile per il cervello umano seguire la logica…",
+          "runs": [
+            {
+              "text": "È molto facile per il cervello umano seguire la logica…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It is very easy for the human brain to follow logic...",
+            "ar": "من السهل جداً على العقل البشري اتباع المنطق..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i8",
+          "it": "Uomo/ uomo",
+          "runs": [
+            {
+              "text": "Uomo/ uomo "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Man / man",
+            "ar": "رجل / إنسان"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Uomo",
+            "definition": "Uomo/ uomo",
+            "alternatives": [
+              "Uomo",
+              "uomo"
+            ],
+            "translation": {
+              "en": "Man / man",
+              "ar": "رجل / إنسان"
+            }
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i9",
+          "it": "Lisa è una donna italiana , Mustafa è un uomo marocchino.",
+          "runs": [
+            {
+              "text": "Lisa è una donna italiana , Mustafa è un uomo marocchino. "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Lisa is an Italian woman, Mustafa is a Moroccan man.",
+            "ar": "ليزا امرأة إيطالية، ومصطفى رجل مغربي."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i10",
+          "it": "Real Madrid o Barcellona ?",
+          "runs": [
+            {
+              "text": "Real Madrid "
+            },
+            {
+              "text": "o",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " Barcellona ?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Real Madrid or Barcelona?",
+            "ar": "ريال مدريد أم برشلونة؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s3-i11",
+          "it": "Real Madrid oppure Barcellona ?",
+          "runs": [
+            {
+              "text": "Real Madrid "
+            },
+            {
+              "text": "oppure",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " Barcellona ?"
+            }
+          ],
+          "grammarTargets": [
+            "oppure"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Real Madrid or else Barcelona?",
+            "ar": "ريال مدريد أو برشلونة؟"
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-13-14-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Slide 4",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-13-14-g9-s4-i0",
+          "it": "Studio l’italiano da quattro mesi, e due settimane.",
+          "runs": [
+            {
+              "text": "Studio l’italiano da quattro mesi, e due settimane."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I have been studying Italian for four months and two weeks.",
+            "ar": "أدرس الإيطالية منذ أربعة أشهر وأسبوعين."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s4-i1",
+          "it": "Studio l’italiano un’ora e mezzo al giorno.",
+          "runs": [
+            {
+              "text": "Studio l’italiano un’ora e mezzo al giorno."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I study Italian for an hour and a half per day.",
+            "ar": "أدرس الإيطالية ساعة ونصف في اليوم."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s4-i2",
+          "it": "Ho passato tre giorni e cinque ore a Tetouan.",
+          "runs": [
+            {
+              "text": "Ho passato tre giorni e cinque ore a Tetouan."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I spent three days and five hours in Tetouan.",
+            "ar": "قضيت ثلاثة أيام وخمس ساعات في تطوان."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s4-i3",
+          "it": "Ascoltiamo di nuovo per favore?",
+          "runs": [
+            {
+              "text": "Ascoltiamo di nuovo per favore?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Shall we listen again, please?",
+            "ar": "هل نستمع مرة أخرى من فضلك؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 4,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s4-i4",
+          "it": "Possiamo ascoltare di nuovo per favore? — Certo!",
+          "runs": [
+            {
+              "text": "Possiamo ascoltare di nuovo per favore?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Can we listen again, please? — Of course! / Sure!",
+            "ar": "هل يمكننا الاستماع مرة أخرى من فضلك؟ — بالتأكيد!"
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Possiamo ascoltare di nuovo per favore?",
+            "promptTranslation": {
+              "en": "Can we listen again, please?",
+              "ar": "هل يمكننا الاستماع مرة أخرى من فضلك؟"
+            },
+            "replies": [
+              {
+                "it": "Certo!",
+                "translation": {
+                  "en": "Of course! / Sure!",
+                  "ar": "بالتأكيد!"
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s4-i6",
+          "it": "Puoi ripetere per favore?",
+          "runs": [
+            {
+              "text": "Puoi ripetere per favore?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Can you repeat, please?",
+            "ar": "هل يمكنك الإعادة من فضلك؟"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 4,
+          "lessonId": "lezioni-13-14-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "title": "i giorni della settimana",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-13-14-g9-s5-seq-days",
+          "it": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica",
+          "runs": [
+            {
+              "text": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Days of the week: Monday to Sunday",
+            "ar": "أيام الأسبوع: من الإثنين إلى الأحد"
+          },
+          "category": "sequence",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "sequenceItems": [
+            {
+              "it": "Lunedì",
+              "translation": {
+                "en": "Monday",
+                "ar": "الإثنين"
+              }
+            },
+            {
+              "it": "Martedì",
+              "translation": {
+                "en": "Tuesday",
+                "ar": "الثلاثاء"
+              }
+            },
+            {
+              "it": "Mercoledì",
+              "translation": {
+                "en": "Wednesday",
+                "ar": "الأربعاء"
+              }
+            },
+            {
+              "it": "Giovedì",
+              "translation": {
+                "en": "Thursday",
+                "ar": "الخميس"
+              }
+            },
+            {
+              "it": "Venerdì",
+              "translation": {
+                "en": "Friday",
+                "ar": "الجمعة"
+              }
+            },
+            {
+              "it": "Sabato",
+              "translation": {
+                "en": "Saturday",
+                "ar": "السبت"
+              }
+            },
+            {
+              "it": "Domenica",
+              "translation": {
+                "en": "Sunday",
+                "ar": "الأحد"
+              }
+            }
+          ],
+          "slideNumber": 5,
+          "lessonId": "lezioni-13-14-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "title": "in questo caso possiamo fare la lezione domani.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-13-14-g9-s6-i0",
+          "it": "in questo caso possiamo fare la lezione domani.",
+          "runs": [
+            {
+              "text": "in questo caso possiamo fare la lezione domani."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In this case we can have the lesson tomorrow.",
+            "ar": "في هذه الحالة يمكننا عمل الدرس غداً."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i1",
+          "it": "in ogni caso, sono disponibile per voi.",
+          "runs": [
+            {
+              "text": "in ogni caso, sono disponibile per voi."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "In any case, I am available for you.",
+            "ar": "على أي حال، أنا متاح لكم."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i2",
+          "it": "Ci sono molti casi urgenti.",
+          "runs": [
+            {
+              "text": "Ci sono molti casi urgenti."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "There are many urgent cases.",
+            "ar": "هناك الكثير من الحالات العاجلة."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i3",
+          "it": "State imparando in modo corretto l’italiano.",
+          "runs": [
+            {
+              "text": "State imparando  ",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": "in modo corretto l’italiano."
+            }
+          ],
+          "grammarTargets": [
+            "State imparando"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "You all are learning Italian in the right way.",
+            "ar": "أنتم تتعلمون الإيطالية بالطريقة الصحيحة."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i4",
+          "it": "Riunione quotidiana",
+          "runs": [
+            {
+              "text": "Riunione quotidiana"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Daily meeting",
+            "ar": "اجتماع يومي"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i5",
+          "it": "Riunione settimanale",
+          "runs": [
+            {
+              "text": "Riunione settimanale "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Weekly meeting",
+            "ar": "اجتماع أسبوعي"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i6",
+          "it": "Riunione mensile",
+          "runs": [
+            {
+              "text": "Riunione mensile "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Monthly meeting",
+            "ar": "اجتماع شهري"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i7",
+          "it": "Riunione annuale",
+          "runs": [
+            {
+              "text": "Riunione annuale"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Annual meeting",
+            "ar": "اجتماع سنوي"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i8",
+          "it": "Con Claudio ho due riunioni per/ alla settimana.",
+          "runs": [
+            {
+              "text": "Con Claudio ho due riunioni per/ alla settimana."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "With Claudio I have two meetings per week.",
+            "ar": "مع كلاوديو لديّ اجتماعات مرتين في الأسبوع."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "vocabEntry": {
+            "term": "Con Claudio ho due riunioni per",
+            "definition": "Con Claudio ho due riunioni per/ alla settimana.",
+            "alternatives": [
+              "Con Claudio ho due riunioni per",
+              "alla settimana."
+            ],
+            "translation": {
+              "en": "With Claudio I have two meetings per week.",
+              "ar": "مع كلاوديو لديّ اجتماعات مرتين في الأسبوع."
+            }
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i9",
+          "it": "Ho due riunioni per settimana con Claudio.",
+          "runs": [
+            {
+              "text": "Ho due riunioni per settimana con Claudio."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I have two meetings per week with Claudio.",
+            "ar": "لديّ اجتماعات مرتين في الأسبوع مع كلاوديو."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i10",
+          "it": "io e Abdelaziz abbiamo una riunione quotidiana con il cliente. Ma Yasser ha una settimanale.",
+          "runs": [
+            {
+              "text": "io e Abdelaziz abbiamo una riunione quotidiana con il cliente. Ma Yasser ha una settimanale."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Abdelaziz and I have a daily meeting with the client. But Yasser has a weekly one.",
+            "ar": "أنا وعبد العزيز لدينا اجتماع يومي مع العميل، أما ياسر فلديه اجتماع أسبوعي."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i11",
+          "it": "Souhail, non esitare di chiedere. — Va bene, non esito di chiedere.",
+          "runs": [
+            {
+              "text": "Souhail, "
+            },
+            {
+              "text": "non esit",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "are",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": " ",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "di chiedere."
+            }
+          ],
+          "grammarTargets": [
+            "non esitare"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Souhail, don't hesitate to ask. — Okay, I won't hesitate to ask.",
+            "ar": "سهيل، لا تتردد في السؤال. — حسناً، لن أتردد في السؤال."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "Souhail, non esitare di chiedere.",
+            "promptTranslation": {
+              "en": "Souhail, don't hesitate to ask.",
+              "ar": "سهيل، لا تتردد في السؤال."
+            },
+            "replies": [
+              {
+                "it": "Va bene, non esito di chiedere.",
+                "translation": {
+                  "en": "Okay, I won't hesitate to ask.",
+                  "ar": "حسناً، لن أتردد في السؤال."
+                }
+              }
+            ]
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        },
+        {
+          "id": "lezioni-13-14-g9-s6-i13",
+          "it": "Dembelé è una persona di colore.",
+          "runs": [
+            {
+              "text": "Dembelé è una persona di colore."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Dembélé is a person of color.",
+            "ar": "ديمبيلي شخص من ذوي البشرة السمراء."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 6,
+          "lessonId": "lezioni-13-14-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 8,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 9,
+      "title": "Slide 9",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-13-14-g9/slide-9-image1.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 10,
+      "title": "Slide 10",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-13-14-g9/slide-10-image2.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 11,
+      "title": "Slide 11",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-13-14-g9/slide-11-image3.png"
+      ],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezioni-13-14-g9-s2-i0",
+      "it": "Buona guarigione",
+      "runs": [
+        {
+          "text": "Buona guarigione"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Get well soon",
+        "ar": "أتمنى لك الشفاء العاجل"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i1",
+      "it": "ieri Barcellona ha perso contro il Real Madrid",
+      "runs": [
+        {
+          "text": "ieri Barcellona "
+        },
+        {
+          "text": "ha perso ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "contro il Real Madrid"
+        }
+      ],
+      "grammarTargets": [
+        "ha perso"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yesterday Barcelona lost against Real Madrid.",
+        "ar": "أمس خسر برشلونة أمام ريال مدريد."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i2",
+      "it": "ieri - Oggi - Domani - Dopo domani",
+      "runs": [
+        {
+          "text": "ieri - Oggi - Domani  - Dopo domani"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yesterday - Today - Tomorrow - Day after tomorrow",
+        "ar": "أمس - اليوم - غداً - بعد غد"
+      },
+      "category": "sequence",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "sequenceItems": [
+        {
+          "it": "ieri",
+          "translation": {
+            "en": "Yesterday",
+            "ar": "أمس"
+          }
+        },
+        {
+          "it": "Oggi",
+          "translation": {
+            "en": "Today",
+            "ar": "اليوم"
+          }
+        },
+        {
+          "it": "Domani",
+          "translation": {
+            "en": "Tomorrow",
+            "ar": "غداً"
+          }
+        },
+        {
+          "it": "Dopo domani",
+          "translation": {
+            "en": "The day after tomorrow",
+            "ar": "بعد غد"
+          }
+        }
+      ],
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i3",
+      "it": "Nella ( in+la ) classe d’italiano c’è un collaboratore che si chiama Badr.",
+      "runs": [
+        {
+          "text": "Nella ( in+la ) classe d’italiano "
+        },
+        {
+          "text": "c’è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " un collaboratore che si chiama Badr."
+        }
+      ],
+      "grammarTargets": [
+        "c'è"
+      ],
+      "grammarBreakdowns": [
+        {
+          "token": "Nella",
+          "explanation": "in + la"
+        }
+      ],
+      "translation": {
+        "en": "In the Italian class there is a collaborator named Badr.",
+        "ar": "في حصة الإيطالية يوجد متعاون اسمه بدر."
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i4",
+      "it": "Nel (in+il) mio giardino c’è un giardiniere.",
+      "runs": [
+        {
+          "text": "Nel (in+il) mio giardino "
+        },
+        {
+          "text": "c’è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " un giardiniere."
+        }
+      ],
+      "grammarTargets": [
+        "c'è"
+      ],
+      "grammarBreakdowns": [
+        {
+          "token": "Nel",
+          "explanation": "in + il"
+        }
+      ],
+      "translation": {
+        "en": "In my garden there is a gardener.",
+        "ar": "في حديقتي يوجد بستاني."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i5",
+      "it": "Nel (in+il) mio giardino ci sono molti giardinieri.",
+      "runs": [
+        {
+          "text": "Nel (in+il) mio giardino "
+        },
+        {
+          "text": "ci sono",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " molti giardinieri."
+        }
+      ],
+      "grammarTargets": [
+        "ci sono"
+      ],
+      "grammarBreakdowns": [
+        {
+          "token": "Nel",
+          "explanation": "in + il"
+        }
+      ],
+      "translation": {
+        "en": "In my garden there are many gardeners.",
+        "ar": "في حديقتي يوجد الكثير من البستانيين."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i6",
+      "it": "Non c’è problema!",
+      "runs": [
+        {
+          "text": "Non "
+        },
+        {
+          "text": "c’è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " problema!"
+        }
+      ],
+      "grammarTargets": [
+        "c'è"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "No problem!",
+        "ar": "لا توجد مشكلة!"
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i7",
+      "it": "Grazie mille/ Grazie infinite — Prego.",
+      "runs": [
+        {
+          "text": "Grazie mille/ Grazie infinite "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thanks a lot / Thank you infinitely — You're welcome.",
+        "ar": "شكراً جزيلاً / شكراً بلا حدود — عفواً."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Grazie mille/ Grazie infinite",
+        "promptTranslation": {
+          "en": "Thanks a lot / Thank you infinitely",
+          "ar": "شكراً جزيلاً / شكراً بلا حدود"
+        },
+        "replies": [
+          {
+            "it": "Prego.",
+            "translation": {
+              "en": "You're welcome.",
+              "ar": "عفواً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i9",
+      "it": "Debole= Sono malato, mi sento debole e stanco.",
+      "runs": [
+        {
+          "text": "Debole= Sono malato, mi sento debole e stanco. "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Weak = I am sick, I feel weak and tired.",
+        "ar": "ضعيف = أنا مريض، أشعر بالضعف والتعب."
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Debole",
+        "definition": "Sono malato, mi sento debole e stanco.",
+        "translation": {
+          "en": "Weak = I am sick, I feel weak and tired.",
+          "ar": "ضعيف = أنا مريض، أشعر بالضعف والتعب."
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i10",
+      "it": "Scarso= Paolo è scarso in matematica.",
+      "runs": [
+        {
+          "text": "Scarso= Paolo è scarso in matematica. "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Weak/Poor = Paolo is weak at math.",
+        "ar": "ضعيف (في مادة) = باولو ضعيف في الرياضيات."
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Scarso",
+        "definition": "Paolo è scarso in matematica.",
+        "translation": {
+          "en": "Weak/Poor = Paolo is weak at math.",
+          "ar": "ضعيف (في مادة) = باولو ضعيف في الرياضيات."
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i11",
+      "it": "Come stai? — Sto migliorando. — Sto meglio.",
+      "runs": [
+        {
+          "text": "Come stai?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "How are you? — I am improving. — I feel better.",
+        "ar": "كيف حالك؟ — أنا أتحسن. — أشعر بتحسن."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Come stai?",
+        "promptTranslation": {
+          "en": "How are you?",
+          "ar": "كيف حالك؟"
+        },
+        "replies": [
+          {
+            "it": "Sto migliorando.",
+            "translation": {
+              "en": "I am improving.",
+              "ar": "أنا أتحسن."
+            }
+          },
+          {
+            "it": "Sto meglio.",
+            "translation": {
+              "en": "I feel better.",
+              "ar": "أشعر بتحسن."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i0",
+      "it": "Yassir, come va Giovanni? — è in vacanza.",
+      "runs": [
+        {
+          "text": "Yassir, come va Giovanni?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yassir, how is Giovanni doing? — He/she is on vacation.",
+        "ar": "ياسر، كيف حال جوفاني؟ — هو / هي في عطلة."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "dialoguePair": {
+        "prompt": "Yassir, come va Giovanni?",
+        "promptTranslation": {
+          "en": "Yassir, how is Giovanni doing?",
+          "ar": "ياسر، كيف حال جوفاني؟"
+        },
+        "replies": [
+          {
+            "it": "è in vacanza.",
+            "translation": {
+              "en": "He/she is on vacation.",
+              "ar": "هو / هي في عطلة."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i2",
+      "it": "Souhail, sei in vacanza? — No, non sono in vacanza.",
+      "runs": [
+        {
+          "text": "Souhail, sei in vacanza?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, are you on vacation? — No, I am not on vacation.",
+        "ar": "سهيل، هل أنت في عطلة؟ — لا، لست في عطلة."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "dialoguePair": {
+        "prompt": "Souhail, sei in vacanza?",
+        "promptTranslation": {
+          "en": "Souhail, are you on vacation?",
+          "ar": "سهيل، هل أنت في عطلة؟"
+        },
+        "replies": [
+          {
+            "it": "No, non sono in vacanza.",
+            "translation": {
+              "en": "No, I am not on vacation.",
+              "ar": "لا، لست في عطلة."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i4",
+      "it": "Souhail è in vacanza.",
+      "runs": [
+        {
+          "text": "Souhail è in vacanza."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail is on vacation.",
+        "ar": "سهيل في عطلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i5",
+      "it": "Sì/ No",
+      "runs": [
+        {
+          "text": "Sì/ No"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Yes / No",
+        "ar": "نعم / لا"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Sì",
+        "definition": "Sì/ No",
+        "alternatives": [
+          "Sì",
+          "No"
+        ],
+        "translation": {
+          "en": "Yes / No",
+          "ar": "نعم / لا"
+        }
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i6",
+      "it": "Qualcuno per leggere le frasi",
+      "runs": [
+        {
+          "text": "Qualcuno per leggere le frasi"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Someone to read the sentences",
+        "ar": "شخص ما لقراءة الجمل"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i7",
+      "it": "È molto facile per il cervello umano seguire la logica…",
+      "runs": [
+        {
+          "text": "È molto facile per il cervello umano seguire la logica…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is very easy for the human brain to follow logic...",
+        "ar": "من السهل جداً على العقل البشري اتباع المنطق..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i8",
+      "it": "Uomo/ uomo",
+      "runs": [
+        {
+          "text": "Uomo/ uomo "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Man / man",
+        "ar": "رجل / إنسان"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Uomo",
+        "definition": "Uomo/ uomo",
+        "alternatives": [
+          "Uomo",
+          "uomo"
+        ],
+        "translation": {
+          "en": "Man / man",
+          "ar": "رجل / إنسان"
+        }
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i9",
+      "it": "Lisa è una donna italiana , Mustafa è un uomo marocchino.",
+      "runs": [
+        {
+          "text": "Lisa è una donna italiana , Mustafa è un uomo marocchino. "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Lisa is an Italian woman, Mustafa is a Moroccan man.",
+        "ar": "ليزا امرأة إيطالية، ومصطفى رجل مغربي."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i10",
+      "it": "Real Madrid o Barcellona ?",
+      "runs": [
+        {
+          "text": "Real Madrid "
+        },
+        {
+          "text": "o",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " Barcellona ?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Real Madrid or Barcelona?",
+        "ar": "ريال مدريد أم برشلونة؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i11",
+      "it": "Real Madrid oppure Barcellona ?",
+      "runs": [
+        {
+          "text": "Real Madrid "
+        },
+        {
+          "text": "oppure",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " Barcellona ?"
+        }
+      ],
+      "grammarTargets": [
+        "oppure"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Real Madrid or else Barcelona?",
+        "ar": "ريال مدريد أو برشلونة؟"
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i0",
+      "it": "Studio l’italiano da quattro mesi, e due settimane.",
+      "runs": [
+        {
+          "text": "Studio l’italiano da quattro mesi, e due settimane."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I have been studying Italian for four months and two weeks.",
+        "ar": "أدرس الإيطالية منذ أربعة أشهر وأسبوعين."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i1",
+      "it": "Studio l’italiano un’ora e mezzo al giorno.",
+      "runs": [
+        {
+          "text": "Studio l’italiano un’ora e mezzo al giorno."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I study Italian for an hour and a half per day.",
+        "ar": "أدرس الإيطالية ساعة ونصف في اليوم."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i2",
+      "it": "Ho passato tre giorni e cinque ore a Tetouan.",
+      "runs": [
+        {
+          "text": "Ho passato tre giorni e cinque ore a Tetouan."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I spent three days and five hours in Tetouan.",
+        "ar": "قضيت ثلاثة أيام وخمس ساعات في تطوان."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i3",
+      "it": "Ascoltiamo di nuovo per favore?",
+      "runs": [
+        {
+          "text": "Ascoltiamo di nuovo per favore?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Shall we listen again, please?",
+        "ar": "هل نستمع مرة أخرى من فضلك؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i4",
+      "it": "Possiamo ascoltare di nuovo per favore? — Certo!",
+      "runs": [
+        {
+          "text": "Possiamo ascoltare di nuovo per favore?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Can we listen again, please? — Of course! / Sure!",
+        "ar": "هل يمكننا الاستماع مرة أخرى من فضلك؟ — بالتأكيد!"
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Possiamo ascoltare di nuovo per favore?",
+        "promptTranslation": {
+          "en": "Can we listen again, please?",
+          "ar": "هل يمكننا الاستماع مرة أخرى من فضلك؟"
+        },
+        "replies": [
+          {
+            "it": "Certo!",
+            "translation": {
+              "en": "Of course! / Sure!",
+              "ar": "بالتأكيد!"
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i6",
+      "it": "Puoi ripetere per favore?",
+      "runs": [
+        {
+          "text": "Puoi ripetere per favore?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Can you repeat, please?",
+        "ar": "هل يمكنك الإعادة من فضلك؟"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s5-seq-days",
+      "it": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica",
+      "runs": [
+        {
+          "text": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Days of the week: Monday to Sunday",
+        "ar": "أيام الأسبوع: من الإثنين إلى الأحد"
+      },
+      "category": "sequence",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "sequenceItems": [
+        {
+          "it": "Lunedì",
+          "translation": {
+            "en": "Monday",
+            "ar": "الإثنين"
+          }
+        },
+        {
+          "it": "Martedì",
+          "translation": {
+            "en": "Tuesday",
+            "ar": "الثلاثاء"
+          }
+        },
+        {
+          "it": "Mercoledì",
+          "translation": {
+            "en": "Wednesday",
+            "ar": "الأربعاء"
+          }
+        },
+        {
+          "it": "Giovedì",
+          "translation": {
+            "en": "Thursday",
+            "ar": "الخميس"
+          }
+        },
+        {
+          "it": "Venerdì",
+          "translation": {
+            "en": "Friday",
+            "ar": "الجمعة"
+          }
+        },
+        {
+          "it": "Sabato",
+          "translation": {
+            "en": "Saturday",
+            "ar": "السبت"
+          }
+        },
+        {
+          "it": "Domenica",
+          "translation": {
+            "en": "Sunday",
+            "ar": "الأحد"
+          }
+        }
+      ],
+      "slideNumber": 5,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i0",
+      "it": "in questo caso possiamo fare la lezione domani.",
+      "runs": [
+        {
+          "text": "in questo caso possiamo fare la lezione domani."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In this case we can have the lesson tomorrow.",
+        "ar": "في هذه الحالة يمكننا عمل الدرس غداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i1",
+      "it": "in ogni caso, sono disponibile per voi.",
+      "runs": [
+        {
+          "text": "in ogni caso, sono disponibile per voi."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "In any case, I am available for you.",
+        "ar": "على أي حال، أنا متاح لكم."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i2",
+      "it": "Ci sono molti casi urgenti.",
+      "runs": [
+        {
+          "text": "Ci sono molti casi urgenti."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "There are many urgent cases.",
+        "ar": "هناك الكثير من الحالات العاجلة."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i3",
+      "it": "State imparando in modo corretto l’italiano.",
+      "runs": [
+        {
+          "text": "State imparando  ",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "in modo corretto l’italiano."
+        }
+      ],
+      "grammarTargets": [
+        "State imparando"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "You all are learning Italian in the right way.",
+        "ar": "أنتم تتعلمون الإيطالية بالطريقة الصحيحة."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i4",
+      "it": "Riunione quotidiana",
+      "runs": [
+        {
+          "text": "Riunione quotidiana"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Daily meeting",
+        "ar": "اجتماع يومي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i5",
+      "it": "Riunione settimanale",
+      "runs": [
+        {
+          "text": "Riunione settimanale "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Weekly meeting",
+        "ar": "اجتماع أسبوعي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i6",
+      "it": "Riunione mensile",
+      "runs": [
+        {
+          "text": "Riunione mensile "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Monthly meeting",
+        "ar": "اجتماع شهري"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i7",
+      "it": "Riunione annuale",
+      "runs": [
+        {
+          "text": "Riunione annuale"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Annual meeting",
+        "ar": "اجتماع سنوي"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i8",
+      "it": "Con Claudio ho due riunioni per/ alla settimana.",
+      "runs": [
+        {
+          "text": "Con Claudio ho due riunioni per/ alla settimana."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "With Claudio I have two meetings per week.",
+        "ar": "مع كلاوديو لديّ اجتماعات مرتين في الأسبوع."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "vocabEntry": {
+        "term": "Con Claudio ho due riunioni per",
+        "definition": "Con Claudio ho due riunioni per/ alla settimana.",
+        "alternatives": [
+          "Con Claudio ho due riunioni per",
+          "alla settimana."
+        ],
+        "translation": {
+          "en": "With Claudio I have two meetings per week.",
+          "ar": "مع كلاوديو لديّ اجتماعات مرتين في الأسبوع."
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i9",
+      "it": "Ho due riunioni per settimana con Claudio.",
+      "runs": [
+        {
+          "text": "Ho due riunioni per settimana con Claudio."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I have two meetings per week with Claudio.",
+        "ar": "لديّ اجتماعات مرتين في الأسبوع مع كلاوديو."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i10",
+      "it": "io e Abdelaziz abbiamo una riunione quotidiana con il cliente. Ma Yasser ha una settimanale.",
+      "runs": [
+        {
+          "text": "io e Abdelaziz abbiamo una riunione quotidiana con il cliente. Ma Yasser ha una settimanale."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Abdelaziz and I have a daily meeting with the client. But Yasser has a weekly one.",
+        "ar": "أنا وعبد العزيز لدينا اجتماع يومي مع العميل، أما ياسر فلديه اجتماع أسبوعي."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i11",
+      "it": "Souhail, non esitare di chiedere. — Va bene, non esito di chiedere.",
+      "runs": [
+        {
+          "text": "Souhail, "
+        },
+        {
+          "text": "non esit",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "are",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": " ",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "di chiedere."
+        }
+      ],
+      "grammarTargets": [
+        "non esitare"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Souhail, don't hesitate to ask. — Okay, I won't hesitate to ask.",
+        "ar": "سهيل، لا تتردد في السؤال. — حسناً، لن أتردد في السؤال."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "Souhail, non esitare di chiedere.",
+        "promptTranslation": {
+          "en": "Souhail, don't hesitate to ask.",
+          "ar": "سهيل، لا تتردد في السؤال."
+        },
+        "replies": [
+          {
+            "it": "Va bene, non esito di chiedere.",
+            "translation": {
+              "en": "Okay, I won't hesitate to ask.",
+              "ar": "حسناً، لن أتردد في السؤال."
+            }
+          }
+        ]
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i13",
+      "it": "Dembelé è una persona di colore.",
+      "runs": [
+        {
+          "text": "Dembelé è una persona di colore."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Dembélé is a person of color.",
+        "ar": "ديمبيلي شخص من ذوي البشرة السمراء."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 6,
+      "lessonId": "lezioni-13-14-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezioni-13-14-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Scarso",
+        "scarso",
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Ascoltiamo",
+        "ascoltare",
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Claudio",
+        "Claudio"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "guarigione",
+        "Qualcuno",
+        "quattro"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "due",
+        "cinque",
+        "questo",
+        "due"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    },
+    {
+      "id": "lezioni-13-14-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "seguire"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-13-14-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezioni-13-14-g9-s2-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "ieri Barcellona ha perso contro il Real Madrid",
+      "promptTranslation": {
+        "en": "Yesterday Barcelona lost against Real Madrid.",
+        "ar": "أمس خسر برشلونة أمام ريال مدريد."
+      },
+      "blankSentence": "ieri Barcellona ___ contro il Real Madrid",
+      "options": [
+        "è perso",
+        "hanno perso",
+        "ha vinto",
+        "ha perso"
+      ],
+      "correctAnswer": "ha perso"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Nel (in+il) mio giardino ci sono molti giardinieri.",
+      "promptTranslation": {
+        "en": "In my garden there are many gardeners.",
+        "ar": "في حديقتي يوجد الكثير من البستانيين."
+      },
+      "blankSentence": "Nel (in+il) mio giardino ___ molti giardinieri.",
+      "options": [
+        "c'è",
+        "sono",
+        "è",
+        "ci sono"
+      ],
+      "correctAnswer": "ci sono",
+      "explanation": {
+        "en": "Nel = in + il",
+        "ar": "Nel = in + il"
+      }
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i11-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Real Madrid oppure Barcellona ?",
+      "promptTranslation": {
+        "en": "Real Madrid or else Barcelona?",
+        "ar": "ريال مدريد أو برشلونة؟"
+      },
+      "blankSentence": "Real Madrid ___ Barcellona ?",
+      "options": [
+        "ma",
+        "e",
+        "o",
+        "oppure"
+      ],
+      "correctAnswer": "oppure"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "State imparando in modo corretto l’italiano.",
+      "promptTranslation": {
+        "en": "You all are learning Italian in the right way.",
+        "ar": "أنتم تتعلمون الإيطالية بالطريقة الصحيحة."
+      },
+      "blankSentence": "___ in modo corretto l’italiano.",
+      "options": [
+        "impariamo",
+        "State imparando",
+        "stai imparando",
+        "imparano"
+      ],
+      "correctAnswer": "State imparando"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i11-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Souhail, non esitare di chiedere. — Va bene, non esito di chiedere.",
+      "promptTranslation": {
+        "en": "Souhail, don't hesitate to ask. — Okay, I won't hesitate to ask.",
+        "ar": "سهيل، لا تتردد في السؤال. — حسناً، لن أتردد في السؤال."
+      },
+      "blankSentence": "Souhail, ___ di chiedere. — Va bene, non esito di chiedere.",
+      "options": [
+        "non esitare",
+        "non esitate",
+        "non esito",
+        "esitare"
+      ],
+      "correctAnswer": "non esitare"
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i7-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Grazie mille/ Grazie infinite",
+      "promptTranslation": {
+        "en": "Thanks a lot / Thank you infinitely",
+        "ar": "شكراً جزيلاً / شكراً بلا حدود"
+      },
+      "options": [
+        "Prego.",
+        "è in vacanza.",
+        "No, non sono in vacanza.",
+        "Sto migliorando."
+      ],
+      "correctAnswer": "Prego."
+    },
+    {
+      "id": "lezioni-13-14-g9-s2-i11-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Come stai?",
+      "promptTranslation": {
+        "en": "How are you?",
+        "ar": "كيف حالك؟"
+      },
+      "options": [
+        "Prego.",
+        "No, non sono in vacanza.",
+        "è in vacanza.",
+        "Sto migliorando."
+      ],
+      "correctAnswer": "Sto migliorando."
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i0-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Yassir, come va Giovanni?",
+      "promptTranslation": {
+        "en": "Yassir, how is Giovanni doing?",
+        "ar": "ياسر، كيف حال جوفاني؟"
+      },
+      "options": [
+        "Sto migliorando.",
+        "No, non sono in vacanza.",
+        "è in vacanza.",
+        "Prego."
+      ],
+      "correctAnswer": "è in vacanza."
+    },
+    {
+      "id": "lezioni-13-14-g9-s3-i2-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Souhail, sei in vacanza?",
+      "promptTranslation": {
+        "en": "Souhail, are you on vacation?",
+        "ar": "سهيل، هل أنت في عطلة؟"
+      },
+      "options": [
+        "Sto migliorando.",
+        "Prego.",
+        "No, non sono in vacanza.",
+        "è in vacanza."
+      ],
+      "correctAnswer": "No, non sono in vacanza."
+    },
+    {
+      "id": "lezioni-13-14-g9-s4-i4-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Possiamo ascoltare di nuovo per favore?",
+      "promptTranslation": {
+        "en": "Can we listen again, please?",
+        "ar": "هل يمكننا الاستماع مرة أخرى من فضلك؟"
+      },
+      "options": [
+        "è in vacanza.",
+        "Certo!",
+        "Prego.",
+        "Sto migliorando."
+      ],
+      "correctAnswer": "Certo!"
+    },
+    {
+      "id": "lezioni-13-14-g9-s6-i11-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-13-14-g9",
+      "promptIt": "Souhail, non esitare di chiedere.",
+      "promptTranslation": {
+        "en": "Souhail, don't hesitate to ask.",
+        "ar": "سهيل، لا تتردد في السؤال."
+      },
+      "options": [
+        "Prego.",
+        "è in vacanza.",
+        "Sto migliorando.",
+        "Va bene, non esito di chiedere."
+      ],
+      "correctAnswer": "Va bene, non esito di chiedere."
+    }
+  ]
+}

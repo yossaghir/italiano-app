@@ -1,0 +1,3003 @@
+{
+  "id": "lezioni-7-8-g9",
+  "order": 5,
+  "title": "Lezioni 7 & 8",
+  "subtitle": {
+    "en": "Clarifications, Plural Nouns & Chat Shorthand",
+    "ar": "الاستيضاح والجمع واختصارات الدردشة"
+  },
+  "sourceFile": "Lezioni 7 & 8 G9.pptx",
+  "slideCount": 12,
+  "wordCount": 114,
+  "clientPhraseCount": 6,
+  "imageCount": 3,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Sbagliando si impara",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-7-8-g9-s2-i0",
+          "it": "Sbagliando si impara",
+          "runs": [
+            {
+              "text": "Sbagliando si impara"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "By making mistakes, one learns",
+            "ar": "من الأخطاء يتعلم المرء"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s2-i1",
+          "it": "Non piove a Safi. — Neanche a Tangeri piove",
+          "runs": [
+            {
+              "text": "Non piove a Safi."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It is not raining in Safi. — It isn't raining in Tangier either.",
+            "ar": "لا تمطر في آسفي. — لا تمطر في طنجة أيضاً."
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Non piove a Safi.",
+            "promptTranslation": {
+              "en": "It is not raining in Safi.",
+              "ar": "لا تمطر في آسفي."
+            },
+            "replies": [
+              {
+                "it": "Neanche a Tangeri piove",
+                "translation": {
+                  "en": "It isn't raining in Tangier either.",
+                  "ar": "لا تمطر في طنجة أيضاً."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s2-i3",
+          "it": "È chiaro per tutti? — Si, tutto è chiaro. — Si, è chiaro per tutti. — Si, tutto è chiaro per tutti.",
+          "runs": [
+            {
+              "text": "È chiaro per "
+            },
+            {
+              "text": "tutti",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": "?"
+            }
+          ],
+          "grammarTargets": [
+            "tutti"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Is it clear for everyone? — Yes, everything is clear. — Yes, it is clear for everyone. — Yes, everything is clear for everyone.",
+            "ar": "هل هذا واضح للجميع؟ — نعم، كل شيء واضح. — نعم، واضح للجميع. — نعم، كل شيء واضح للجميع."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "dialoguePair": {
+            "prompt": "È chiaro per tutti?",
+            "promptTranslation": {
+              "en": "Is it clear for everyone?",
+              "ar": "هل هذا واضح للجميع؟"
+            },
+            "replies": [
+              {
+                "it": "Si, tutto è chiaro.",
+                "translation": {
+                  "en": "Yes, everything is clear.",
+                  "ar": "نعم، كل شيء واضح."
+                }
+              },
+              {
+                "it": "Si, è chiaro per tutti.",
+                "translation": {
+                  "en": "Yes, it is clear for everyone.",
+                  "ar": "نعم، واضح للجميع."
+                }
+              },
+              {
+                "it": "Si, tutto è chiaro per tutti.",
+                "translation": {
+                  "en": "Yes, everything is clear for everyone.",
+                  "ar": "نعم، كل شيء واضح للجميع."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s2-i7",
+          "it": "Scusa! — Non è un problema… — Non è niente…",
+          "runs": [
+            {
+              "text": "Scusa!"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Sorry! / Excuse me! — It is not a problem... — It's nothing... / Never mind...",
+            "ar": "آسف! / عفواً! — ليست مشكلة... — لا بأس / لا شيء..."
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "dialoguePair": {
+            "prompt": "Scusa!",
+            "promptTranslation": {
+              "en": "Sorry! / Excuse me!",
+              "ar": "آسف! / عفواً!"
+            },
+            "replies": [
+              {
+                "it": "Non è un problema…",
+                "translation": {
+                  "en": "It is not a problem...",
+                  "ar": "ليست مشكلة..."
+                }
+              },
+              {
+                "it": "Non è niente…",
+                "translation": {
+                  "en": "It's nothing... / Never mind...",
+                  "ar": "لا بأس / لا شيء..."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s2-i10",
+          "it": "Grazie per i chiarimenti…",
+          "runs": [
+            {
+              "text": "Grazie per i chiarimenti…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Thank you for the clarifications...",
+            "ar": "شكراً على التوضيحات..."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 2,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s2-i11",
+          "it": "Per esempio",
+          "runs": [
+            {
+              "text": "Per esempio"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "For example",
+            "ar": "على سبيل المثال"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-7-8-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "il mio collega Giovanni non è molto giovane.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-7-8-g9-s3-i0",
+          "it": "il mio collega Giovanni non è molto giovane.",
+          "runs": [
+            {
+              "text": "il mio collega Giovanni non è molto giovane."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "My colleague Giovanni is not very young.",
+            "ar": "زميلي جوفاني ليس شاباً جداً."
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s3-i1",
+          "it": "Quando S si trova tra due vocali, si pronuncia Z vero? — Esatto",
+          "runs": [
+            {
+              "text": "Quando S si trova tra due vocali, si pronuncia Z vero?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "When S is between two vowels, it is pronounced Z, right? — Exactly / Correct",
+            "ar": "عندما تقع S بين حرفين متحركين تُنطق Z، أليس كذلك؟ — بالضبط / صحيح"
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Quando S si trova tra due vocali, si pronuncia Z vero?",
+            "promptTranslation": {
+              "en": "When S is between two vowels, it is pronounced Z, right?",
+              "ar": "عندما تقع S بين حرفين متحركين تُنطق Z، أليس كذلك؟"
+            },
+            "replies": [
+              {
+                "it": "Esatto",
+                "translation": {
+                  "en": "Exactly / Correct",
+                  "ar": "بالضبط / صحيح"
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s3-i3",
+          "it": "Lo stesso",
+          "runs": [
+            {
+              "text": "Lo stesso"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "The same",
+            "ar": "نفس الشيء"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s3-i4",
+          "it": "È la stessa cosa.",
+          "runs": [
+            {
+              "text": "È la stessa cosa."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "It is the same thing.",
+            "ar": "إنه نفس الشيء."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s3-i5",
+          "it": "Di dove sei? — Sono marocchino e tu?",
+          "runs": [
+            {
+              "text": "Di dove sei?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Where are you from? — I am Moroccan, and you?",
+            "ar": "من أين أنت؟ — أنا مغربي، وأنت؟"
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Di dove sei?",
+            "promptTranslation": {
+              "en": "Where are you from?",
+              "ar": "من أين أنت؟"
+            },
+            "replies": [
+              {
+                "it": "Sono marocchino e tu?",
+                "translation": {
+                  "en": "I am Moroccan, and you?",
+                  "ar": "أنا مغربي، وأنت؟"
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s3-i7",
+          "it": "Anch’io sono marocchino.",
+          "runs": [
+            {
+              "text": "Anch’io sono marocchino."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I am Moroccan too.",
+            "ar": "أنا أيضاً مغربي."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s3-i8",
+          "it": "Voglio un caffè. — Anch’io. — Lo stesso per me. — La stessa cosa per me.",
+          "runs": [
+            {
+              "text": "Voglio un caffè."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I want a coffee. — Me too. — The same for me. — The same for me.",
+            "ar": "أريد قهوة. — أنا أيضاً. — نفس الشيء بالنسبة لي. — نفس الشيء بالنسبة لي."
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Voglio un caffè.",
+            "promptTranslation": {
+              "en": "I want a coffee.",
+              "ar": "أريد قهوة."
+            },
+            "replies": [
+              {
+                "it": "Anch’io.",
+                "translation": {
+                  "en": "Me too.",
+                  "ar": "أنا أيضاً."
+                }
+              },
+              {
+                "it": "Lo stesso per me.",
+                "translation": {
+                  "en": "The same for me.",
+                  "ar": "نفس الشيء بالنسبة لي."
+                }
+              },
+              {
+                "it": "La stessa cosa per me.",
+                "translation": {
+                  "en": "The same for me.",
+                  "ar": "نفس الشيء بالنسبة لي."
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s3-i12",
+          "it": "Ho sete, voglio bere un po’ d’acqua…",
+          "runs": [
+            {
+              "text": "Ho",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": " sete, voglio bere un po’ d’acq"
+            },
+            {
+              "text": "ua",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "…"
+            }
+          ],
+          "grammarTargets": [
+            "Ho",
+            "d'acqua"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I'm thirsty, I want to drink some water...",
+            "ar": "أنا عطشان، أريد أن أشرب القليل من الماء..."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-7-8-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Ragazzo = ragazzi",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-7-8-g9-s4-i0",
+          "it": "Ragazzo = ragazzi",
+          "runs": [
+            {
+              "text": "Ragazzo = ragazzi"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Boy = boys / guys",
+            "ar": "ولد = أولاد / شباب"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Ragazzo",
+            "definition": "ragazzi",
+            "translation": {
+              "en": "Boy = boys / guys",
+              "ar": "ولد = أولاد / شباب"
+            }
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s4-i1",
+          "it": "Ragazza = ragazze",
+          "runs": [
+            {
+              "text": "Ragazza = ragazze"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Girl = girls",
+            "ar": "فتاة = فتيات"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Ragazza",
+            "definition": "ragazze",
+            "translation": {
+              "en": "Girl = girls",
+              "ar": "فتاة = فتيات"
+            }
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s4-i2",
+          "it": "Raga’ andiamo a bere qualcosa.",
+          "runs": [
+            {
+              "text": "Raga’ andiamo a bere qualcosa."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Guys, let's go grab a drink.",
+            "ar": "يا شباب، لنذهب لشرب شيء ما."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s4-i3",
+          "it": "Usiamo Lo con il nome maschile singolare che comincia con S più (+) consonante, zeta, PS",
+          "runs": [
+            {
+              "text": "Usiamo "
+            },
+            {
+              "text": "Lo",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " con il nome maschile singolare che comincia con S "
+            },
+            {
+              "text": "più (+) ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "consonante, zeta, PS"
+            }
+          ],
+          "grammarTargets": [
+            "Lo",
+            "più (+"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "We use 'Lo' with masculine singular nouns starting with S+consonant, Z, or PS.",
+            "ar": "نستخدم «Lo» مع الاسم المذكر المفرد الذي يبدأ بـ S+ساكن أو Z أو PS."
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s4-i4",
+          "it": "Ecco",
+          "runs": [
+            {
+              "text": "Ecco "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Here it is / Here you go",
+            "ar": "تفضل / ها هو"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s4-i5",
+          "it": "Eccomi…",
+          "runs": [
+            {
+              "text": "Eccomi…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Here I am...",
+            "ar": "ها أنا ذا..."
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-7-8-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "title": "6 italiano?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-7-8-g9-s5-i0",
+          "it": "6 italiano?",
+          "runs": [
+            {
+              "text": "6 italiano?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Are you Italian? (SMS shorthand: 6 = sei)",
+            "ar": "هل أنت إيطالي؟ (اختصار الرسائل: 6 = sei)"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s5-i1",
+          "it": "Carlo xké ( perché) 6 in ritardo?",
+          "runs": [
+            {
+              "text": "Carlo xké ( perché)  6 in ritardo?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Carlo, why (xké = perché) are you (6 = sei) late?",
+            "ar": "كارلو، لماذا أنت متأخر؟ (اختصار الرسائل)"
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 5,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s5-i2",
+          "it": "Però = xo",
+          "runs": [
+            {
+              "text": "Però = xo"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "But/However = xo (chat shorthand)",
+            "ar": "لكن = xo (اختصار الدردشة)"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Però",
+            "definition": "xo",
+            "translation": {
+              "en": "But/However = xo (chat shorthand)",
+              "ar": "لكن = xo (اختصار الدردشة)"
+            }
+          },
+          "slideNumber": 5,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s5-i3",
+          "it": "Comunque= cmq",
+          "runs": [
+            {
+              "text": "Comunque= cmq"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Anyway = cmq (chat shorthand)",
+            "ar": "على أي حال = cmq (اختصار الدردشة)"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Comunque",
+            "definition": "cmq",
+            "translation": {
+              "en": "Anyway = cmq (chat shorthand)",
+              "ar": "على أي حال = cmq (اختصار الدردشة)"
+            }
+          },
+          "slideNumber": 5,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s5-i4",
+          "it": "Non= nn",
+          "runs": [
+            {
+              "text": "Non= nn"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "No/Not = nn (chat shorthand)",
+            "ar": "لا / ليس = nn (اختصار الدردشة)"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Non",
+            "definition": "nn",
+            "translation": {
+              "en": "No/Not = nn (chat shorthand)",
+              "ar": "لا / ليس = nn (اختصار الدردشة)"
+            }
+          },
+          "slideNumber": 5,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s5-i5",
+          "it": "Grazie = grz",
+          "runs": [
+            {
+              "text": "Grazie = grz"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Thanks = grz (chat shorthand)",
+            "ar": "شكراً = grz (اختصار الدردشة)"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": true,
+          "clientIntent": "polite",
+          "vocabEntry": {
+            "term": "Grazie",
+            "definition": "grz",
+            "translation": {
+              "en": "Thanks = grz (chat shorthand)",
+              "ar": "شكراً = grz (اختصار الدردشة)"
+            }
+          },
+          "slideNumber": 5,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s5-i6",
+          "it": "Capito= cpt",
+          "runs": [
+            {
+              "text": "Capito= cpt "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Understood = cpt (chat shorthand)",
+            "ar": "فهمت = cpt (اختصار الدردشة)"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Capito",
+            "definition": "cpt",
+            "translation": {
+              "en": "Understood = cpt (chat shorthand)",
+              "ar": "فهمت = cpt (اختصار الدردشة)"
+            }
+          },
+          "slideNumber": 5,
+          "lessonId": "lezioni-7-8-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "title": "Slide 6",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-7-8-g9-s6-i0",
+          "it": "Casa bella= La casa è bella = Le case sono belle",
+          "runs": [
+            {
+              "text": "Casa bella= "
+            },
+            {
+              "text": "La",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " casa "
+            },
+            {
+              "text": "è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " bella   = "
+            },
+            {
+              "text": "Le",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " case "
+            },
+            {
+              "text": "sono",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " belle    "
+            }
+          ],
+          "grammarTargets": [
+            "La",
+            "Le",
+            "sono"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Nice house = The house is nice = The houses are nice",
+            "ar": "بيت جميل = البيت جميل = البيوت جميلة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Casa bella",
+            "definition": "La casa è bella = Le case sono belle",
+            "translation": {
+              "en": "Nice house = The house is nice = The houses are nice",
+              "ar": "بيت جميل = البيت جميل = البيوت جميلة"
+            }
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s6-i1",
+          "it": "Pesci piccoli= i pesci sono piccoli = il pesce è piccolo",
+          "runs": [
+            {
+              "text": "Pesci piccoli= "
+            },
+            {
+              "text": "i",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " pesci "
+            },
+            {
+              "text": "sono",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " piccoli = "
+            },
+            {
+              "text": "il",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " pesce "
+            },
+            {
+              "text": "è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " piccolo"
+            }
+          ],
+          "grammarTargets": [
+            "sono",
+            "il"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Small fish = the fish (pl.) are small = the fish (sg.) is small",
+            "ar": "أسماك صغيرة = الأسماك صغيرة = السمكة صغيرة"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Pesci piccoli",
+            "definition": "i pesci sono piccoli = il pesce è piccolo",
+            "translation": {
+              "en": "Small fish = the fish (pl.) are small = the fish (sg.) is small",
+              "ar": "أسماك صغيرة = الأسماك صغيرة = السمكة صغيرة"
+            }
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s6-i2",
+          "it": "Libri nuovi= i libri sono nuovi = il libro è nuovo",
+          "runs": [
+            {
+              "text": "Libri n"
+            },
+            {
+              "text": "uo",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "vi= "
+            },
+            {
+              "text": "i ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "libri "
+            },
+            {
+              "text": "sono ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "n"
+            },
+            {
+              "text": "uo",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "vi = "
+            },
+            {
+              "text": "il",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " libro "
+            },
+            {
+              "text": "è",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " n"
+            },
+            {
+              "text": "uo",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "vo"
+            }
+          ],
+          "grammarTargets": [
+            "nuovi",
+            "sono",
+            "il",
+            "nuovo"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "New books = the books are new = the book is new",
+            "ar": "كتب جديدة = الكتب جديدة = الكتاب جديد"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Libri nuovi",
+            "definition": "i libri sono nuovi = il libro è nuovo",
+            "translation": {
+              "en": "New books = the books are new = the book is new",
+              "ar": "كتب جديدة = الكتب جديدة = الكتاب جديد"
+            }
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s6-i3",
+          "it": "Ristorante italiano= il ristorante è italiano= i ristoranti sono italiani",
+          "runs": [
+            {
+              "text": "Ristorante italiano= "
+            },
+            {
+              "text": "il ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "ristorante "
+            },
+            {
+              "text": "è ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "italiano= "
+            },
+            {
+              "text": "i ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "ristoranti "
+            },
+            {
+              "text": "sono ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "italiani"
+            }
+          ],
+          "grammarTargets": [
+            "il",
+            "sono"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Italian restaurant = the restaurant is Italian = the restaurants are Italian",
+            "ar": "مطعم إيطالي = المطعم إيطالي = المطاعم إيطالية"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Ristorante italiano",
+            "definition": "il ristorante è italiano= i ristoranti sono italiani",
+            "translation": {
+              "en": "Italian restaurant = the restaurant is Italian = the restaurants are Italian",
+              "ar": "مطعم إيطالي = المطعم إيطالي = المطاعم إيطالية"
+            }
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s6-i4",
+          "it": "Vestiti moderni= i vestiti sono moderni.= il vestito è moderno",
+          "runs": [
+            {
+              "text": "Vestiti moderni= "
+            },
+            {
+              "text": "i",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " vestiti "
+            },
+            {
+              "text": "sono",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " moderni.= "
+            },
+            {
+              "text": "il ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "vestito "
+            },
+            {
+              "text": "è ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "moderno"
+            }
+          ],
+          "grammarTargets": [
+            "sono",
+            "il"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Modern clothes = the clothes are modern = the suit/dress is modern",
+            "ar": "ملابس عصرية = الملابس عصرية = اللباس عصري"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Vestiti moderni",
+            "definition": "i vestiti sono moderni.= il vestito è moderno",
+            "translation": {
+              "en": "Modern clothes = the clothes are modern = the suit/dress is modern",
+              "ar": "ملابس عصرية = الملابس عصرية = اللباس عصري"
+            }
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-7-8-g9"
+        },
+        {
+          "id": "lezioni-7-8-g9-s6-i5",
+          "it": "Zio giovane= lo zio è giovane= gli zii sono giovani",
+          "runs": [
+            {
+              "text": "Zio giovane= "
+            },
+            {
+              "text": "lo ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "zio "
+            },
+            {
+              "text": "è ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "giovane= "
+            },
+            {
+              "text": "gli ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "zii "
+            },
+            {
+              "text": "sono ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "giovani"
+            }
+          ],
+          "grammarTargets": [
+            "lo",
+            "gli",
+            "sono"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Young uncle = the uncle is young = the uncles are young",
+            "ar": "عم شاب = العم شاب = الأعمام شباب"
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Zio giovane",
+            "definition": "lo zio è giovane= gli zii sono giovani",
+            "translation": {
+              "en": "Young uncle = the uncle is young = the uncles are young",
+              "ar": "عم شاب = العم شاب = الأعمام شباب"
+            }
+          },
+          "slideNumber": 6,
+          "lessonId": "lezioni-7-8-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "title": "i numeri da 0 a 10",
+      "kind": "numbers",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-7-8-g9-s7-seq-numbers",
+          "it": "I numeri da 0 a 10",
+          "runs": [
+            {
+              "text": "I numeri da 0 a 10"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Numbers from 0 to 10",
+            "ar": "الأرقام من 0 إلى 10"
+          },
+          "category": "number",
+          "isClientRelevant": false,
+          "sequenceItems": [
+            {
+              "it": "0 Zero",
+              "translation": {
+                "en": "Zero (0)",
+                "ar": "صفر (0)"
+              }
+            },
+            {
+              "it": "1 Uno",
+              "translation": {
+                "en": "One (1)",
+                "ar": "واحد (1)"
+              }
+            },
+            {
+              "it": "2 Due",
+              "translation": {
+                "en": "Two (2)",
+                "ar": "اثنان (2)"
+              }
+            },
+            {
+              "it": "3 Tre",
+              "translation": {
+                "en": "Three (3)",
+                "ar": "ثلاثة (3)"
+              }
+            },
+            {
+              "it": "4 Quattro",
+              "translation": {
+                "en": "Four (4)",
+                "ar": "أربعة (4)"
+              }
+            },
+            {
+              "it": "5 Cinque",
+              "translation": {
+                "en": "Five (5)",
+                "ar": "خمسة (5)"
+              }
+            },
+            {
+              "it": "6 Sei",
+              "translation": {
+                "en": "Six (6)",
+                "ar": "ستة (6)"
+              }
+            },
+            {
+              "it": "7 Sette",
+              "translation": {
+                "en": "Seven (7)",
+                "ar": "سبعة (7)"
+              }
+            },
+            {
+              "it": "8 Otto",
+              "translation": {
+                "en": "Eight (8)",
+                "ar": "ثمانية (8)"
+              }
+            },
+            {
+              "it": "9 Nove",
+              "translation": {
+                "en": "Nine (9)",
+                "ar": "تسعة (9)"
+              }
+            },
+            {
+              "it": "10 Dieci",
+              "translation": {
+                "en": "Ten (10)",
+                "ar": "عشرة (10)"
+              }
+            }
+          ],
+          "slideNumber": 7,
+          "lessonId": "lezioni-7-8-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 8,
+      "title": "Slide 8",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-7-8-g9/slide-8-image1.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 9,
+      "title": "Slide 9",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-7-8-g9/slide-9-image2.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 10,
+      "title": "Slide 10",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-7-8-g9/slide-10-image3.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 11,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 12,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezioni-7-8-g9-s2-i0",
+      "it": "Sbagliando si impara",
+      "runs": [
+        {
+          "text": "Sbagliando si impara"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "By making mistakes, one learns",
+        "ar": "من الأخطاء يتعلم المرء"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i1",
+      "it": "Non piove a Safi. — Neanche a Tangeri piove",
+      "runs": [
+        {
+          "text": "Non piove a Safi."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is not raining in Safi. — It isn't raining in Tangier either.",
+        "ar": "لا تمطر في آسفي. — لا تمطر في طنجة أيضاً."
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Non piove a Safi.",
+        "promptTranslation": {
+          "en": "It is not raining in Safi.",
+          "ar": "لا تمطر في آسفي."
+        },
+        "replies": [
+          {
+            "it": "Neanche a Tangeri piove",
+            "translation": {
+              "en": "It isn't raining in Tangier either.",
+              "ar": "لا تمطر في طنجة أيضاً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i3",
+      "it": "È chiaro per tutti? — Si, tutto è chiaro. — Si, è chiaro per tutti. — Si, tutto è chiaro per tutti.",
+      "runs": [
+        {
+          "text": "È chiaro per "
+        },
+        {
+          "text": "tutti",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": "?"
+        }
+      ],
+      "grammarTargets": [
+        "tutti"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Is it clear for everyone? — Yes, everything is clear. — Yes, it is clear for everyone. — Yes, everything is clear for everyone.",
+        "ar": "هل هذا واضح للجميع؟ — نعم، كل شيء واضح. — نعم، واضح للجميع. — نعم، كل شيء واضح للجميع."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "dialoguePair": {
+        "prompt": "È chiaro per tutti?",
+        "promptTranslation": {
+          "en": "Is it clear for everyone?",
+          "ar": "هل هذا واضح للجميع؟"
+        },
+        "replies": [
+          {
+            "it": "Si, tutto è chiaro.",
+            "translation": {
+              "en": "Yes, everything is clear.",
+              "ar": "نعم، كل شيء واضح."
+            }
+          },
+          {
+            "it": "Si, è chiaro per tutti.",
+            "translation": {
+              "en": "Yes, it is clear for everyone.",
+              "ar": "نعم، واضح للجميع."
+            }
+          },
+          {
+            "it": "Si, tutto è chiaro per tutti.",
+            "translation": {
+              "en": "Yes, everything is clear for everyone.",
+              "ar": "نعم، كل شيء واضح للجميع."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i7",
+      "it": "Scusa! — Non è un problema… — Non è niente…",
+      "runs": [
+        {
+          "text": "Scusa!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Sorry! / Excuse me! — It is not a problem... — It's nothing... / Never mind...",
+        "ar": "آسف! / عفواً! — ليست مشكلة... — لا بأس / لا شيء..."
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "dialoguePair": {
+        "prompt": "Scusa!",
+        "promptTranslation": {
+          "en": "Sorry! / Excuse me!",
+          "ar": "آسف! / عفواً!"
+        },
+        "replies": [
+          {
+            "it": "Non è un problema…",
+            "translation": {
+              "en": "It is not a problem...",
+              "ar": "ليست مشكلة..."
+            }
+          },
+          {
+            "it": "Non è niente…",
+            "translation": {
+              "en": "It's nothing... / Never mind...",
+              "ar": "لا بأس / لا شيء..."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i10",
+      "it": "Grazie per i chiarimenti…",
+      "runs": [
+        {
+          "text": "Grazie per i chiarimenti…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thank you for the clarifications...",
+        "ar": "شكراً على التوضيحات..."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i11",
+      "it": "Per esempio",
+      "runs": [
+        {
+          "text": "Per esempio"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "For example",
+        "ar": "على سبيل المثال"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i0",
+      "it": "il mio collega Giovanni non è molto giovane.",
+      "runs": [
+        {
+          "text": "il mio collega Giovanni non è molto giovane."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "My colleague Giovanni is not very young.",
+        "ar": "زميلي جوفاني ليس شاباً جداً."
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i1",
+      "it": "Quando S si trova tra due vocali, si pronuncia Z vero? — Esatto",
+      "runs": [
+        {
+          "text": "Quando S si trova tra due vocali, si pronuncia Z vero?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "When S is between two vowels, it is pronounced Z, right? — Exactly / Correct",
+        "ar": "عندما تقع S بين حرفين متحركين تُنطق Z، أليس كذلك؟ — بالضبط / صحيح"
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Quando S si trova tra due vocali, si pronuncia Z vero?",
+        "promptTranslation": {
+          "en": "When S is between two vowels, it is pronounced Z, right?",
+          "ar": "عندما تقع S بين حرفين متحركين تُنطق Z، أليس كذلك؟"
+        },
+        "replies": [
+          {
+            "it": "Esatto",
+            "translation": {
+              "en": "Exactly / Correct",
+              "ar": "بالضبط / صحيح"
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i3",
+      "it": "Lo stesso",
+      "runs": [
+        {
+          "text": "Lo stesso"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "The same",
+        "ar": "نفس الشيء"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i4",
+      "it": "È la stessa cosa.",
+      "runs": [
+        {
+          "text": "È la stessa cosa."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "It is the same thing.",
+        "ar": "إنه نفس الشيء."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i5",
+      "it": "Di dove sei? — Sono marocchino e tu?",
+      "runs": [
+        {
+          "text": "Di dove sei?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Where are you from? — I am Moroccan, and you?",
+        "ar": "من أين أنت؟ — أنا مغربي، وأنت؟"
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Di dove sei?",
+        "promptTranslation": {
+          "en": "Where are you from?",
+          "ar": "من أين أنت؟"
+        },
+        "replies": [
+          {
+            "it": "Sono marocchino e tu?",
+            "translation": {
+              "en": "I am Moroccan, and you?",
+              "ar": "أنا مغربي، وأنت؟"
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i7",
+      "it": "Anch’io sono marocchino.",
+      "runs": [
+        {
+          "text": "Anch’io sono marocchino."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I am Moroccan too.",
+        "ar": "أنا أيضاً مغربي."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i8",
+      "it": "Voglio un caffè. — Anch’io. — Lo stesso per me. — La stessa cosa per me.",
+      "runs": [
+        {
+          "text": "Voglio un caffè."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I want a coffee. — Me too. — The same for me. — The same for me.",
+        "ar": "أريد قهوة. — أنا أيضاً. — نفس الشيء بالنسبة لي. — نفس الشيء بالنسبة لي."
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Voglio un caffè.",
+        "promptTranslation": {
+          "en": "I want a coffee.",
+          "ar": "أريد قهوة."
+        },
+        "replies": [
+          {
+            "it": "Anch’io.",
+            "translation": {
+              "en": "Me too.",
+              "ar": "أنا أيضاً."
+            }
+          },
+          {
+            "it": "Lo stesso per me.",
+            "translation": {
+              "en": "The same for me.",
+              "ar": "نفس الشيء بالنسبة لي."
+            }
+          },
+          {
+            "it": "La stessa cosa per me.",
+            "translation": {
+              "en": "The same for me.",
+              "ar": "نفس الشيء بالنسبة لي."
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i12",
+      "it": "Ho sete, voglio bere un po’ d’acqua…",
+      "runs": [
+        {
+          "text": "Ho",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": " sete, voglio bere un po’ d’acq"
+        },
+        {
+          "text": "ua",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "…"
+        }
+      ],
+      "grammarTargets": [
+        "Ho",
+        "d'acqua"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I'm thirsty, I want to drink some water...",
+        "ar": "أنا عطشان، أريد أن أشرب القليل من الماء..."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s4-i0",
+      "it": "Ragazzo = ragazzi",
+      "runs": [
+        {
+          "text": "Ragazzo = ragazzi"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Boy = boys / guys",
+        "ar": "ولد = أولاد / شباب"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Ragazzo",
+        "definition": "ragazzi",
+        "translation": {
+          "en": "Boy = boys / guys",
+          "ar": "ولد = أولاد / شباب"
+        }
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s4-i1",
+      "it": "Ragazza = ragazze",
+      "runs": [
+        {
+          "text": "Ragazza = ragazze"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Girl = girls",
+        "ar": "فتاة = فتيات"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Ragazza",
+        "definition": "ragazze",
+        "translation": {
+          "en": "Girl = girls",
+          "ar": "فتاة = فتيات"
+        }
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s4-i2",
+      "it": "Raga’ andiamo a bere qualcosa.",
+      "runs": [
+        {
+          "text": "Raga’ andiamo a bere qualcosa."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Guys, let's go grab a drink.",
+        "ar": "يا شباب، لنذهب لشرب شيء ما."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s4-i3",
+      "it": "Usiamo Lo con il nome maschile singolare che comincia con S più (+) consonante, zeta, PS",
+      "runs": [
+        {
+          "text": "Usiamo "
+        },
+        {
+          "text": "Lo",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " con il nome maschile singolare che comincia con S "
+        },
+        {
+          "text": "più (+) ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "consonante, zeta, PS"
+        }
+      ],
+      "grammarTargets": [
+        "Lo",
+        "più (+"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "We use 'Lo' with masculine singular nouns starting with S+consonant, Z, or PS.",
+        "ar": "نستخدم «Lo» مع الاسم المذكر المفرد الذي يبدأ بـ S+ساكن أو Z أو PS."
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s4-i4",
+      "it": "Ecco",
+      "runs": [
+        {
+          "text": "Ecco "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Here it is / Here you go",
+        "ar": "تفضل / ها هو"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s4-i5",
+      "it": "Eccomi…",
+      "runs": [
+        {
+          "text": "Eccomi…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Here I am...",
+        "ar": "ها أنا ذا..."
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i0",
+      "it": "6 italiano?",
+      "runs": [
+        {
+          "text": "6 italiano?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Are you Italian? (SMS shorthand: 6 = sei)",
+        "ar": "هل أنت إيطالي؟ (اختصار الرسائل: 6 = sei)"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i1",
+      "it": "Carlo xké ( perché) 6 in ritardo?",
+      "runs": [
+        {
+          "text": "Carlo xké ( perché)  6 in ritardo?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Carlo, why (xké = perché) are you (6 = sei) late?",
+        "ar": "كارلو، لماذا أنت متأخر؟ (اختصار الرسائل)"
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i2",
+      "it": "Però = xo",
+      "runs": [
+        {
+          "text": "Però = xo"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "But/However = xo (chat shorthand)",
+        "ar": "لكن = xo (اختصار الدردشة)"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Però",
+        "definition": "xo",
+        "translation": {
+          "en": "But/However = xo (chat shorthand)",
+          "ar": "لكن = xo (اختصار الدردشة)"
+        }
+      },
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i3",
+      "it": "Comunque= cmq",
+      "runs": [
+        {
+          "text": "Comunque= cmq"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Anyway = cmq (chat shorthand)",
+        "ar": "على أي حال = cmq (اختصار الدردشة)"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Comunque",
+        "definition": "cmq",
+        "translation": {
+          "en": "Anyway = cmq (chat shorthand)",
+          "ar": "على أي حال = cmq (اختصار الدردشة)"
+        }
+      },
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i4",
+      "it": "Non= nn",
+      "runs": [
+        {
+          "text": "Non= nn"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "No/Not = nn (chat shorthand)",
+        "ar": "لا / ليس = nn (اختصار الدردشة)"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Non",
+        "definition": "nn",
+        "translation": {
+          "en": "No/Not = nn (chat shorthand)",
+          "ar": "لا / ليس = nn (اختصار الدردشة)"
+        }
+      },
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i5",
+      "it": "Grazie = grz",
+      "runs": [
+        {
+          "text": "Grazie = grz"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Thanks = grz (chat shorthand)",
+        "ar": "شكراً = grz (اختصار الدردشة)"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": true,
+      "clientIntent": "polite",
+      "vocabEntry": {
+        "term": "Grazie",
+        "definition": "grz",
+        "translation": {
+          "en": "Thanks = grz (chat shorthand)",
+          "ar": "شكراً = grz (اختصار الدردشة)"
+        }
+      },
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s5-i6",
+      "it": "Capito= cpt",
+      "runs": [
+        {
+          "text": "Capito= cpt "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Understood = cpt (chat shorthand)",
+        "ar": "فهمت = cpt (اختصار الدردشة)"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Capito",
+        "definition": "cpt",
+        "translation": {
+          "en": "Understood = cpt (chat shorthand)",
+          "ar": "فهمت = cpt (اختصار الدردشة)"
+        }
+      },
+      "slideNumber": 5,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i0",
+      "it": "Casa bella= La casa è bella = Le case sono belle",
+      "runs": [
+        {
+          "text": "Casa bella= "
+        },
+        {
+          "text": "La",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " casa "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " bella   = "
+        },
+        {
+          "text": "Le",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " case "
+        },
+        {
+          "text": "sono",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " belle    "
+        }
+      ],
+      "grammarTargets": [
+        "La",
+        "Le",
+        "sono"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Nice house = The house is nice = The houses are nice",
+        "ar": "بيت جميل = البيت جميل = البيوت جميلة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Casa bella",
+        "definition": "La casa è bella = Le case sono belle",
+        "translation": {
+          "en": "Nice house = The house is nice = The houses are nice",
+          "ar": "بيت جميل = البيت جميل = البيوت جميلة"
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i1",
+      "it": "Pesci piccoli= i pesci sono piccoli = il pesce è piccolo",
+      "runs": [
+        {
+          "text": "Pesci piccoli= "
+        },
+        {
+          "text": "i",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " pesci "
+        },
+        {
+          "text": "sono",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " piccoli = "
+        },
+        {
+          "text": "il",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " pesce "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " piccolo"
+        }
+      ],
+      "grammarTargets": [
+        "sono",
+        "il"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Small fish = the fish (pl.) are small = the fish (sg.) is small",
+        "ar": "أسماك صغيرة = الأسماك صغيرة = السمكة صغيرة"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Pesci piccoli",
+        "definition": "i pesci sono piccoli = il pesce è piccolo",
+        "translation": {
+          "en": "Small fish = the fish (pl.) are small = the fish (sg.) is small",
+          "ar": "أسماك صغيرة = الأسماك صغيرة = السمكة صغيرة"
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i2",
+      "it": "Libri nuovi= i libri sono nuovi = il libro è nuovo",
+      "runs": [
+        {
+          "text": "Libri n"
+        },
+        {
+          "text": "uo",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "vi= "
+        },
+        {
+          "text": "i ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "libri "
+        },
+        {
+          "text": "sono ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "n"
+        },
+        {
+          "text": "uo",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "vi = "
+        },
+        {
+          "text": "il",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " libro "
+        },
+        {
+          "text": "è",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " n"
+        },
+        {
+          "text": "uo",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "vo"
+        }
+      ],
+      "grammarTargets": [
+        "nuovi",
+        "sono",
+        "il",
+        "nuovo"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "New books = the books are new = the book is new",
+        "ar": "كتب جديدة = الكتب جديدة = الكتاب جديد"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Libri nuovi",
+        "definition": "i libri sono nuovi = il libro è nuovo",
+        "translation": {
+          "en": "New books = the books are new = the book is new",
+          "ar": "كتب جديدة = الكتب جديدة = الكتاب جديد"
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i3",
+      "it": "Ristorante italiano= il ristorante è italiano= i ristoranti sono italiani",
+      "runs": [
+        {
+          "text": "Ristorante italiano= "
+        },
+        {
+          "text": "il ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "ristorante "
+        },
+        {
+          "text": "è ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "italiano= "
+        },
+        {
+          "text": "i ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "ristoranti "
+        },
+        {
+          "text": "sono ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "italiani"
+        }
+      ],
+      "grammarTargets": [
+        "il",
+        "sono"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Italian restaurant = the restaurant is Italian = the restaurants are Italian",
+        "ar": "مطعم إيطالي = المطعم إيطالي = المطاعم إيطالية"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Ristorante italiano",
+        "definition": "il ristorante è italiano= i ristoranti sono italiani",
+        "translation": {
+          "en": "Italian restaurant = the restaurant is Italian = the restaurants are Italian",
+          "ar": "مطعم إيطالي = المطعم إيطالي = المطاعم إيطالية"
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i4",
+      "it": "Vestiti moderni= i vestiti sono moderni.= il vestito è moderno",
+      "runs": [
+        {
+          "text": "Vestiti moderni= "
+        },
+        {
+          "text": "i",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " vestiti "
+        },
+        {
+          "text": "sono",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " moderni.= "
+        },
+        {
+          "text": "il ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "vestito "
+        },
+        {
+          "text": "è ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "moderno"
+        }
+      ],
+      "grammarTargets": [
+        "sono",
+        "il"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Modern clothes = the clothes are modern = the suit/dress is modern",
+        "ar": "ملابس عصرية = الملابس عصرية = اللباس عصري"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Vestiti moderni",
+        "definition": "i vestiti sono moderni.= il vestito è moderno",
+        "translation": {
+          "en": "Modern clothes = the clothes are modern = the suit/dress is modern",
+          "ar": "ملابس عصرية = الملابس عصرية = اللباس عصري"
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i5",
+      "it": "Zio giovane= lo zio è giovane= gli zii sono giovani",
+      "runs": [
+        {
+          "text": "Zio giovane= "
+        },
+        {
+          "text": "lo ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "zio "
+        },
+        {
+          "text": "è ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "giovane= "
+        },
+        {
+          "text": "gli ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "zii "
+        },
+        {
+          "text": "sono ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "giovani"
+        }
+      ],
+      "grammarTargets": [
+        "lo",
+        "gli",
+        "sono"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Young uncle = the uncle is young = the uncles are young",
+        "ar": "عم شاب = العم شاب = الأعمام شباب"
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Zio giovane",
+        "definition": "lo zio è giovane= gli zii sono giovani",
+        "translation": {
+          "en": "Young uncle = the uncle is young = the uncles are young",
+          "ar": "عم شاب = العم شاب = الأعمام شباب"
+        }
+      },
+      "slideNumber": 6,
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-s7-seq-numbers",
+      "it": "I numeri da 0 a 10",
+      "runs": [
+        {
+          "text": "I numeri da 0 a 10"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Numbers from 0 to 10",
+        "ar": "الأرقام من 0 إلى 10"
+      },
+      "category": "number",
+      "isClientRelevant": false,
+      "sequenceItems": [
+        {
+          "it": "0 Zero",
+          "translation": {
+            "en": "Zero (0)",
+            "ar": "صفر (0)"
+          }
+        },
+        {
+          "it": "1 Uno",
+          "translation": {
+            "en": "One (1)",
+            "ar": "واحد (1)"
+          }
+        },
+        {
+          "it": "2 Due",
+          "translation": {
+            "en": "Two (2)",
+            "ar": "اثنان (2)"
+          }
+        },
+        {
+          "it": "3 Tre",
+          "translation": {
+            "en": "Three (3)",
+            "ar": "ثلاثة (3)"
+          }
+        },
+        {
+          "it": "4 Quattro",
+          "translation": {
+            "en": "Four (4)",
+            "ar": "أربعة (4)"
+          }
+        },
+        {
+          "it": "5 Cinque",
+          "translation": {
+            "en": "Five (5)",
+            "ar": "خمسة (5)"
+          }
+        },
+        {
+          "it": "6 Sei",
+          "translation": {
+            "en": "Six (6)",
+            "ar": "ستة (6)"
+          }
+        },
+        {
+          "it": "7 Sette",
+          "translation": {
+            "en": "Seven (7)",
+            "ar": "سبعة (7)"
+          }
+        },
+        {
+          "it": "8 Otto",
+          "translation": {
+            "en": "Eight (8)",
+            "ar": "ثمانية (8)"
+          }
+        },
+        {
+          "it": "9 Nove",
+          "translation": {
+            "en": "Nine (9)",
+            "ar": "تسعة (9)"
+          }
+        },
+        {
+          "it": "10 Dieci",
+          "translation": {
+            "en": "Ten (10)",
+            "ar": "عشرة (10)"
+          }
+        }
+      ],
+      "slideNumber": 7,
+      "lessonId": "lezioni-7-8-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezioni-7-8-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "pesce",
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Pesci",
+        "pesci",
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "Quando",
+        "d’acqua…",
+        "qualcosa"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "due",
+        "Comunque",
+        "Due",
+        "Cinque"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    },
+    {
+      "id": "lezioni-7-8-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "Qui",
+        "Quindi",
+        "Lui",
+        "Guida"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-7-8-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezioni-7-8-g9-s2-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "È chiaro per tutti? — Si, tutto è chiaro. — Si, è chiaro per tutti. — Si, tutto è chiaro per tutti.",
+      "promptTranslation": {
+        "en": "Is it clear for everyone? — Yes, everything is clear. — Yes, it is clear for everyone. — Yes, everything is clear for everyone.",
+        "ar": "هل هذا واضح للجميع؟ — نعم، كل شيء واضح. — نعم، واضح للجميع. — نعم، كل شيء واضح للجميع."
+      },
+      "blankSentence": "È chiaro per ___? — Si, tutto è chiaro. — Si, è chiaro per tutti. — Si, tutto è chiaro per tutti.",
+      "options": [
+        "Ho",
+        "Lo",
+        "tutti",
+        "d'acqua"
+      ],
+      "correctAnswer": "tutti"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i12-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Ho sete, voglio bere un po’ d’acqua…",
+      "promptTranslation": {
+        "en": "I'm thirsty, I want to drink some water...",
+        "ar": "أنا عطشان، أريد أن أشرب القليل من الماء..."
+      },
+      "blankSentence": "___ sete, voglio bere un po’ d’acqua…",
+      "options": [
+        "d'acqua",
+        "Lo",
+        "Ho",
+        "tutti"
+      ],
+      "correctAnswer": "Ho"
+    },
+    {
+      "id": "lezioni-7-8-g9-s4-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Usiamo Lo con il nome maschile singolare che comincia con S più (+) consonante, zeta, PS",
+      "promptTranslation": {
+        "en": "We use 'Lo' with masculine singular nouns starting with S+consonant, Z, or PS.",
+        "ar": "نستخدم «Lo» مع الاسم المذكر المفرد الذي يبدأ بـ S+ساكن أو Z أو PS."
+      },
+      "blankSentence": "Usiamo ___ con il nome maschile singolare che comincia con S più (+) consonante, zeta, PS",
+      "options": [
+        "la",
+        "l'",
+        "il",
+        "Lo"
+      ],
+      "correctAnswer": "Lo"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i0-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Casa bella= La casa è bella = Le case sono belle",
+      "promptTranslation": {
+        "en": "Nice house = The house is nice = The houses are nice",
+        "ar": "بيت جميل = البيت جميل = البيوت جميلة"
+      },
+      "blankSentence": "Casa bel___= La casa è bella = Le case sono belle",
+      "options": [
+        "La",
+        "il",
+        "lo",
+        "l'"
+      ],
+      "correctAnswer": "La"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Pesci piccoli= i pesci sono piccoli = il pesce è piccolo",
+      "promptTranslation": {
+        "en": "Small fish = the fish (pl.) are small = the fish (sg.) is small",
+        "ar": "أسماك صغيرة = الأسماك صغيرة = السمكة صغيرة"
+      },
+      "blankSentence": "Pesci piccoli= i pesci ___ piccoli = il pesce è piccolo",
+      "options": [
+        "c'è",
+        "è",
+        "ci sono",
+        "sono"
+      ],
+      "correctAnswer": "sono"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Libri nuovi= i libri sono nuovi = il libro è nuovo",
+      "promptTranslation": {
+        "en": "New books = the books are new = the book is new",
+        "ar": "كتب جديدة = الكتب جديدة = الكتاب جديد"
+      },
+      "blankSentence": "Libri ___= i libri sono nuovi = il libro è nuovo",
+      "options": [
+        "Ho",
+        "d'acqua",
+        "nuovi",
+        "tutti"
+      ],
+      "correctAnswer": "nuovi"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Ristorante italiano= il ristorante è italiano= i ristoranti sono italiani",
+      "promptTranslation": {
+        "en": "Italian restaurant = the restaurant is Italian = the restaurants are Italian",
+        "ar": "مطعم إيطالي = المطعم إيطالي = المطاعم إيطالية"
+      },
+      "blankSentence": "Ristorante italiano= ___ ristorante è italiano= i ristoranti sono italiani",
+      "options": [
+        "l'",
+        "il",
+        "lo",
+        "la"
+      ],
+      "correctAnswer": "il"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Vestiti moderni= i vestiti sono moderni.= il vestito è moderno",
+      "promptTranslation": {
+        "en": "Modern clothes = the clothes are modern = the suit/dress is modern",
+        "ar": "ملابس عصرية = الملابس عصرية = اللباس عصري"
+      },
+      "blankSentence": "Vestiti moderni= i vestiti ___ moderni.= il vestito è moderno",
+      "options": [
+        "sono",
+        "c'è",
+        "ci sono",
+        "è"
+      ],
+      "correctAnswer": "sono"
+    },
+    {
+      "id": "lezioni-7-8-g9-s6-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Zio giovane= lo zio è giovane= gli zii sono giovani",
+      "promptTranslation": {
+        "en": "Young uncle = the uncle is young = the uncles are young",
+        "ar": "عم شاب = العم شاب = الأعمام شباب"
+      },
+      "blankSentence": "Zio giovane= ___ zio è giovane= gli zii sono giovani",
+      "options": [
+        "il",
+        "la",
+        "l'",
+        "lo"
+      ],
+      "correctAnswer": "lo"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i1-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Non piove a Safi.",
+      "promptTranslation": {
+        "en": "It is not raining in Safi.",
+        "ar": "لا تمطر في آسفي."
+      },
+      "options": [
+        "Neanche a Tangeri piove",
+        "Non è un problema…",
+        "Si, tutto è chiaro.",
+        "Esatto"
+      ],
+      "correctAnswer": "Neanche a Tangeri piove"
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i3-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "È chiaro per tutti?",
+      "promptTranslation": {
+        "en": "Is it clear for everyone?",
+        "ar": "هل هذا واضح للجميع؟"
+      },
+      "options": [
+        "Si, tutto è chiaro.",
+        "Esatto",
+        "Non è un problema…",
+        "Neanche a Tangeri piove"
+      ],
+      "correctAnswer": "Si, tutto è chiaro."
+    },
+    {
+      "id": "lezioni-7-8-g9-s2-i7-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Scusa!",
+      "promptTranslation": {
+        "en": "Sorry! / Excuse me!",
+        "ar": "آسف! / عفواً!"
+      },
+      "options": [
+        "Si, tutto è chiaro.",
+        "Esatto",
+        "Non è un problema…",
+        "Neanche a Tangeri piove"
+      ],
+      "correctAnswer": "Non è un problema…"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i1-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Quando S si trova tra due vocali, si pronuncia Z vero?",
+      "promptTranslation": {
+        "en": "When S is between two vowels, it is pronounced Z, right?",
+        "ar": "عندما تقع S بين حرفين متحركين تُنطق Z، أليس كذلك؟"
+      },
+      "options": [
+        "Si, tutto è chiaro.",
+        "Non è un problema…",
+        "Neanche a Tangeri piove",
+        "Esatto"
+      ],
+      "correctAnswer": "Esatto"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i5-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Di dove sei?",
+      "promptTranslation": {
+        "en": "Where are you from?",
+        "ar": "من أين أنت؟"
+      },
+      "options": [
+        "Neanche a Tangeri piove",
+        "Non è un problema…",
+        "Si, tutto è chiaro.",
+        "Sono marocchino e tu?"
+      ],
+      "correctAnswer": "Sono marocchino e tu?"
+    },
+    {
+      "id": "lezioni-7-8-g9-s3-i8-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-7-8-g9",
+      "promptIt": "Voglio un caffè.",
+      "promptTranslation": {
+        "en": "I want a coffee.",
+        "ar": "أريد قهوة."
+      },
+      "options": [
+        "Anch’io.",
+        "Non è un problema…",
+        "Si, tutto è chiaro.",
+        "Neanche a Tangeri piove"
+      ],
+      "correctAnswer": "Anch’io."
+    }
+  ]
+}
