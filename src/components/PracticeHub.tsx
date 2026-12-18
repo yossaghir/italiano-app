@@ -220,7 +220,7 @@ export function PracticeHub({ initialLessonId, initialMode }: PracticeHubProps) 
                   <h3 className="text-sm font-bold text-slate-900">{m.title}</h3>
                   {m.featured && (
                     <span className="rounded-md bg-amber-100 px-1.5 py-0.5 text-[10px] font-extrabold text-amber-900">
-                      Coach Marco
+                      Coach Giulia
                     </span>
                   )}
                 </div>

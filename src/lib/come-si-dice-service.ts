@@ -78,14 +78,14 @@ function pickSeeded(pool: string[], seedStr: string): string {
 
 const BACKHANDED_PRAISE = [
   "Miracolo! You actually got it right. Don't let it go to your head.",
-  "Bravissimo! Even my nonna couldn't find anything to complain about... almost.",
-  "Perfetto! Who are you and what have you done with the person who butchered yesterday's word?",
+  "Bravissimo! Even I couldn't find anything to complain about... almost.",
+  "Perfetto! Who are you? What have you done with the person who butchered yesterday's word?",
   "Incredibile! Correct Italian! Keep this up and clients might think you know what you're doing.",
   "Eccellente! A rare moment of pure competence. Enjoy it while it lasts.",
 ];
 
 const GENDER_ROASTS = [
-  "Mamma mia, you got the noun right and murdered the gender! It's '{expected}', not '{attempt}'. Articles aren't optional decoration!",
+  "Mamma mia! You got the noun right and murdered the gender. It's '{expected}', not '{attempt}'. Articles aren't optional decoration!",
   "Close, if we ignore Italian grammar entirely. Wrong article! '{attempt}'? No—it's '{expected}'.",
   "You picked the right word and the wrong gender. That's like ordering an espresso and putting ketchup in it. Say '{expected}'!",
 ];
@@ -98,15 +98,15 @@ const SPELLING_ROASTS = [
 
 const LITERAL_ENGLISH_ROASTS = [
   "Seriously? You just typed English back at me? Putting an Italian accent on '{attempt}' doesn't make it Italian! It's '{expected}'.",
-  "Oh, bold strategy—answering an Italian drill in English. Did you think I wouldn't notice? The word is '{expected}'.",
+  "Bold strategy—answering an Italian drill in English. Did you think I wouldn't notice? The word is '{expected}'.",
   "Basta! That's literally the prompt word! Wake up and say '{expected}'!",
 ];
 
 const DISASTER_ROASTS = [
   "Disastro totale! '{attempt}'? Even Google Translate from 2007 wouldn't dare. The word is '{expected}'.",
-  "Madonna mia, what was that?! '{attempt}' sounds like a broken Wi-Fi password. It's '{expected}'!",
+  "Madonna mia! What was that?! '{attempt}' sounds like a broken Wi-Fi password. It's '{expected}'!",
   "My espresso just went cold reading '{attempt}'. Wipe the slate clean and drill '{expected}'.",
-  "No, no, no. If you say '{attempt}' to an Italian client, they'll hang up and order a pizza. Say '{expected}'!",
+  "No, no, no! If you say '{attempt}' to an Italian client, they'll hang up and order a pizza. Say '{expected}'!",
 ];
 
 const EMPTY_ROASTS = [
@@ -299,11 +299,11 @@ export async function maybeFetchCustomCoachRoast(
           {
             role: "system",
             content:
-              "You are Coach Marco, a hilarious, sarcastic, unfiltered Italian language coach. Reply in 1-2 short punchy English sentences with a sprinkle of Italian.",
+              "You are Coach Giulia, a hilarious, sarcastic, unfiltered Italian woman language coach. Reply in 1-2 short punchy English sentences with a sprinkle of Italian.",
           },
           {
             role: "user",
-            content: `Prompt: "${entry.en}". Expected Italian: "${entry.fullWithArticle}". User answered: "${attempt}". Status: ${deterministicResult.status}. Give a funny Coach Marco reaction.`,
+            content: `Prompt: "${entry.en}". Expected Italian: "${entry.fullWithArticle}". User answered: "${attempt}". Status: ${deterministicResult.status}. Give a funny Coach Giulia reaction.`,
           },
         ],
       }),

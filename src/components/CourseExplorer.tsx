@@ -94,7 +94,7 @@ export function CourseExplorer({ onQuickLaunchPractice }: CourseExplorerProps) {
                     {t("comeSiDice")}
                   </span>
                   <span className="rounded-md bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
-                    Coach Marco
+                    Coach Giulia
                   </span>
                 </div>
                 <p className="mt-0.5 text-xs text-stone-500">{t("comeSiDiceDesc")}</p>

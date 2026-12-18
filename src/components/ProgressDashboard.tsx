@@ -63,7 +63,7 @@ export function ProgressDashboard() {
         </div>
       </div>
 
-      {/* Come si dice? Coach Marco Stats */}
+      {/* Come si dice? Coach Giulia Stats */}
       <div className="overflow-hidden rounded-2xl border border-stone-200 bg-[#FAF9F6] shadow-xs">
         <div className="grid h-1 grid-cols-3">
           <div className="bg-emerald-600" />
@@ -74,7 +74,7 @@ export function ProgressDashboard() {
           <div className="flex items-center justify-between">
             <span className="text-sm font-bold text-stone-900">{t("comeSiDice")}</span>
             <span className="rounded-md bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-900">
-              Coach Marco
+              Coach Giulia
             </span>
           </div>
           <div className="grid grid-cols-3 gap-2 text-center pt-1">

@@ -6,6 +6,7 @@ import { useProgress } from "@/lib/progress-store";
 export interface SpeakOptions {
   id?: string;
   rate?: number;
+  pitch?: number;
   lang?: "it-IT" | "en-US";
   onEnd?: () => void;
   fromDialogue?: boolean;
@@ -15,7 +16,100 @@ export interface SpeechSequenceStep {
   text: string;
   lang?: "it-IT" | "en-US";
   rate?: number;
+  pitch?: number;
+  pauseAfterMs?: number;
   id?: string;
+}
+
+const FEMALE_VOICE_HINTS = [
+  "aria",
+  "jenny",
+  "ava",
+  "emma",
+  "sonia",
+  "libby",
+  "samantha",
+  "victoria",
+  "karen",
+  "moira",
+  "tessa",
+  "fiona",
+  "serena",
+  "allison",
+  "nicky",
+  "siri",
+  "zira",
+  "hazel",
+  "susan",
+  "elsa",
+  "isabella",
+  "alice",
+  "federica",
+  "chiara",
+  "silvia",
+  "bianca",
+  "google us english",
+  "google uk english female",
+  "google italiano",
+  "female",
+  "donna",
+];
+
+const MALE_VOICE_HINTS = [
+  "david",
+  "mark",
+  "guy",
+  "ryan",
+  "george",
+  "daniel",
+  "alex",
+  "fred",
+  "aaron",
+  "arthur",
+  "oliver",
+  "cosimo",
+  "diego",
+  "luca",
+  "matteo",
+  "male",
+  "uomo",
+];
+
+const NATURAL_VOICE_HINTS = ["natural", "neural", "online", "enhanced", "premium", "google"];
+
+function scoreFemaleVoice(voice: SpeechSynthesisVoice, targetPrefix: "it" | "en"): number {
+  const lang = voice.lang.toLowerCase();
+  if (!lang.startsWith(targetPrefix)) return -999;
+
+  const name = voice.name.toLowerCase();
+  let score = 0;
+
+  if (targetPrefix === "it" && lang === "it-it") score += 20;
+  if (targetPrefix === "en" && lang === "en-us") score += 20;
+  else if (targetPrefix === "en" && lang === "en-gb") score += 12;
+
+  if (FEMALE_VOICE_HINTS.some((hint) => name.includes(hint))) score += 65;
+  if (NATURAL_VOICE_HINTS.some((hint) => name.includes(hint))) score += 35;
+  if (MALE_VOICE_HINTS.some((hint) => name.includes(hint))) score -= 85;
+  if (voice.localService) score += 8;
+
+  return score;
+}
+
+function pickBestFemaleVoice(
+  voices: SpeechSynthesisVoice[],
+  targetPrefix: "it" | "en"
+): SpeechSynthesisVoice | null {
+  let best: SpeechSynthesisVoice | null = null;
+  let bestScore = -999;
+  for (const v of voices) {
+    const sc = scoreFemaleVoice(v, targetPrefix);
+    if (sc > bestScore) {
+      bestScore = sc;
+      best = v;
+    }
+  }
+  return bestScore > -500 ? best : null;
 }
 
 export function cleanTextForSpeech(text: string): string {
@@ -76,23 +170,11 @@ export function useItalianSpeech() {
       if (voices.length > 0) {
         setVoicesLoaded(true);
       }
-      const exactIt =
-        voices.find((v) => v.lang.toLowerCase() === "it-it" && v.localService) ??
-        voices.find((v) => v.lang.toLowerCase() === "it-it") ??
-        voices.find((v) => v.lang.toLowerCase().startsWith("it")) ??
-        null;
-      setItalianVoice(exactIt);
-
-      const exactEn =
-        voices.find((v) => v.lang.toLowerCase() === "en-us" && v.localService) ??
-        voices.find((v) => v.lang.toLowerCase() === "en-us") ??
-        voices.find((v) => v.lang.toLowerCase().startsWith("en")) ??
-        null;
-      setEnglishVoice(exactEn);
+      setItalianVoice(pickBestFemaleVoice(voices, "it"));
+      setEnglishVoice(pickBestFemaleVoice(voices, "en"));
     };
 
     pickVoices();
-    // Pre-warm synthesis engine on mount so first tap playback has minimal latency
     warmSpeechEngine();
 
     window.speechSynthesis.addEventListener("voiceschanged", pickVoices);
@@ -151,9 +233,13 @@ export function useItalianSpeech() {
       clearTimers();
 
       const text = cleanTextForSpeech(rawText);
-      if (!text) return;
+      if (!text) {
+        options?.onEnd?.();
+        return;
+      }
 
       const rate = options?.rate ?? state.speechSpeed;
+      const pitch = options?.pitch ?? 1;
       const targetLang = options?.lang ?? "it-IT";
       const itemId = options?.id ?? null;
       const words = text.split(/\s+/).filter(Boolean);
@@ -170,6 +256,7 @@ export function useItalianSpeech() {
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = targetLang;
       utterance.rate = rate;
+      utterance.pitch = Math.min(2, Math.max(0.5, pitch));
       if (targetLang === "en-US") {
         if (englishVoice) utterance.voice = englishVoice;
       } else if (italianVoice) {
@@ -259,9 +346,15 @@ export function useItalianSpeech() {
             id: step.id,
             lang: step.lang ?? "it-IT",
             rate: step.rate,
+            pitch: step.pitch,
             fromDialogue: true,
             onEnd: () => {
-              window.setTimeout(resolve, 90);
+              const pause = step.pauseAfterMs ?? 0;
+              if (pause > 0) {
+                window.setTimeout(resolve, pause);
+              } else {
+                resolve();
+              }
             },
           });
         });
@@ -275,6 +368,7 @@ export function useItalianSpeech() {
     voicesLoaded,
     hasItalianVoice: Boolean(italianVoice),
     voiceName: italianVoice?.name ?? null,
+    coachVoiceName: englishVoice?.name ?? null,
     speed: state.speechSpeed,
     setSpeed: setSpeechSpeed,
     isSpeaking,

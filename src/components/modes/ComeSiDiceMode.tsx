@@ -33,6 +33,7 @@ import { useI18n } from "@/lib/i18n";
 import { useProgress } from "@/lib/progress-store";
 import { useSpeech } from "@/lib/speech-context";
 import { useItalianRecognition } from "@/hooks/useItalianSpeech";
+import { buildCoachSpeechSteps } from "@/lib/roast-prosody";
 import { soundEffects } from "@/lib/sound-effects";
 
 const ACCENT_KEYS = ["à", "è", "é", "ì", "ò", "ù"] as const;
@@ -137,12 +138,8 @@ export function ComeSiDiceMode() {
     });
   };
 
-  const playCoachRoast = (roastText: string) => {
-    speech.speak(roastText, {
-      id: "csd-coach-roast",
-      lang: "en-US",
-      rate: 1,
-    });
+  const playCoachRoast = (roastText: string, status: GradeResult["status"]) => {
+    speech.speakSequence(buildCoachSpeechSteps(roastText, status));
   };
 
   const insertAccent = (ch: string) => {
@@ -198,7 +195,7 @@ export function ComeSiDiceMode() {
       setResult((prev) => (prev ? { ...prev, roastText: finalRoast } : prev));
     }
 
-    // Auto-read Italian correction + Coach Marco's roast unless muted
+    // Auto-read Italian correction + Coach Giulia's dynamic-tone roast unless muted
     if (!coachMuted && !state.soundMuted) {
       speech.speakSequence([
         {
@@ -206,13 +203,10 @@ export function ComeSiDiceMode() {
           text: currentEntry.fullWithArticle,
           lang: "it-IT",
           rate: 1,
+          pitch: 1.06,
+          pauseAfterMs: 80,
         },
-        {
-          id: "csd-roast-auto",
-          text: finalRoast,
-          lang: "en-US",
-          rate: 1,
-        },
+        ...buildCoachSpeechSteps(finalRoast, graded.status),
       ]);
     }
   };
@@ -295,7 +289,7 @@ export function ComeSiDiceMode() {
               <button
                 type="button"
                 onClick={() => setShowSettings((s) => !s)}
-                aria-label="Coach Marco AI Hook Settings"
+                aria-label="Coach Giulia AI Hook Settings"
                 className={`rounded-xl border p-1.5 transition ${
                   showSettings
                     ? "border-stone-400 bg-stone-200 text-stone-900"
@@ -354,7 +348,7 @@ export function ComeSiDiceMode() {
                 Optional Custom LLM Hook (Offline by Default)
               </div>
               <p className="text-[11px] text-stone-500">
-                Coach Marco runs 100% offline with zero API keys. Optionally connect any
+                Coach Giulia runs 100% offline with zero API keys. Optionally connect any
                 OpenAI-compatible endpoint below to generate extra words or custom roasts.
               </p>
               <input
@@ -538,7 +532,7 @@ export function ComeSiDiceMode() {
           </div>
         </div>
       ) : (
-        /* === RESULT CARD (BREAKDOWN + COACH MARCO ROAST) === */
+        /* === RESULT CARD (BREAKDOWN + COACH GIULIA ROAST) === */
         <div className="overflow-hidden rounded-3xl border border-stone-200 bg-white shadow-sm">
           {/* Status Banner */}
           <div
@@ -645,15 +639,15 @@ export function ComeSiDiceMode() {
               </div>
             </div>
 
-            {/* Coach Marco's Roast */}
+            {/* Coach Giulia's Roast */}
             <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-3.5 space-y-1.5">
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wide text-amber-900">
-                  🇮🇹 Coach Marco
+                  👩‍🏫 Coach Giulia
                 </span>
                 <button
                   type="button"
-                  onClick={() => playCoachRoast(result.roastText)}
+                  onClick={() => playCoachRoast(result.roastText, result.status)}
                   className="inline-flex items-center gap-1 rounded-lg bg-white px-2 py-1 text-[11px] font-bold text-amber-900 border border-amber-200 hover:bg-amber-100"
                 >
                   <Volume2 className="h-3 w-3" />
