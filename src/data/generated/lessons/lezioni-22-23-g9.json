@@ -1,0 +1,2038 @@
+{
+  "id": "lezioni-22-23-g9",
+  "order": 13,
+  "title": "Lezioni 22 & 23",
+  "subtitle": {
+    "en": "Office Calls, Interruptions & Preferences",
+    "ar": "مكالمات المكتب والمقاطعة المهذبة والتفضيلات"
+  },
+  "sourceFile": "Lezioni 22 & 23 G9.pptx",
+  "slideCount": 9,
+  "wordCount": 121,
+  "clientPhraseCount": 7,
+  "imageCount": 3,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Come stai oggi?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-22-23-g9-s2-i0",
+          "it": "Come stai oggi? — Sto bene",
+          "runs": [
+            {
+              "text": "Come stai oggi?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "dialoguePair": {
+            "prompt": "Come stai oggi?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Sto bene",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s2-i2",
+          "it": "Che giorno è oggi? — Oggi è giovedì.",
+          "runs": [
+            {
+              "text": "Che giorno è oggi?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Che giorno è oggi?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Oggi è giovedì.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s2-i4",
+          "it": "E tu di dove sei? — Sono messicano/a",
+          "runs": [
+            {
+              "text": "E tu di dove sei?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "E tu di dove sei?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Sono messicano/a",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s2-i6",
+          "it": "Di quale marca è questa giacca? — Di Gucci.",
+          "runs": [
+            {
+              "text": "Di quale marca è questa giacca?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Di quale marca è questa giacca?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Di Gucci.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s2-i8",
+          "it": "Ciao dove vai? — Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+          "runs": [
+            {
+              "text": "Ciao dove "
+            },
+            {
+              "text": "vai?",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "vai"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "dialoguePair": {
+            "prompt": "Ciao dove vai?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s2-i10",
+          "it": "Puoi chiedere il conto?",
+          "runs": [
+            {
+              "text": "Puoi",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " chiedere il conto?"
+            }
+          ],
+          "grammarTargets": [
+            "Puoi"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s2-i11",
+          "it": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana — Anche a te!/ Altrettanto! / Altrettanto a te!",
+          "runs": [
+            {
+              "text": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "dialoguePair": {
+            "prompt": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Anche a te!/ Altrettanto! / Altrettanto a te!",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s2-i13",
+          "it": "La pausa non è ancora cominciata ( iniziata)",
+          "runs": [
+            {
+              "text": "La pausa non è ancora cominciata ( iniziata)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-22-23-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "il mio libro è aperto, ma il tuo è chiuso.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-22-23-g9-s3-i0",
+          "it": "il mio libro è aperto, ma il tuo è chiuso.",
+          "runs": [
+            {
+              "text": "il mio libro è aperto, ma il tuo è chiuso. "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i1",
+          "it": "Un altro esempio per favore",
+          "runs": [
+            {
+              "text": "Un altro esempio per favore"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i2",
+          "it": "il professore è italiano",
+          "runs": [
+            {
+              "text": "il professore è italiano"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i3",
+          "it": "Lo studente è intelligente",
+          "runs": [
+            {
+              "text": "Lo studente è "
+            },
+            {
+              "text": "intelligente",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "intelligente"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i4",
+          "it": "La studentessa è intelligente",
+          "runs": [
+            {
+              "text": "La studentessa è "
+            },
+            {
+              "text": "intelligente",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "intelligente"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i5",
+          "it": "Le ragazze sono italiane",
+          "runs": [
+            {
+              "text": "Le ragazze sono italiane"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i6",
+          "it": "il ragazzo è gentile",
+          "runs": [
+            {
+              "text": "il ragazzo è "
+            },
+            {
+              "text": "gentile ",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "gentile"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i7",
+          "it": "Sai, io imparo l’italiano. — Davvero! Che bello!",
+          "runs": [
+            {
+              "text": "Sai, io imparo l’italiano."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Sai, io imparo l’italiano.",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Davvero! Che bello!",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i9",
+          "it": "Non mi lamento…",
+          "runs": [
+            {
+              "text": "Non mi lamento…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i10",
+          "it": "Parlo un po' l’italiano",
+          "runs": [
+            {
+              "text": "Parlo un po' l’italiano"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s3-i11",
+          "it": "Andiamo a vedere il manuale",
+          "runs": [
+            {
+              "text": "Andiamo a vedere il manuale"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-22-23-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Meglio tardi che mai.",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-22-23-g9-s4-i0",
+          "it": "Meglio tardi che mai.",
+          "runs": [
+            {
+              "text": "Meglio tardi che mai."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i1",
+          "it": "Sei in ritardo…",
+          "runs": [
+            {
+              "text": "Sei in ritardo…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i2",
+          "it": "Se hai bisogno di aiuto, non esitare!",
+          "runs": [
+            {
+              "text": "Se hai bisogno di aiuto, non esitare!"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i3",
+          "it": "Se hai bisogno del mio aiuto, non esitare!",
+          "runs": [
+            {
+              "text": "Se hai bisogno del mio aiuto, non esitare!"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i4",
+          "it": "Souhail, cosa hai detto a Yasser? — Ho detto a Yasser che l’esame d’italiano sarà a febbraio.",
+          "runs": [
+            {
+              "text": "Souhail, cosa hai detto a Yasser?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Souhail, cosa hai detto a Yasser?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Ho detto a Yasser che l’esame d’italiano sarà a febbraio.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i6",
+          "it": "Non stressarti molto…",
+          "runs": [
+            {
+              "text": "Non stressarti molto…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i7",
+          "it": "Nella mia classe c’è un’immagine di Firenze",
+          "runs": [
+            {
+              "text": "Nella mia classe c’è un’immagine di Firenze"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i8",
+          "it": "La pausa è finita",
+          "runs": [
+            {
+              "text": "La pausa "
+            },
+            {
+              "text": "è finita",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "è finita"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i9",
+          "it": "il tempo è finito",
+          "runs": [
+            {
+              "text": "il tempo "
+            },
+            {
+              "text": "è finito",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "è finito"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i10",
+          "it": "Otto minuti sono finiti",
+          "runs": [
+            {
+              "text": "Otto minuti "
+            },
+            {
+              "text": "sono finiti",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "sono finiti"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        },
+        {
+          "id": "lezioni-22-23-g9-s4-i11",
+          "it": "Le vacanze sono finite",
+          "runs": [
+            {
+              "text": "Le vacanze "
+            },
+            {
+              "text": "sono finite ",
+              "bold": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [
+            "sono finite"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezioni-22-23-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 6,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 7,
+      "title": "Slide 7",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-22-23-g9/slide-7-image1.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 8,
+      "title": "Slide 8",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-22-23-g9/slide-8-image2.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 9,
+      "title": "Slide 9",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-22-23-g9/slide-9-image3.png"
+      ],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezioni-22-23-g9-s2-i0",
+      "it": "Come stai oggi? — Sto bene",
+      "runs": [
+        {
+          "text": "Come stai oggi?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Come stai oggi?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Sto bene",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i2",
+      "it": "Che giorno è oggi? — Oggi è giovedì.",
+      "runs": [
+        {
+          "text": "Che giorno è oggi?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Che giorno è oggi?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Oggi è giovedì.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i4",
+      "it": "E tu di dove sei? — Sono messicano/a",
+      "runs": [
+        {
+          "text": "E tu di dove sei?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "E tu di dove sei?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Sono messicano/a",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i6",
+      "it": "Di quale marca è questa giacca? — Di Gucci.",
+      "runs": [
+        {
+          "text": "Di quale marca è questa giacca?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Di quale marca è questa giacca?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Di Gucci.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i8",
+      "it": "Ciao dove vai? — Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+      "runs": [
+        {
+          "text": "Ciao dove "
+        },
+        {
+          "text": "vai?",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "vai"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "dialoguePair": {
+        "prompt": "Ciao dove vai?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i10",
+      "it": "Puoi chiedere il conto?",
+      "runs": [
+        {
+          "text": "Puoi",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " chiedere il conto?"
+        }
+      ],
+      "grammarTargets": [
+        "Puoi"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i11",
+      "it": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana — Anche a te!/ Altrettanto! / Altrettanto a te!",
+      "runs": [
+        {
+          "text": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Anche a te!/ Altrettanto! / Altrettanto a te!",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i13",
+      "it": "La pausa non è ancora cominciata ( iniziata)",
+      "runs": [
+        {
+          "text": "La pausa non è ancora cominciata ( iniziata)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i0",
+      "it": "il mio libro è aperto, ma il tuo è chiuso.",
+      "runs": [
+        {
+          "text": "il mio libro è aperto, ma il tuo è chiuso. "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i1",
+      "it": "Un altro esempio per favore",
+      "runs": [
+        {
+          "text": "Un altro esempio per favore"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i2",
+      "it": "il professore è italiano",
+      "runs": [
+        {
+          "text": "il professore è italiano"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i3",
+      "it": "Lo studente è intelligente",
+      "runs": [
+        {
+          "text": "Lo studente è "
+        },
+        {
+          "text": "intelligente",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "intelligente"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i4",
+      "it": "La studentessa è intelligente",
+      "runs": [
+        {
+          "text": "La studentessa è "
+        },
+        {
+          "text": "intelligente",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "intelligente"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i5",
+      "it": "Le ragazze sono italiane",
+      "runs": [
+        {
+          "text": "Le ragazze sono italiane"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i6",
+      "it": "il ragazzo è gentile",
+      "runs": [
+        {
+          "text": "il ragazzo è "
+        },
+        {
+          "text": "gentile ",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "gentile"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i7",
+      "it": "Sai, io imparo l’italiano. — Davvero! Che bello!",
+      "runs": [
+        {
+          "text": "Sai, io imparo l’italiano."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Sai, io imparo l’italiano.",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Davvero! Che bello!",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i9",
+      "it": "Non mi lamento…",
+      "runs": [
+        {
+          "text": "Non mi lamento…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i10",
+      "it": "Parlo un po' l’italiano",
+      "runs": [
+        {
+          "text": "Parlo un po' l’italiano"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i11",
+      "it": "Andiamo a vedere il manuale",
+      "runs": [
+        {
+          "text": "Andiamo a vedere il manuale"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i0",
+      "it": "Meglio tardi che mai.",
+      "runs": [
+        {
+          "text": "Meglio tardi che mai."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i1",
+      "it": "Sei in ritardo…",
+      "runs": [
+        {
+          "text": "Sei in ritardo…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i2",
+      "it": "Se hai bisogno di aiuto, non esitare!",
+      "runs": [
+        {
+          "text": "Se hai bisogno di aiuto, non esitare!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i3",
+      "it": "Se hai bisogno del mio aiuto, non esitare!",
+      "runs": [
+        {
+          "text": "Se hai bisogno del mio aiuto, non esitare!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i4",
+      "it": "Souhail, cosa hai detto a Yasser? — Ho detto a Yasser che l’esame d’italiano sarà a febbraio.",
+      "runs": [
+        {
+          "text": "Souhail, cosa hai detto a Yasser?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Souhail, cosa hai detto a Yasser?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Ho detto a Yasser che l’esame d’italiano sarà a febbraio.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i6",
+      "it": "Non stressarti molto…",
+      "runs": [
+        {
+          "text": "Non stressarti molto…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i7",
+      "it": "Nella mia classe c’è un’immagine di Firenze",
+      "runs": [
+        {
+          "text": "Nella mia classe c’è un’immagine di Firenze"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i8",
+      "it": "La pausa è finita",
+      "runs": [
+        {
+          "text": "La pausa "
+        },
+        {
+          "text": "è finita",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "è finita"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i9",
+      "it": "il tempo è finito",
+      "runs": [
+        {
+          "text": "il tempo "
+        },
+        {
+          "text": "è finito",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "è finito"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i10",
+      "it": "Otto minuti sono finiti",
+      "runs": [
+        {
+          "text": "Otto minuti "
+        },
+        {
+          "text": "sono finiti",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "sono finiti"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i11",
+      "it": "Le vacanze sono finite",
+      "runs": [
+        {
+          "text": "Le vacanze "
+        },
+        {
+          "text": "sono finite ",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "sono finite"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezioni-22-23-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "pausa",
+        "pausa"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "quale",
+        "manuale"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "questa"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "Qui",
+        "Quindi",
+        "Lui",
+        "Guida"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-22-23-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezioni-22-23-g9-s2-i8-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Ciao dove vai? — Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Ciao dove ___? — Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+      "options": [
+        "intelligente",
+        "Puoi",
+        "vai",
+        "gentile"
+      ],
+      "correctAnswer": "vai"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i10-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Puoi chiedere il conto?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ chiedere il conto?",
+      "options": [
+        "vai",
+        "Puoi",
+        "gentile",
+        "intelligente"
+      ],
+      "correctAnswer": "Puoi"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Lo studente è intelligente",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Lo studente è ___",
+      "options": [
+        "Puoi",
+        "gentile",
+        "intelligente",
+        "vai"
+      ],
+      "correctAnswer": "intelligente"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "La studentessa è intelligente",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "La studentessa è ___",
+      "options": [
+        "gentile",
+        "intelligente",
+        "vai",
+        "Puoi"
+      ],
+      "correctAnswer": "intelligente"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i6-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "il ragazzo è gentile",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "il ragazzo è ___",
+      "options": [
+        "disponibile",
+        "urgente",
+        "corretto",
+        "gentile"
+      ],
+      "correctAnswer": "gentile"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i8-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "La pausa è finita",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "La pausa ___",
+      "options": [
+        "è finita",
+        "Puoi",
+        "intelligente",
+        "vai"
+      ],
+      "correctAnswer": "è finita"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i9-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "il tempo è finito",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "il tempo ___",
+      "options": [
+        "vai",
+        "è finito",
+        "intelligente",
+        "Puoi"
+      ],
+      "correctAnswer": "è finito"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i10-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Otto minuti sono finiti",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Otto minuti ___",
+      "options": [
+        "vai",
+        "intelligente",
+        "Puoi",
+        "sono finiti"
+      ],
+      "correctAnswer": "sono finiti"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i11-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Le vacanze sono finite",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Le vacanze ___",
+      "options": [
+        "Puoi",
+        "intelligente",
+        "sono finite",
+        "vai"
+      ],
+      "correctAnswer": "sono finite"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i0-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Come stai oggi?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Oggi è giovedì.",
+        "Di Gucci.",
+        "Sono messicano/a",
+        "Sto bene"
+      ],
+      "correctAnswer": "Sto bene"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i2-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Che giorno è oggi?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Sto bene",
+        "Oggi è giovedì.",
+        "Di Gucci.",
+        "Sono messicano/a"
+      ],
+      "correctAnswer": "Oggi è giovedì."
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i4-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "E tu di dove sei?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Sto bene",
+        "Oggi è giovedì.",
+        "Di Gucci.",
+        "Sono messicano/a"
+      ],
+      "correctAnswer": "Sono messicano/a"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i6-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Di quale marca è questa giacca?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Sono messicano/a",
+        "Di Gucci.",
+        "Sto bene",
+        "Oggi è giovedì."
+      ],
+      "correctAnswer": "Di Gucci."
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i8-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Ciao dove vai?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Oggi è giovedì.",
+        "Sono messicano/a",
+        "Sto bene",
+        "Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola"
+      ],
+      "correctAnswer": "Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i11-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Oggi è giovedì.",
+        "Sono messicano/a",
+        "Sto bene",
+        "Anche a te!/ Altrettanto! / Altrettanto a te!"
+      ],
+      "correctAnswer": "Anche a te!/ Altrettanto! / Altrettanto a te!"
+    },
+    {
+      "id": "lezioni-22-23-g9-s3-i7-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Sai, io imparo l’italiano.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Sto bene",
+        "Davvero! Che bello!",
+        "Sono messicano/a",
+        "Oggi è giovedì."
+      ],
+      "correctAnswer": "Davvero! Che bello!"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i4-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-22-23-g9",
+      "promptIt": "Souhail, cosa hai detto a Yasser?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Sto bene",
+        "Ho detto a Yasser che l’esame d’italiano sarà a febbraio.",
+        "Sono messicano/a",
+        "Oggi è giovedì."
+      ],
+      "correctAnswer": "Ho detto a Yasser che l’esame d’italiano sarà a febbraio."
+    }
+  ]
+}

@@ -5,9 +5,17 @@ import { useProgress } from "@/lib/progress-store";
 
 export interface SpeakOptions {
   id?: string;
-  rate?: 1 | 0.7;
+  rate?: number;
+  lang?: "it-IT" | "en-US";
   onEnd?: () => void;
   fromDialogue?: boolean;
+}
+
+export interface SpeechSequenceStep {
+  text: string;
+  lang?: "it-IT" | "en-US";
+  rate?: number;
+  id?: string;
 }
 
 export function cleanTextForSpeech(text: string): string {
@@ -18,10 +26,28 @@ export function cleanTextForSpeech(text: string): string {
     .trim();
 }
 
+let speechWarmed = false;
+
+export function warmSpeechEngine() {
+  if (speechWarmed || typeof window === "undefined" || !("speechSynthesis" in window)) return;
+  try {
+    window.speechSynthesis.getVoices();
+    const u = new SpeechSynthesisUtterance(" ");
+    u.volume = 0;
+    u.rate = 2;
+    u.lang = "it-IT";
+    window.speechSynthesis.speak(u);
+    speechWarmed = true;
+  } catch {
+    // ignore pre-warm failures on strict browsers
+  }
+}
+
 export function useItalianSpeech() {
   const { state, setSpeechSpeed } = useProgress();
   const [speechSupported, setSpeechSupported] = useState(false);
   const [italianVoice, setItalianVoice] = useState<SpeechSynthesisVoice | null>(null);
+  const [englishVoice, setEnglishVoice] = useState<SpeechSynthesisVoice | null>(null);
   const [voicesLoaded, setVoicesLoaded] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [activeId, setActiveId] = useState<string | null>(null);
@@ -45,7 +71,7 @@ export function useItalianSpeech() {
     }
     setSpeechSupported(true);
 
-    const pickVoice = () => {
+    const pickVoices = () => {
       const voices = window.speechSynthesis.getVoices();
       if (voices.length > 0) {
         setVoicesLoaded(true);
@@ -56,16 +82,25 @@ export function useItalianSpeech() {
         voices.find((v) => v.lang.toLowerCase().startsWith("it")) ??
         null;
       setItalianVoice(exactIt);
+
+      const exactEn =
+        voices.find((v) => v.lang.toLowerCase() === "en-us" && v.localService) ??
+        voices.find((v) => v.lang.toLowerCase() === "en-us") ??
+        voices.find((v) => v.lang.toLowerCase().startsWith("en")) ??
+        null;
+      setEnglishVoice(exactEn);
     };
 
-    pickVoice();
-    window.speechSynthesis.addEventListener("voiceschanged", pickVoice);
-    // Safety timeout so UI doesn't claim voices are still loading
+    pickVoices();
+    // Pre-warm synthesis engine on mount so first tap playback has minimal latency
+    warmSpeechEngine();
+
+    window.speechSynthesis.addEventListener("voiceschanged", pickVoices);
     const t = window.setTimeout(() => setVoicesLoaded(true), 800);
 
     return () => {
       window.clearTimeout(t);
-      window.speechSynthesis.removeEventListener("voiceschanged", pickVoice);
+      window.speechSynthesis.removeEventListener("voiceschanged", pickVoices);
       clearTimers();
     };
   }, [clearTimers]);
@@ -119,6 +154,7 @@ export function useItalianSpeech() {
       if (!text) return;
 
       const rate = options?.rate ?? state.speechSpeed;
+      const targetLang = options?.lang ?? "it-IT";
       const itemId = options?.id ?? null;
       const words = text.split(/\s+/).filter(Boolean);
 
@@ -132,9 +168,11 @@ export function useItalianSpeech() {
         window.speechSynthesis.cancel();
       }
       const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = "it-IT";
+      utterance.lang = targetLang;
       utterance.rate = rate;
-      if (italianVoice) {
+      if (targetLang === "en-US") {
+        if (englishVoice) utterance.voice = englishVoice;
+      } else if (italianVoice) {
         utterance.voice = italianVoice;
       }
 
@@ -144,7 +182,6 @@ export function useItalianSpeech() {
 
       let boundaryFired = false;
 
-      // Fallback timer in case browser doesn't emit onboundary for it-IT voice
       const msPerWord = Math.round(350 / rate);
       let approxWord = 0;
       fallbackTimerRef.current = window.setInterval(() => {
@@ -180,14 +217,13 @@ export function useItalianSpeech() {
         options?.onEnd?.();
       };
 
-      // If no Italian voice is available at all, still speak with it-IT hint OR fallback timer if speech fails
       try {
         window.speechSynthesis.speak(utterance);
       } catch {
         runVisualWordTimer(words, rate, itemId, options?.onEnd);
       }
     },
-    [clearTimers, italianVoice, runVisualWordTimer, state.speechSpeed]
+    [clearTimers, englishVoice, italianVoice, runVisualWordTimer, state.speechSpeed]
   );
 
   const speakDialogue = useCallback(
@@ -211,6 +247,29 @@ export function useItalianSpeech() {
     [speak, stop]
   );
 
+  const speakSequence = useCallback(
+    async (steps: SpeechSequenceStep[]) => {
+      stop();
+      dialogueCancelRef.current = false;
+
+      for (const step of steps) {
+        if (dialogueCancelRef.current) break;
+        await new Promise<void>((resolve) => {
+          speak(step.text, {
+            id: step.id,
+            lang: step.lang ?? "it-IT",
+            rate: step.rate,
+            fromDialogue: true,
+            onEnd: () => {
+              window.setTimeout(resolve, 90);
+            },
+          });
+        });
+      }
+    },
+    [speak, stop]
+  );
+
   return {
     speechSupported,
     voicesLoaded,
@@ -223,6 +282,7 @@ export function useItalianSpeech() {
     activeWordIndex,
     speak,
     speakDialogue,
+    speakSequence,
     stop,
   };
 }
@@ -271,10 +331,11 @@ export function computeWordSimilarity(expected: string, spoken: string): number 
   return Math.round((hits / expWords.length) * 100);
 }
 
-export function useItalianRecognition() {
+export function useItalianRecognition(options?: { interimResults?: boolean }) {
   const [supported, setSupported] = useState(false);
   const [isListening, setIsListening] = useState(false);
   const [transcript, setTranscript] = useState("");
+  const [interimTranscript, setInterimTranscript] = useState("");
   const [error, setError] = useState<string | null>(null);
   const recRef = useRef<SpeechRecognitionLike | null>(null);
 
@@ -288,46 +349,63 @@ export function useItalianRecognition() {
     setSupported(Boolean(Ctor));
   }, []);
 
-  const startListening = useCallback(() => {
-    if (typeof window === "undefined") return;
-    const w = window as unknown as {
-      SpeechRecognition?: new () => SpeechRecognitionLike;
-      webkitSpeechRecognition?: new () => SpeechRecognitionLike;
-    };
-    const Ctor = w.SpeechRecognition || w.webkitSpeechRecognition;
-    if (!Ctor) return;
+  const startListening = useCallback(
+    (onTranscriptChange?: (text: string, isFinal: boolean) => void) => {
+      if (typeof window === "undefined") return;
+      const w = window as unknown as {
+        SpeechRecognition?: new () => SpeechRecognitionLike;
+        webkitSpeechRecognition?: new () => SpeechRecognitionLike;
+      };
+      const Ctor = w.SpeechRecognition || w.webkitSpeechRecognition;
+      if (!Ctor) return;
 
-    try {
-      recRef.current?.stop();
-    } catch {
-      // ignore
-    }
+      try {
+        recRef.current?.stop();
+      } catch {
+        // ignore
+      }
 
-    const rec = new Ctor();
-    rec.lang = "it-IT";
-    rec.interimResults = false;
-    rec.maxAlternatives = 1;
-    setError(null);
-    setTranscript("");
-    setIsListening(true);
+      const rec = new Ctor();
+      rec.lang = "it-IT";
+      rec.interimResults = Boolean(options?.interimResults);
+      rec.maxAlternatives = 1;
+      setError(null);
+      setTranscript("");
+      setInterimTranscript("");
+      setIsListening(true);
 
-    rec.onresult = (ev) => {
-      const result = ev.results?.[0]?.[0]?.transcript ?? "";
-      setTranscript(result);
-    };
+      rec.onresult = (ev) => {
+        let fullText = "";
+        let hasFinal = false;
+        for (let i = 0; i < ev.results.length; i++) {
+          const r = ev.results[i];
+          if (r?.[0]?.transcript) {
+            fullText += (fullText ? " " : "") + r[0].transcript;
+            if (r.isFinal) hasFinal = true;
+          }
+        }
+        const cleaned = fullText.trim();
+        setInterimTranscript(cleaned);
+        if (hasFinal || !options?.interimResults) {
+          setTranscript(cleaned);
+        }
+        onTranscriptChange?.(cleaned, hasFinal || !options?.interimResults);
+      };
 
-    rec.onerror = (ev) => {
-      setError(ev.error ?? "microphone_error");
-      setIsListening(false);
-    };
+      rec.onerror = (ev) => {
+        setError(ev.error ?? "microphone_error");
+        setIsListening(false);
+      };
 
-    rec.onend = () => {
-      setIsListening(false);
-    };
+      rec.onend = () => {
+        setIsListening(false);
+      };
 
-    recRef.current = rec;
-    rec.start();
-  }, []);
+      recRef.current = rec;
+      rec.start();
+    },
+    [options?.interimResults]
+  );
 
   const stopListening = useCallback(() => {
     try {
@@ -342,9 +420,13 @@ export function useItalianRecognition() {
     supported,
     isListening,
     transcript,
+    interimTranscript,
     error,
     startListening,
     stopListening,
-    clearTranscript: () => setTranscript(""),
+    clearTranscript: () => {
+      setTranscript("");
+      setInterimTranscript("");
+    },
   };
 }

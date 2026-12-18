@@ -1,0 +1,776 @@
+{
+  "id": "lezione-24-g9",
+  "order": 14,
+  "title": "Lezione 24",
+  "subtitle": {
+    "en": "Italian Client & Classroom Essentials",
+    "ar": "أساسيات الإيطالية للعملاء والصف"
+  },
+  "sourceFile": "Lezione 24 G9.pptx",
+  "slideCount": 5,
+  "wordCount": 39,
+  "clientPhraseCount": 3,
+  "imageCount": 1,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Slide 2",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-24-g9-s2-i0",
+          "it": "Mi senti? ( quando parlo con una sola persona in modo informale)",
+          "runs": [
+            {
+              "text": "Mi senti? ( quando parlo con una sola persona in modo informale)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i1",
+          "it": "Mi senta? ( quando parlo con una sola persona in modo formale)",
+          "runs": [
+            {
+              "text": "Mi senta? ( quando parlo con una sola persona in modo "
+            },
+            {
+              "text": "formale",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": ")"
+            }
+          ],
+          "grammarTargets": [
+            "formale"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i2",
+          "it": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)",
+          "runs": [
+            {
+              "text": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "clarification",
+          "vocabEntry": {
+            "term": "Mi sentite? ( quando parlo con più di una persona in modo formale",
+            "definition": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)",
+            "alternatives": [
+              "Mi sentite? ( quando parlo con più di una persona in modo formale",
+              "informale)"
+            ],
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i3",
+          "it": "Soufiane, come hai passato le tue vacanze?",
+          "runs": [
+            {
+              "text": "Soufiane, come "
+            },
+            {
+              "text": "hai passato ",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": "le tue vacanze?"
+            }
+          ],
+          "grammarTargets": [
+            "hai passato"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i4",
+          "it": "Soufiane, come hai passato la vacanza?",
+          "runs": [
+            {
+              "text": "Soufiane, come "
+            },
+            {
+              "text": "hai passato ",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": "la vacanza?"
+            }
+          ],
+          "grammarTargets": [
+            "hai passato"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i5",
+          "it": "Paolo ama Lisa.",
+          "runs": [
+            {
+              "text": "Paolo ama Lisa."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i6",
+          "it": "Amo la pizza/ Mi piace la pizza",
+          "runs": [
+            {
+              "text": "Amo la pizza/ Mi piace la pizza"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Amo la pizza",
+            "definition": "Amo la pizza/ Mi piace la pizza",
+            "alternatives": [
+              "Amo la pizza",
+              "Mi piace la pizza"
+            ],
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i7",
+          "it": "Mi manchi! ( quando parlo con una sola persona in modo informale)",
+          "runs": [
+            {
+              "text": "Mi manchi! ( quando parlo con una sola persona in modo informale)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i8",
+          "it": "Mi mancate! ( quando parlo con più di una persona )",
+          "runs": [
+            {
+              "text": "Mi mancate! ( quando parlo con più di una persona )"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        },
+        {
+          "id": "lezione-24-g9-s2-i9",
+          "it": "Vi manca la lezione d’italiano? — Si, ci manca.",
+          "runs": [
+            {
+              "text": "Vi manca la lezione d’italiano?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Vi manca la lezione d’italiano?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Si, ci manca.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-24-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 4,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 5,
+      "title": "Slide 5",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezione-24-g9/slide-5-image1.png"
+      ],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezione-24-g9-s2-i0",
+      "it": "Mi senti? ( quando parlo con una sola persona in modo informale)",
+      "runs": [
+        {
+          "text": "Mi senti? ( quando parlo con una sola persona in modo informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i1",
+      "it": "Mi senta? ( quando parlo con una sola persona in modo formale)",
+      "runs": [
+        {
+          "text": "Mi senta? ( quando parlo con una sola persona in modo "
+        },
+        {
+          "text": "formale",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": ")"
+        }
+      ],
+      "grammarTargets": [
+        "formale"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i2",
+      "it": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)",
+      "runs": [
+        {
+          "text": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "Mi sentite? ( quando parlo con più di una persona in modo formale",
+        "definition": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)",
+        "alternatives": [
+          "Mi sentite? ( quando parlo con più di una persona in modo formale",
+          "informale)"
+        ],
+        "translation": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i3",
+      "it": "Soufiane, come hai passato le tue vacanze?",
+      "runs": [
+        {
+          "text": "Soufiane, come "
+        },
+        {
+          "text": "hai passato ",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "le tue vacanze?"
+        }
+      ],
+      "grammarTargets": [
+        "hai passato"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i4",
+      "it": "Soufiane, come hai passato la vacanza?",
+      "runs": [
+        {
+          "text": "Soufiane, come "
+        },
+        {
+          "text": "hai passato ",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "la vacanza?"
+        }
+      ],
+      "grammarTargets": [
+        "hai passato"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i5",
+      "it": "Paolo ama Lisa.",
+      "runs": [
+        {
+          "text": "Paolo ama Lisa."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i6",
+      "it": "Amo la pizza/ Mi piace la pizza",
+      "runs": [
+        {
+          "text": "Amo la pizza/ Mi piace la pizza"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Amo la pizza",
+        "definition": "Amo la pizza/ Mi piace la pizza",
+        "alternatives": [
+          "Amo la pizza",
+          "Mi piace la pizza"
+        ],
+        "translation": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i7",
+      "it": "Mi manchi! ( quando parlo con una sola persona in modo informale)",
+      "runs": [
+        {
+          "text": "Mi manchi! ( quando parlo con una sola persona in modo informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i8",
+      "it": "Mi mancate! ( quando parlo con più di una persona )",
+      "runs": [
+        {
+          "text": "Mi mancate! ( quando parlo con più di una persona )"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i9",
+      "it": "Vi manca la lezione d’italiano? — Si, ci manca.",
+      "runs": [
+        {
+          "text": "Vi manca la lezione d’italiano?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Vi manca la lezione d’italiano?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Si, ci manca.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezione-24-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "quando",
+        "quando",
+        "quando"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "tue"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "Qui",
+        "Quindi",
+        "Lui",
+        "Guida"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-24-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezione-24-g9-s2-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-24-g9",
+      "promptIt": "Mi senta? ( quando parlo con una sola persona in modo formale)",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Mi senta? ( quando parlo con una sola persona in modo ___)",
+      "options": [
+        "hai passato",
+        "ci sono",
+        "formale",
+        "c'è"
+      ],
+      "correctAnswer": "formale"
+    },
+    {
+      "id": "lezione-24-g9-s2-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-24-g9",
+      "promptIt": "Soufiane, come hai passato le tue vacanze?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Soufiane, come ___ le tue vacanze?",
+      "options": [
+        "formale",
+        "ci sono",
+        "c'è",
+        "hai passato"
+      ],
+      "correctAnswer": "hai passato"
+    },
+    {
+      "id": "lezione-24-g9-s2-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-24-g9",
+      "promptIt": "Soufiane, come hai passato la vacanza?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Soufiane, come ___ la vacanza?",
+      "options": [
+        "c'è",
+        "ci sono",
+        "hai passato",
+        "formale"
+      ],
+      "correctAnswer": "hai passato"
+    },
+    {
+      "id": "lezione-24-g9-s2-i9-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-24-g9",
+      "promptIt": "Vi manca la lezione d’italiano?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Si, ci manca.",
+        "Non c'è problema!",
+        "Sto bene, grazie.",
+        "Sì, tutto è chiaro."
+      ],
+      "correctAnswer": "Si, ci manca."
+    }
+  ]
+}

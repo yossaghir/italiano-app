@@ -26,7 +26,10 @@ import { HighlightedSentence } from "@/components/HighlightedSentence";
 import type { LessonData, SentenceItem, SlideData } from "@/types/course";
 
 interface CourseExplorerProps {
-  onQuickLaunchPractice?: (lessonId: string, mode: "flashcards" | "quiz") => void;
+  onQuickLaunchPractice?: (
+    lessonId: string,
+    mode: "flashcards" | "quiz" | "come-si-dice"
+  ) => void;
 }
 
 export function CourseExplorer({ onQuickLaunchPractice }: CourseExplorerProps) {
@@ -71,6 +74,39 @@ export function CourseExplorer({ onQuickLaunchPractice }: CourseExplorerProps) {
             </div>
           </div>
         </div>
+
+        {/* Come si dice? Quick-Launch Card */}
+        {onQuickLaunchPractice && (
+          <button
+            type="button"
+            onClick={() => onQuickLaunchPractice("all", "come-si-dice")}
+            className="relative w-full overflow-hidden rounded-2xl border border-stone-200 bg-[#FAF9F6] p-3.5 text-start shadow-xs transition hover:border-stone-300 hover:shadow-sm active:scale-[0.99]"
+          >
+            <div className="absolute inset-x-0 top-0 grid h-1 grid-cols-3">
+              <div className="bg-emerald-600" />
+              <div className="bg-white" />
+              <div className="bg-rose-600" />
+            </div>
+            <div className="flex items-center justify-between gap-3 pt-1">
+              <div className="min-w-0">
+                <div className="flex items-center gap-2">
+                  <span className="text-sm font-extrabold text-stone-900">
+                    {t("comeSiDice")}
+                  </span>
+                  <span className="rounded-md bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
+                    Coach Marco
+                  </span>
+                </div>
+                <p className="mt-0.5 text-xs text-stone-500">{t("comeSiDiceDesc")}</p>
+              </div>
+              <ChevronRight
+                className={`h-4 w-4 shrink-0 text-stone-400 ${
+                  dir === "rtl" ? "rotate-180" : ""
+                }`}
+              />
+            </div>
+          </button>
+        )}
 
         {/* Lesson Cards */}
         <div className="space-y-3">

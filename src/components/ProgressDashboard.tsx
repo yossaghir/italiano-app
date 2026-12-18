@@ -63,6 +63,50 @@ export function ProgressDashboard() {
         </div>
       </div>
 
+      {/* Come si dice? Coach Marco Stats */}
+      <div className="overflow-hidden rounded-2xl border border-stone-200 bg-[#FAF9F6] shadow-xs">
+        <div className="grid h-1 grid-cols-3">
+          <div className="bg-emerald-600" />
+          <div className="bg-white" />
+          <div className="bg-rose-600" />
+        </div>
+        <div className="p-4 space-y-2">
+          <div className="flex items-center justify-between">
+            <span className="text-sm font-bold text-stone-900">{t("comeSiDice")}</span>
+            <span className="rounded-md bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-900">
+              Coach Marco
+            </span>
+          </div>
+          <div className="grid grid-cols-3 gap-2 text-center pt-1">
+            <div className="rounded-xl border border-stone-200 bg-white p-2">
+              <div className="text-base font-extrabold text-stone-900">
+                {state.comeSiDiceStats?.attempts
+                  ? Math.round(
+                      (state.comeSiDiceStats.correct / state.comeSiDiceStats.attempts) * 100
+                    )
+                  : 0}
+                %
+              </div>
+              <div className="text-[10px] font-semibold text-stone-500">Accuracy</div>
+            </div>
+            <div className="rounded-xl border border-stone-200 bg-white p-2">
+              <div className="text-base font-extrabold text-amber-700">
+                {state.comeSiDiceStats?.bestStreak ?? 0}
+              </div>
+              <div className="text-[10px] font-semibold text-stone-500">Best Streak</div>
+            </div>
+            <div className="rounded-xl border border-stone-200 bg-white p-2">
+              <div className="text-base font-extrabold text-rose-600">
+                {state.comeSiDiceStats?.roastedIds.length ?? 0}
+              </div>
+              <div className="text-[10px] font-semibold text-stone-500">
+                {t("csdRoastedFilter")}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Lesson-by-Lesson Mastery */}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
         <div className="flex items-center gap-2 text-sm font-bold text-slate-900">

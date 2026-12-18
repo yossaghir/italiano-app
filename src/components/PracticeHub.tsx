@@ -8,12 +8,14 @@ import {
   Briefcase,
   HelpCircle,
   Layers,
+  MessageCircleQuestion,
   Mic,
   Puzzle,
   Timer,
 } from "lucide-react";
 import { courseIndex, lessonsById, lessonsList } from "@/data/generated";
 import { useI18n } from "@/lib/i18n";
+import { ComeSiDiceMode } from "@/components/modes/ComeSiDiceMode";
 import { FlashcardsMode } from "@/components/modes/FlashcardsMode";
 import { QuizMode } from "@/components/modes/QuizMode";
 import { SentenceBuilderMode } from "@/components/modes/SentenceBuilderMode";
@@ -21,6 +23,7 @@ import { MemoryMatchMode } from "@/components/modes/MemoryMatchMode";
 import { PronunciationStudio } from "@/components/modes/PronunciationStudio";
 
 export type PracticeModeId =
+  | "come-si-dice"
   | "flashcards"
   | "quiz"
   | "builder"
@@ -72,7 +75,16 @@ export function PracticeHub({ initialLessonId, initialMode }: PracticeHubProps) 
     desc: string;
     icon: React.ReactNode;
     accent: string;
+    featured?: boolean;
   }> = [
+    {
+      id: "come-si-dice",
+      title: t("comeSiDice"),
+      desc: t("comeSiDiceDesc"),
+      icon: <MessageCircleQuestion className="h-5 w-5" />,
+      accent: "bg-stone-900 text-white ring-stone-300",
+      featured: true,
+    },
     {
       id: "flashcards",
       title: t("flashcards"),
@@ -185,20 +197,40 @@ export function PracticeHub({ initialLessonId, initialMode }: PracticeHubProps) 
               key={m.id}
               type="button"
               onClick={() => setActiveMode(m.id)}
-              className="flex w-full items-center gap-3.5 rounded-2xl border border-slate-200/90 bg-white p-4 text-start shadow-xs transition hover:border-teal-300 hover:shadow-sm active:scale-[0.99]"
+              className={`relative overflow-hidden flex w-full items-center gap-3.5 rounded-2xl border p-4 text-start shadow-xs transition active:scale-[0.99] ${
+                m.featured
+                  ? "border-stone-300 bg-[#FAF9F6] hover:border-stone-400 hover:shadow-sm"
+                  : "border-slate-200/90 bg-white hover:border-teal-300 hover:shadow-sm"
+              }`}
             >
+              {m.featured && (
+                <div className="absolute inset-x-0 top-0 grid h-1 grid-cols-3">
+                  <div className="bg-emerald-600" />
+                  <div className="bg-white" />
+                  <div className="bg-rose-600" />
+                </div>
+              )}
               <div
                 className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl ring-1 ${m.accent}`}
               >
                 {m.icon}
               </div>
               <div className="min-w-0 flex-1">
-                <h3 className="text-sm font-bold text-slate-900">{m.title}</h3>
+                <div className="flex items-center gap-2">
+                  <h3 className="text-sm font-bold text-slate-900">{m.title}</h3>
+                  {m.featured && (
+                    <span className="rounded-md bg-amber-100 px-1.5 py-0.5 text-[10px] font-extrabold text-amber-900">
+                      Coach Marco
+                    </span>
+                  )}
+                </div>
                 <p className="mt-0.5 text-xs text-slate-500">{m.desc}</p>
               </div>
             </button>
           ))}
         </div>
+      ) : activeMode === "come-si-dice" ? (
+        <ComeSiDiceMode />
       ) : activeMode === "flashcards" ? (
         <FlashcardsMode key={`fc-${scope}`} items={scopedData.items} />
       ) : activeMode === "quiz" ? (

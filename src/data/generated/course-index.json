@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T09:28:04.787Z",
-  "totalLessons": 9,
-  "totalPhrases": 388,
-  "totalClientPhrases": 92,
-  "missingTranslationsCount": 0,
+  "generatedAt": "2026-12-18T22:58:58.515Z",
+  "totalLessons": 14,
+  "totalPhrases": 517,
+  "totalClientPhrases": 107,
+  "missingTranslationsCount": 136,
   "lessons": [
     {
       "id": "lezione-1-g9",
@@ -146,6 +146,85 @@
       "imageCount": 2,
       "quizCount": 9,
       "thumbnailImage": "/courses/lezioni-15-16-g9/slide-8-image1.png"
+    },
+    {
+      "id": "lezioni-17-18-g9",
+      "order": 10,
+      "title": "Lezioni 17 & 18",
+      "subtitle": {
+        "en": "Availability, Days of Week & Client Meetings",
+        "ar": "التفرغ وأيام الأسبوع واجتماعات العملاء"
+      },
+      "sourceFile": "Lezioni 17 & 18 G9.pptx",
+      "slideCount": 12,
+      "wordCount": 130,
+      "clientPhraseCount": 2,
+      "imageCount": 5,
+      "quizCount": 14,
+      "thumbnailImage": "/courses/lezioni-17-18-g9/slide-5-image1.png"
+    },
+    {
+      "id": "lezione-19-g9",
+      "order": 11,
+      "title": "Lezione 19",
+      "subtitle": {
+        "en": "Availability, Days of Week & Client Meetings",
+        "ar": "التفرغ وأيام الأسبوع واجتماعات العملاء"
+      },
+      "sourceFile": "Lezione 19 G9.pptx",
+      "slideCount": 8,
+      "wordCount": 131,
+      "clientPhraseCount": 3,
+      "imageCount": 0,
+      "quizCount": 27
+    },
+    {
+      "id": "lezioni-20-21-g9",
+      "order": 12,
+      "title": "Lezioni 20 & 21",
+      "subtitle": {
+        "en": "Italian Client & Classroom Essentials",
+        "ar": "أساسيات الإيطالية للعملاء والصف"
+      },
+      "sourceFile": "Lezioni 20 & 21 G9.pptx",
+      "slideCount": 10,
+      "wordCount": 73,
+      "clientPhraseCount": 2,
+      "imageCount": 5,
+      "quizCount": 8,
+      "thumbnailImage": "/courses/lezioni-20-21-g9/slide-6-image1.png"
+    },
+    {
+      "id": "lezioni-22-23-g9",
+      "order": 13,
+      "title": "Lezioni 22 & 23",
+      "subtitle": {
+        "en": "Office Calls, Interruptions & Preferences",
+        "ar": "مكالمات المكتب والمقاطعة المهذبة والتفضيلات"
+      },
+      "sourceFile": "Lezioni 22 & 23 G9.pptx",
+      "slideCount": 9,
+      "wordCount": 121,
+      "clientPhraseCount": 7,
+      "imageCount": 3,
+      "quizCount": 17,
+      "thumbnailImage": "/courses/lezioni-22-23-g9/slide-7-image1.png"
+    },
+    {
+      "id": "lezione-24-g9",
+      "order": 14,
+      "title": "Lezione 24",
+      "subtitle": {
+        "en": "Italian Client & Classroom Essentials",
+        "ar": "أساسيات الإيطالية للعملاء والصف"
+      },
+      "sourceFile": "Lezione 24 G9.pptx",
+      "slideCount": 5,
+      "wordCount": 39,
+      "clientPhraseCount": 3,
+      "imageCount": 1,
+      "quizCount": 4,
+      "thumbnailImage": "/courses/lezione-24-g9/slide-5-image1.png"
     }
   ],
   "allPronunciations": [
@@ -3126,6 +3205,391 @@
       "clientIntent": "meetings",
       "slideNumber": 5,
       "lessonId": "lezioni-15-16-g9"
+    },
+    {
+      "id": "lezioni-17-18-g9-s2-i1",
+      "it": "Come stai? ( per il singolare)",
+      "runs": [
+        {
+          "text": "Come stai? ( per il singolare)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezioni-17-18-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i2",
+      "it": "Quando lavoriamo il tempo passa lentamente, ma quando siamo in vacanza passa velocemente.",
+      "runs": [
+        {
+          "text": "Quando lavoriamo il tempo passa lentamente, ma quando siamo in vacanza passa velocemente."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i3",
+      "it": "Come stai Youssef+ come stai Badre+ Come stai Souhail",
+      "runs": [
+        {
+          "text": "Come stai Youssef+ come stai Badre+ Come stai Souhail "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i5",
+      "it": "i ritardi si sono accumulati, per questo abbiamo molto lavoro",
+      "runs": [
+        {
+          "text": "i ritardi si sono accumulati, per questo abbiamo molto lavoro"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i9",
+      "it": "Ho avuto una chiamata con una cliente, ho parlato italiano con lei ed era molto stupita…",
+      "runs": [
+        {
+          "text": "Ho avuto una chiamata con una cliente, ho parlato italiano con lei ed era molto stupita…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i0",
+      "it": "Come stai oggi? — Sto bene",
+      "runs": [
+        {
+          "text": "Come stai oggi?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Come stai oggi?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Sto bene",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i8",
+      "it": "Ciao dove vai? — Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+      "runs": [
+        {
+          "text": "Ciao dove "
+        },
+        {
+          "text": "vai?",
+          "bold": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [
+        "vai"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "dialoguePair": {
+        "prompt": "Ciao dove vai?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Vado al lavoro/ al supermercato/ al bar/ al ristorante/ in centro/ alla scuola",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i10",
+      "it": "Puoi chiedere il conto?",
+      "runs": [
+        {
+          "text": "Puoi",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " chiedere il conto?"
+        }
+      ],
+      "grammarTargets": [
+        "Puoi"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s2-i11",
+      "it": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana — Anche a te!/ Altrettanto! / Altrettanto a te!",
+      "runs": [
+        {
+          "text": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "dialoguePair": {
+        "prompt": "Buon Natale!/ Buona giornata!/ Buona serata/ Buon fine settimana",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Anche a te!/ Altrettanto! / Altrettanto a te!",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i1",
+      "it": "Sei in ritardo…",
+      "runs": [
+        {
+          "text": "Sei in ritardo…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i2",
+      "it": "Se hai bisogno di aiuto, non esitare!",
+      "runs": [
+        {
+          "text": "Se hai bisogno di aiuto, non esitare!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezioni-22-23-g9-s4-i3",
+      "it": "Se hai bisogno del mio aiuto, non esitare!",
+      "runs": [
+        {
+          "text": "Se hai bisogno del mio aiuto, non esitare!"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 4,
+      "lessonId": "lezioni-22-23-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i0",
+      "it": "Mi senti? ( quando parlo con una sola persona in modo informale)",
+      "runs": [
+        {
+          "text": "Mi senti? ( quando parlo con una sola persona in modo informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i2",
+      "it": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)",
+      "runs": [
+        {
+          "text": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "clarification",
+      "vocabEntry": {
+        "term": "Mi sentite? ( quando parlo con più di una persona in modo formale",
+        "definition": "Mi sentite? ( quando parlo con più di una persona in modo formale/informale)",
+        "alternatives": [
+          "Mi sentite? ( quando parlo con più di una persona in modo formale",
+          "informale)"
+        ],
+        "translation": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
+    },
+    {
+      "id": "lezione-24-g9-s2-i4",
+      "it": "Soufiane, come hai passato la vacanza?",
+      "runs": [
+        {
+          "text": "Soufiane, come "
+        },
+        {
+          "text": "hai passato ",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": "la vacanza?"
+        }
+      ],
+      "grammarTargets": [
+        "hai passato"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 2,
+      "lessonId": "lezione-24-g9"
     }
   ]
 }

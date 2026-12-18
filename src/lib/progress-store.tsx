@@ -8,6 +8,14 @@ export interface QuizScoreRecord {
   attempts: number;
 }
 
+export interface ComeSiDiceStats {
+  attempts: number;
+  correct: number;
+  streak: number;
+  bestStreak: number;
+  roastedIds: string[];
+}
+
 export interface ProgressState {
   xp: number;
   streakDays: number;
@@ -21,6 +29,7 @@ export interface ProgressState {
   gamesWon: number;
   soundMuted: boolean;
   speechSpeed: 1 | 0.7;
+  comeSiDiceStats: ComeSiDiceStats;
 }
 
 const STORAGE_KEY = "parla_progress_v1";
@@ -48,6 +57,13 @@ const DEFAULT_STATE: ProgressState = {
   gamesWon: 0,
   soundMuted: false,
   speechSpeed: 1,
+  comeSiDiceStats: {
+    attempts: 0,
+    correct: 0,
+    streak: 0,
+    bestStreak: 0,
+    roastedIds: [],
+  },
 };
 
 interface ProgressContextValue {
@@ -58,6 +74,7 @@ interface ProgressContextValue {
   markStillLearning: (itemId: string) => void;
   recordQuizScore: (lessonId: string, score: number, total: number) => void;
   recordGameWin: (xpEarned: number) => void;
+  recordComeSiDiceResult: (entryId: string, isCorrect: boolean) => void;
   markLessonVisited: (lessonId: string) => void;
   toggleMute: () => void;
   setSpeechSpeed: (speed: 1 | 0.7) => void;
@@ -112,6 +129,10 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
         setState({
           ...DEFAULT_STATE,
           ...parsed,
+          comeSiDiceStats: {
+            ...DEFAULT_STATE.comeSiDiceStats,
+            ...(parsed.comeSiDiceStats ?? {}),
+          },
           todayXp: isSameDay ? parsed.todayXp ?? 0 : 0,
           streakDays: streakAlive ? parsed.streakDays ?? 0 : 0,
         });
@@ -198,6 +219,30 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     });
   };
 
+  const recordComeSiDiceResult = (entryId: string, isCorrect: boolean) => {
+    setState((prev) => {
+      const cur = prev.comeSiDiceStats ?? DEFAULT_STATE.comeSiDiceStats;
+      const nextStreak = isCorrect ? cur.streak + 1 : 0;
+      const nextBest = Math.max(cur.bestStreak, nextStreak);
+      const nextRoasted = isCorrect
+        ? cur.roastedIds.filter((id) => id !== entryId)
+        : cur.roastedIds.includes(entryId)
+        ? cur.roastedIds
+        : [...cur.roastedIds, entryId];
+      const updated = bumpDailyActivity(prev, isCorrect ? 10 : 2);
+      return {
+        ...updated,
+        comeSiDiceStats: {
+          attempts: cur.attempts + 1,
+          correct: cur.correct + (isCorrect ? 1 : 0),
+          streak: nextStreak,
+          bestStreak: nextBest,
+          roastedIds: nextRoasted,
+        },
+      };
+    });
+  };
+
   const markLessonVisited = (lessonId: string) => {
     setState((prev) => {
       if (prev.completedLessons.includes(lessonId)) return prev;
@@ -232,6 +277,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
         markStillLearning,
         recordQuizScore,
         recordGameWin,
+        recordComeSiDiceResult,
         markLessonVisited,
         toggleMute,
         setSpeechSpeed,

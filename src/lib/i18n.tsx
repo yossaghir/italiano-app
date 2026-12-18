@@ -120,6 +120,34 @@ const UI_STRINGS = {
   scenarioComplete: { en: "Call Completed Successfully!", ar: "تمت المكالمة بنجاح!" },
   playDialogue: { en: "Play Dialogue", ar: "تشغيل الحوار" },
   notesTitle: { en: "Instructor Notes", ar: "ملاحظات المعلم" },
+  comeSiDice: { en: "Come si dice?", ar: "كيف نقول بالإيطالية؟" },
+  comeSiDiceDesc: {
+    en: "Active recall drill with voice input & Coach Marco roasts",
+    ar: "تدريب التذكر النشط بالكتابة والصوت مع تعليقات المدرب ماركو",
+  },
+  csdPromptPrefix: { en: "How do you say in Italian...", ar: "كيف تقول بالإيطالية..." },
+  csdListen1x: { en: "Listen (1.0x)", ar: "استمع (1.0x)" },
+  csdSlow065x: { en: "Slow (0.65x)", ar: "بطيء (0.65x)" },
+  csdInputPlaceholder: {
+    en: "Type or speak Italian...",
+    ar: "اكتب أو انطق بالإيطالية...",
+  },
+  csdCoachMuted: { en: "Coach Muted", ar: "المدرب صامت" },
+  csdCoachVoiceOn: { en: "Coach Voice", ar: "صوت المدرب" },
+  csdLevelWords: { en: "Words (A0)", ar: "كلمات (A0)" },
+  csdLevelPhrases: { en: "Phrases (A1)", ar: "عبارات (A1)" },
+  csdLevelSentences: { en: "Sentences (A2+)", ar: "جمل (A2+)" },
+  csdRoastedFilter: { en: "Roasted", ar: "الأخطاء" },
+  csdNoRoastedTitle: { en: "Zero Roasted Words!", ar: "لا توجد أخطاء!" },
+  csdNoRoastedDesc: {
+    en: "Coach Marco has nothing to roast you for yet. Practice a deck or keep your streak alive!",
+    ar: "لا توجد كلمات أخطأت فيها بعد. تدرب على البطاقات أو حافظ على سلسلتك!",
+  },
+  csdBackToDeck: { en: "Back to Deck", ar: "العودة للبطاقات" },
+  csdRoastLevel: { en: "Heat", ar: "الحدة" },
+  csdYourAttempt: { en: "Your Attempt", ar: "محاولتك" },
+  csdCorrectItalian: { en: "Correct Italian", ar: "الإيطالية الصحيحة" },
+  csdContextExample: { en: "Context Example", ar: "مثال في جملة" },
 } as const;
 
 export type UiKey = keyof typeof UI_STRINGS;

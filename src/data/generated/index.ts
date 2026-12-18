@@ -10,6 +10,11 @@ import lesson_5 from "./lessons/lezioni-9-10-g9.json";
 import lesson_6 from "./lessons/lezioni-11-12-g9.json";
 import lesson_7 from "./lessons/lezioni-13-14-g9.json";
 import lesson_8 from "./lessons/lezioni-15-16-g9.json";
+import lesson_9 from "./lessons/lezioni-17-18-g9.json";
+import lesson_10 from "./lessons/lezione-19-g9.json";
+import lesson_11 from "./lessons/lezioni-20-21-g9.json";
+import lesson_12 from "./lessons/lezioni-22-23-g9.json";
+import lesson_13 from "./lessons/lezione-24-g9.json";
 
 export const courseIndex = courseIndexJson as CourseIndex;
 
@@ -22,7 +27,12 @@ export const lessonsList: LessonData[] = [
   lesson_5 as LessonData,
   lesson_6 as LessonData,
   lesson_7 as LessonData,
-  lesson_8 as LessonData
+  lesson_8 as LessonData,
+  lesson_9 as LessonData,
+  lesson_10 as LessonData,
+  lesson_11 as LessonData,
+  lesson_12 as LessonData,
+  lesson_13 as LessonData
 ];
 
 export const lessonsById: Record<string, LessonData> = Object.fromEntries(

@@ -18,6 +18,7 @@ import { I18nProvider, useI18n } from "@/lib/i18n";
 import { ProgressProvider, useProgress } from "@/lib/progress-store";
 import { SpeechProvider, useSpeech } from "@/lib/speech-context";
 import { soundEffects } from "@/lib/sound-effects";
+import { warmSpeechEngine } from "@/hooks/useItalianSpeech";
 import { CourseExplorer } from "@/components/CourseExplorer";
 import { PracticeHub, type PracticeModeId } from "@/components/PracticeHub";
 import { ClientKit } from "@/components/ClientKit";
@@ -38,16 +39,20 @@ function AppShellInner() {
   }>({ key: 0 });
   const [voiceBannerDismissed, setVoiceBannerDismissed] = useState(false);
 
-  // Unlock iOS Safari Web Audio on the first user tap/gesture
+  // Unlock iOS Safari Web Audio & SpeechSynthesis on the first user tap/gesture
   useEffect(() => {
     const handleFirstTap = () => {
       soundEffects.unlock();
+      warmSpeechEngine();
     };
     window.addEventListener("pointerdown", handleFirstTap, { once: true, passive: true });
     return () => window.removeEventListener("pointerdown", handleFirstTap);
   }, []);
 
-  const handleQuickLaunchPractice = (lessonId: string, mode: "flashcards" | "quiz") => {
+  const handleQuickLaunchPractice = (
+    lessonId: string,
+    mode: "flashcards" | "quiz" | "come-si-dice"
+  ) => {
     setPracticeLaunch({ lessonId, mode, key: Date.now() });
     setActiveTab("practice");
   };

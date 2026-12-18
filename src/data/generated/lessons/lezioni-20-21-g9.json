@@ -1,0 +1,1285 @@
+{
+  "id": "lezioni-20-21-g9",
+  "order": 12,
+  "title": "Lezioni 20 & 21",
+  "subtitle": {
+    "en": "Italian Client & Classroom Essentials",
+    "ar": "أساسيات الإيطالية للعملاء والصف"
+  },
+  "sourceFile": "Lezioni 20 & 21 G9.pptx",
+  "slideCount": 10,
+  "wordCount": 73,
+  "clientPhraseCount": 2,
+  "imageCount": 5,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "Abdel Aziz, ti piace il caffè?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-20-21-g9-s2-i0",
+          "it": "Abdel Aziz, ti piace il caffè? — No, non mi piace",
+          "runs": [
+            {
+              "text": "Abdel Aziz"
+            },
+            {
+              "text": ", ti piace ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "il caffè?"
+            }
+          ],
+          "grammarTargets": [
+            "Aziz, ti piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Abdel Aziz, ti piace il caffè?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "No, non mi piace",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s2-i2",
+          "it": "E tu Souhail? — Neanche a me.",
+          "runs": [
+            {
+              "text": "E tu Souhail?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "E tu Souhail?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Neanche a me.",
+                "translation": {
+                  "en": "Me neither.",
+                  "ar": "ولا أنا أيضاً."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s2-i4",
+          "it": "E tu Yasser ? — Si, mi piace — Badr: Anche a me.",
+          "runs": [
+            {
+              "text": "E tu Yasser ?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "E tu Yasser ?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Si, mi piace",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              },
+              {
+                "it": "Badr: Anche a me.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s2-i7",
+          "it": "Souhail, Abdel Aziz perché non vi piace il caffè? — Non ci piace perché è amaro…",
+          "runs": [
+            {
+              "text": "Souhail, Abdel Aziz perché non "
+            },
+            {
+              "text": "vi piace ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "il caffè?"
+            }
+          ],
+          "grammarTargets": [
+            "vi piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Souhail, Abdel Aziz perché non vi piace il caffè?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Non ci piace perché è amaro…",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s2-i9",
+          "it": "Badr, Yasser ( tranquilli) non preoccupatevi, l’esame d’italiano sarà a febbraio.",
+          "runs": [
+            {
+              "text": "Badr, Yasser ( tranquilli) non preoccupatevi, l’esame d’italiano sarà a febbraio."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s2-i10",
+          "it": "Souhail ( tranquillo) non preoccuparti, l’esame d’italiano sarà a febbraio.",
+          "runs": [
+            {
+              "text": "Souhail ( tranquillo) non preoccuparti, l’esame d’italiano sarà a febbraio."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s2-i11",
+          "it": "Badr bevi caffè con zucchero o senza? — Con zucchero, come Souhail.",
+          "runs": [
+            {
+              "text": "Badr bevi caffè con zucchero o senza?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Badr bevi caffè con zucchero o senza?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Con zucchero, come Souhail.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezioni-20-21-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "Dire ( irregolare)",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezioni-20-21-g9-s3-i0",
+          "it": "Dire ( irregolare)",
+          "runs": [
+            {
+              "text": "Dire ( irregolare)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i1",
+          "it": "io dico…",
+          "runs": [
+            {
+              "text": "io dico…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i2",
+          "it": "Cosa diciamo?",
+          "runs": [
+            {
+              "text": "Cosa diciamo?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i3",
+          "it": "Bere ( irregolare)",
+          "runs": [
+            {
+              "text": "Bere ( irregolare)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i4",
+          "it": "io bevo",
+          "runs": [
+            {
+              "text": "io bevo "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i5",
+          "it": "i ritardi si sono accumulati, per questo abbiamo molto lavoro",
+          "runs": [
+            {
+              "text": "i ritardi si sono accumulati, per questo abbiamo molto lavoro"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i6",
+          "it": "A dicembre ci sono le vacanze di Natale",
+          "runs": [
+            {
+              "text": "A dicembre ci sono le vacanze di Natale"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i7",
+          "it": "Natale- Capodanno",
+          "runs": [
+            {
+              "text": "Natale- Capodanno "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i8",
+          "it": "Buona guarigione",
+          "runs": [
+            {
+              "text": "Buona guarigione"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Get well soon",
+            "ar": "أتمنى لك الشفاء العاجل"
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i9",
+          "it": "Ho avuto una chiamata con una cliente, ho parlato italiano con lei ed era molto stupita…",
+          "runs": [
+            {
+              "text": "Ho avuto una chiamata con una cliente, ho parlato italiano con lei ed era molto stupita…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        },
+        {
+          "id": "lezioni-20-21-g9-s3-i10",
+          "it": "Yasser, dov’è Souhail? — Boh, non lo so…",
+          "runs": [
+            {
+              "text": "Yasser, dov’è Souhail?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Yasser, dov’è Souhail?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Boh, non lo so…",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 3,
+          "lessonId": "lezioni-20-21-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 5,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 6,
+      "title": "Slide 6",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-20-21-g9/slide-6-image1.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 7,
+      "title": "Slide 7",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-20-21-g9/slide-7-image2.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 8,
+      "title": "Slide 8",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-20-21-g9/slide-8-image3.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 9,
+      "title": "Slide 9",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-20-21-g9/slide-9-image4.png"
+      ],
+      "items": []
+    },
+    {
+      "slideNumber": 10,
+      "title": "Slide 10",
+      "kind": "image_only",
+      "images": [
+        "/courses/lezioni-20-21-g9/slide-10-image5.png"
+      ],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezioni-20-21-g9-s2-i0",
+      "it": "Abdel Aziz, ti piace il caffè? — No, non mi piace",
+      "runs": [
+        {
+          "text": "Abdel Aziz"
+        },
+        {
+          "text": ", ti piace ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "il caffè?"
+        }
+      ],
+      "grammarTargets": [
+        "Aziz, ti piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Abdel Aziz, ti piace il caffè?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "No, non mi piace",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i2",
+      "it": "E tu Souhail? — Neanche a me.",
+      "runs": [
+        {
+          "text": "E tu Souhail?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "E tu Souhail?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Neanche a me.",
+            "translation": {
+              "en": "Me neither.",
+              "ar": "ولا أنا أيضاً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i4",
+      "it": "E tu Yasser ? — Si, mi piace — Badr: Anche a me.",
+      "runs": [
+        {
+          "text": "E tu Yasser ?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "E tu Yasser ?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Si, mi piace",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          },
+          {
+            "it": "Badr: Anche a me.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i7",
+      "it": "Souhail, Abdel Aziz perché non vi piace il caffè? — Non ci piace perché è amaro…",
+      "runs": [
+        {
+          "text": "Souhail, Abdel Aziz perché non "
+        },
+        {
+          "text": "vi piace ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "il caffè?"
+        }
+      ],
+      "grammarTargets": [
+        "vi piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Souhail, Abdel Aziz perché non vi piace il caffè?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Non ci piace perché è amaro…",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i9",
+      "it": "Badr, Yasser ( tranquilli) non preoccupatevi, l’esame d’italiano sarà a febbraio.",
+      "runs": [
+        {
+          "text": "Badr, Yasser ( tranquilli) non preoccupatevi, l’esame d’italiano sarà a febbraio."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i10",
+      "it": "Souhail ( tranquillo) non preoccuparti, l’esame d’italiano sarà a febbraio.",
+      "runs": [
+        {
+          "text": "Souhail ( tranquillo) non preoccuparti, l’esame d’italiano sarà a febbraio."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i11",
+      "it": "Badr bevi caffè con zucchero o senza? — Con zucchero, come Souhail.",
+      "runs": [
+        {
+          "text": "Badr bevi caffè con zucchero o senza?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Badr bevi caffè con zucchero o senza?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Con zucchero, come Souhail.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i0",
+      "it": "Dire ( irregolare)",
+      "runs": [
+        {
+          "text": "Dire ( irregolare)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i1",
+      "it": "io dico…",
+      "runs": [
+        {
+          "text": "io dico…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i2",
+      "it": "Cosa diciamo?",
+      "runs": [
+        {
+          "text": "Cosa diciamo?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i3",
+      "it": "Bere ( irregolare)",
+      "runs": [
+        {
+          "text": "Bere ( irregolare)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i4",
+      "it": "io bevo",
+      "runs": [
+        {
+          "text": "io bevo "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i5",
+      "it": "i ritardi si sono accumulati, per questo abbiamo molto lavoro",
+      "runs": [
+        {
+          "text": "i ritardi si sono accumulati, per questo abbiamo molto lavoro"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i6",
+      "it": "A dicembre ci sono le vacanze di Natale",
+      "runs": [
+        {
+          "text": "A dicembre ci sono le vacanze di Natale"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i7",
+      "it": "Natale- Capodanno",
+      "runs": [
+        {
+          "text": "Natale- Capodanno "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i8",
+      "it": "Buona guarigione",
+      "runs": [
+        {
+          "text": "Buona guarigione"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Get well soon",
+        "ar": "أتمنى لك الشفاء العاجل"
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i9",
+      "it": "Ho avuto una chiamata con una cliente, ho parlato italiano con lei ed era molto stupita…",
+      "runs": [
+        {
+          "text": "Ho avuto una chiamata con una cliente, ho parlato italiano con lei ed era molto stupita…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i10",
+      "it": "Yasser, dov’è Souhail? — Boh, non lo so…",
+      "runs": [
+        {
+          "text": "Yasser, dov’è Souhail?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Yasser, dov’è Souhail?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Boh, non lo so…",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 3,
+      "lessonId": "lezioni-20-21-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezioni-20-21-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "guarigione"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "questo"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    },
+    {
+      "id": "lezioni-20-21-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "tranquilli",
+        "tranquillo"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezioni-20-21-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezioni-20-21-g9-s2-i0-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "Abdel Aziz, ti piace il caffè? — No, non mi piace",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Abdel ___ il caffè? — No, non mi piace",
+      "options": [
+        "Aziz, ti piace",
+        "c'è",
+        "vi piace",
+        "ci sono"
+      ],
+      "correctAnswer": "Aziz, ti piace"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i7-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "Souhail, Abdel Aziz perché non vi piace il caffè? — Non ci piace perché è amaro…",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Souhail, Abdel Aziz perché non ___ il caffè? — Non ci piace perché è amaro…",
+      "options": [
+        "ci sono",
+        "vi piace",
+        "Aziz, ti piace",
+        "c'è"
+      ],
+      "correctAnswer": "vi piace"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i0-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "Abdel Aziz, ti piace il caffè?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Si, mi piace",
+        "Non ci piace perché è amaro…",
+        "Neanche a me.",
+        "No, non mi piace"
+      ],
+      "correctAnswer": "No, non mi piace"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i2-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "E tu Souhail?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "No, non mi piace",
+        "Neanche a me.",
+        "Non ci piace perché è amaro…",
+        "Si, mi piace"
+      ],
+      "correctAnswer": "Neanche a me."
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i4-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "E tu Yasser ?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "No, non mi piace",
+        "Neanche a me.",
+        "Non ci piace perché è amaro…",
+        "Si, mi piace"
+      ],
+      "correctAnswer": "Si, mi piace"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i7-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "Souhail, Abdel Aziz perché non vi piace il caffè?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Non ci piace perché è amaro…",
+        "Si, mi piace",
+        "Neanche a me.",
+        "No, non mi piace"
+      ],
+      "correctAnswer": "Non ci piace perché è amaro…"
+    },
+    {
+      "id": "lezioni-20-21-g9-s2-i11-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "Badr bevi caffè con zucchero o senza?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Neanche a me.",
+        "Si, mi piace",
+        "No, non mi piace",
+        "Con zucchero, come Souhail."
+      ],
+      "correctAnswer": "Con zucchero, come Souhail."
+    },
+    {
+      "id": "lezioni-20-21-g9-s3-i10-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezioni-20-21-g9",
+      "promptIt": "Yasser, dov’è Souhail?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "No, non mi piace",
+        "Neanche a me.",
+        "Si, mi piace",
+        "Boh, non lo so…"
+      ],
+      "correctAnswer": "Boh, non lo so…"
+    }
+  ]
+}

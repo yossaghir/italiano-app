@@ -1,0 +1,2899 @@
+{
+  "id": "lezione-19-g9",
+  "order": 11,
+  "title": "Lezione 19",
+  "subtitle": {
+    "en": "Availability, Days of Week & Client Meetings",
+    "ar": "التفرغ وأيام الأسبوع واجتماعات العملاء"
+  },
+  "sourceFile": "Lezione 19 G9.pptx",
+  "slideCount": 8,
+  "wordCount": 131,
+  "clientPhraseCount": 3,
+  "imageCount": 0,
+  "slides": [
+    {
+      "slideNumber": 1,
+      "title": "Corso di lingua italiana",
+      "kind": "cover",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 2,
+      "title": "il fine settimana passa velocemente",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-19-g9-s2-i0",
+          "it": "il fine settimana passa velocemente",
+          "runs": [
+            {
+              "text": "il fine settimana passa velocemente"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i1",
+          "it": "il tempo vola",
+          "runs": [
+            {
+              "text": "il tempo vola"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i2",
+          "it": "Quando lavoriamo il tempo passa lentamente, ma quando siamo in vacanza passa velocemente.",
+          "runs": [
+            {
+              "text": "Quando lavoriamo il tempo passa lentamente, ma quando siamo in vacanza passa velocemente."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "availability",
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i3",
+          "it": "Come stai Youssef+ come stai Badre+ Come stai Souhail",
+          "runs": [
+            {
+              "text": "Come stai Youssef+ come stai Badre+ Come stai Souhail "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": true,
+          "clientIntent": "greetings",
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i4",
+          "it": "=(Come state?)",
+          "runs": [
+            {
+              "text": "=(Come state?)"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i5",
+          "it": "Come hai passato il fine settimana? — A Martil come al solito.",
+          "runs": [
+            {
+              "text": "Come "
+            },
+            {
+              "text": "hai",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "passato",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": " ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "il fine settimana?"
+            }
+          ],
+          "grammarTargets": [
+            "hai passato"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Come hai passato il fine settimana?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "A Martil come al solito.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i7",
+          "it": "Non mi piace la squadra francese di calcio. — Neanche a me…",
+          "runs": [
+            {
+              "text": "Non "
+            },
+            {
+              "text": "mi piace ",
+              "bold": true,
+              "color": "#00B050",
+              "isTarget": true
+            },
+            {
+              "text": "la squadra francese di calcio."
+            }
+          ],
+          "grammarTargets": [
+            "mi piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Non mi piace la squadra francese di calcio.",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Neanche a me…",
+                "translation": {
+                  "en": "Me neither.",
+                  "ar": "ولا أنا أيضاً."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i9",
+          "it": "Mi piace il caffè. — Anche a me piace.",
+          "runs": [
+            {
+              "text": "Mi piace ",
+              "bold": true,
+              "color": "#00B050",
+              "isTarget": true
+            },
+            {
+              "text": "il caffè."
+            }
+          ],
+          "grammarTargets": [
+            "Mi piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "I like coffee. — Anche a me piace.",
+            "ar": "أحب القهوة. — Anche a me piace."
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Mi piace il caffè.",
+            "promptTranslation": {
+              "en": "I like coffee.",
+              "ar": "أحب القهوة."
+            },
+            "replies": [
+              {
+                "it": "Anche a me piace.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i11",
+          "it": "Mangio una pizza. — Anch’io.",
+          "runs": [
+            {
+              "text": "Mangio",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            },
+            {
+              "text": " una pizza."
+            }
+          ],
+          "grammarTargets": [
+            "Mangio"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Mangio una pizza.",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Anch’io.",
+                "translation": {
+                  "en": "Me too.",
+                  "ar": "أنا أيضاً."
+                }
+              }
+            ]
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s2-i13",
+          "it": "Anche io= Anch’io",
+          "runs": [
+            {
+              "text": "Anche io= Anch’io",
+              "bold": true,
+              "underline": true,
+              "isTarget": true
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "vocabulary",
+          "isClientRelevant": false,
+          "vocabEntry": {
+            "term": "Anche io",
+            "definition": "Anch’io",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          },
+          "slideNumber": 2,
+          "lessonId": "lezione-19-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 3,
+      "title": "Slide 3",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-19-g9-s3-i0",
+          "it": "il mare è molto pericoloso, soprattutto in inverno.",
+          "runs": [
+            {
+              "text": "il mare è molto pericoloso, soprattutto in inverno."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i1",
+          "it": "Bisogna essere molto attenti…",
+          "runs": [
+            {
+              "text": "Bisogna",
+              "bold": true,
+              "underline": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " essere molto attenti…"
+            }
+          ],
+          "grammarTargets": [
+            "Bisogna"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i2",
+          "it": "Ho bisogno di imparare la lingua italiana per comunicare con i colleghi italiani.",
+          "runs": [
+            {
+              "text": "Ho bisogno ",
+              "bold": true,
+              "underline": true,
+              "color": "theme:accent6",
+              "isTarget": true
+            },
+            {
+              "text": "di imparare la lingua italiana per comunicare con i colleghi italiani."
+            }
+          ],
+          "grammarTargets": [
+            "Ho bisogno"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i3",
+          "it": "(io) Mi piace la lingua italiana. ( La lingua italiana piace a me)",
+          "runs": [
+            {
+              "text": " (io) "
+            },
+            {
+              "text": "Mi piace ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "la lingua italiana. ( La lingua italiana piace a me)"
+            }
+          ],
+          "grammarTargets": [
+            "Mi piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i4",
+          "it": "(noi) Ci piace la lingua italiana. ( La lingua italiana piace a noi)",
+          "runs": [
+            {
+              "text": "(noi) "
+            },
+            {
+              "text": "Ci piace ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "la lingua italiana. ( La lingua italiana piace a noi)"
+            }
+          ],
+          "grammarTargets": [
+            "Ci piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i5",
+          "it": "Amo la lingua italiana.",
+          "runs": [
+            {
+              "text": "Amo",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " la lingua italiana."
+            }
+          ],
+          "grammarTargets": [
+            "Amo"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i6",
+          "it": "Amiamo la lingua italiana.",
+          "runs": [
+            {
+              "text": "Amiamo",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": " la lingua italiana."
+            }
+          ],
+          "grammarTargets": [
+            "Amiamo"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i7",
+          "it": "Non mi piace la macchina di Fabio",
+          "runs": [
+            {
+              "text": "Non mi piace ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "la macchina di Fabio"
+            }
+          ],
+          "grammarTargets": [
+            "Non mi piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i8",
+          "it": "Non ci piace la macchina di Fabio",
+          "runs": [
+            {
+              "text": "Non ci piace ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "la macchina di Fabio"
+            }
+          ],
+          "grammarTargets": [
+            "Non ci piace"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i9",
+          "it": "Non mi piacciono le macchine sportive (io)",
+          "runs": [
+            {
+              "text": "Non mi piacciono ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "le macchine sportive (io)"
+            }
+          ],
+          "grammarTargets": [
+            "Non mi piacciono"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i10",
+          "it": "Non ci piacciono le macchine sportive ( noi)",
+          "runs": [
+            {
+              "text": "Non ci piacciono ",
+              "bold": true,
+              "isTarget": true
+            },
+            {
+              "text": "le macchine sportive ( noi)"
+            }
+          ],
+          "grammarTargets": [
+            "Non ci piacciono"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s3-i11",
+          "it": "È bello amare, ma è brutto odiare.",
+          "runs": [
+            {
+              "text": "È bello amare, ma è brutto odiare."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 3,
+          "lessonId": "lezione-19-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 4,
+      "title": "Souhail, a che ora dormi?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-19-g9-s4-i0",
+          "it": "Souhail, a che ora dormi? — Dormo a mezzanotte.",
+          "runs": [
+            {
+              "text": "Souhail, a che ora dormi?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Souhail, a che ora dormi?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Dormo a mezzanotte.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s4-i2",
+          "it": "Raga, a che ora dormite? — Dormiamo a mezzanotte.",
+          "runs": [
+            {
+              "text": "Raga, a che ora dormite?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Raga, a che ora dormite?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Dormiamo a mezzanotte.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s4-i4",
+          "it": "Yasser, a che ora dormi? — Dipende…",
+          "runs": [
+            {
+              "text": "Yasser, a che ora dormi?"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Yasser, a che ora dormi?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Dipende…",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s4-i6",
+          "it": "Raga, ci vediamo Mercoledì. — Mercoledì è festivo…",
+          "runs": [
+            {
+              "text": "Raga, ci vediamo Mercoledì."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Raga, ci vediamo Mercoledì.",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Mercoledì è festivo…",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 4,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s4-i8",
+          "it": "(io) Scherzo, ( tranquilli) non preoccupatevi",
+          "runs": [
+            {
+              "text": "(io) Scherzo, ( tranquilli) non preoccupatevi "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s4-i9",
+          "it": "È uno scherzo…",
+          "runs": [
+            {
+              "text": "È uno scherzo…"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s4-i10",
+          "it": "Badr, ( tranquillo) non preoccuparti.",
+          "runs": [
+            {
+              "text": "Badr, ( tranquillo) non preoccuparti."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 4,
+          "lessonId": "lezione-19-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 5,
+      "title": "Quando finite di studiare italiano?",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-19-g9-s5-i0",
+          "it": "Quando finite di studiare italiano? — Finiamo di studiare l’italiano quando abbiamo B2.",
+          "runs": [
+            {
+              "text": "Quando finite "
+            },
+            {
+              "text": "di",
+              "bold": true,
+              "color": "#FF0000",
+              "isTarget": true
+            },
+            {
+              "text": " studiare italiano?"
+            }
+          ],
+          "grammarTargets": [
+            "di"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Quando finite di studiare italiano?",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Finiamo di studiare l’italiano quando abbiamo B2.",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s5-i2",
+          "it": "Non finiamo mai di studiare",
+          "runs": [
+            {
+              "text": "Non finiamo mai di studiare "
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s5-i3",
+          "it": "Scrivo l’email con molta attenzione e alla fine lo mando senza allegato.",
+          "runs": [
+            {
+              "text": "Scrivo l’email con molta attenzione e alla fine lo mando senza allegato."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s5-i4",
+          "it": "in questo gruppo nessuno ama la musica classica.",
+          "runs": [
+            {
+              "text": "in questo gruppo "
+            },
+            {
+              "text": "nessuno",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": " ama la musica classica."
+            }
+          ],
+          "grammarTargets": [
+            "nessuno"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s5-i5",
+          "it": "in questo gruppo a nessuno piace la musica classica.",
+          "runs": [
+            {
+              "text": "in questo gruppo a "
+            },
+            {
+              "text": "nessuno",
+              "bold": true,
+              "highlight": "#FFFF00",
+              "isTarget": true
+            },
+            {
+              "text": " piace la musica classica."
+            }
+          ],
+          "grammarTargets": [
+            "nessuno"
+          ],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "grammar",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s5-i6",
+          "it": "Yasser, non mi piace la musica classica. — Neanche a me piace…",
+          "runs": [
+            {
+              "text": "Yasser, non mi piace la musica classica."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "dialogue",
+          "isClientRelevant": false,
+          "dialoguePair": {
+            "prompt": "Yasser, non mi piace la musica classica.",
+            "promptTranslation": {
+              "en": "",
+              "ar": ""
+            },
+            "replies": [
+              {
+                "it": "Neanche a me piace…",
+                "translation": {
+                  "en": "",
+                  "ar": ""
+                }
+              }
+            ]
+          },
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s5-i8",
+          "it": "Non c’è nessun problema.",
+          "runs": [
+            {
+              "text": "Non c’è nessun problema."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        },
+        {
+          "id": "lezione-19-g9-s5-i9",
+          "it": "Nessun problema.",
+          "runs": [
+            {
+              "text": "Nessun problema."
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "",
+            "ar": ""
+          },
+          "category": "phrase",
+          "isClientRelevant": false,
+          "slideNumber": 5,
+          "lessonId": "lezione-19-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 6,
+      "title": "i giorni della settimana",
+      "kind": "content",
+      "images": [],
+      "items": [
+        {
+          "id": "lezione-19-g9-s6-seq-days",
+          "it": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica",
+          "runs": [
+            {
+              "text": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica"
+            }
+          ],
+          "grammarTargets": [],
+          "grammarBreakdowns": [],
+          "translation": {
+            "en": "Days of the week: Monday to Sunday",
+            "ar": "أيام الأسبوع: من الإثنين إلى الأحد"
+          },
+          "category": "sequence",
+          "isClientRelevant": true,
+          "clientIntent": "meetings",
+          "sequenceItems": [
+            {
+              "it": "Lunedì",
+              "translation": {
+                "en": "Monday",
+                "ar": "الإثنين"
+              }
+            },
+            {
+              "it": "Martedì",
+              "translation": {
+                "en": "Tuesday",
+                "ar": "الثلاثاء"
+              }
+            },
+            {
+              "it": "Mercoledì",
+              "translation": {
+                "en": "Wednesday",
+                "ar": "الأربعاء"
+              }
+            },
+            {
+              "it": "Giovedì",
+              "translation": {
+                "en": "Thursday",
+                "ar": "الخميس"
+              }
+            },
+            {
+              "it": "Venerdì",
+              "translation": {
+                "en": "Friday",
+                "ar": "الجمعة"
+              }
+            },
+            {
+              "it": "Sabato",
+              "translation": {
+                "en": "Saturday",
+                "ar": "السبت"
+              }
+            },
+            {
+              "it": "Domenica",
+              "translation": {
+                "en": "Sunday",
+                "ar": "الأحد"
+              }
+            }
+          ],
+          "slideNumber": 6,
+          "lessonId": "lezione-19-g9"
+        }
+      ]
+    },
+    {
+      "slideNumber": 7,
+      "title": "Pronuncia",
+      "kind": "pronunciation",
+      "images": [],
+      "items": []
+    },
+    {
+      "slideNumber": 8,
+      "title": "Cosa vuol dire ….?",
+      "kind": "questions",
+      "images": [],
+      "items": []
+    }
+  ],
+  "items": [
+    {
+      "id": "lezione-19-g9-s2-i0",
+      "it": "il fine settimana passa velocemente",
+      "runs": [
+        {
+          "text": "il fine settimana passa velocemente"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i1",
+      "it": "il tempo vola",
+      "runs": [
+        {
+          "text": "il tempo vola"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i2",
+      "it": "Quando lavoriamo il tempo passa lentamente, ma quando siamo in vacanza passa velocemente.",
+      "runs": [
+        {
+          "text": "Quando lavoriamo il tempo passa lentamente, ma quando siamo in vacanza passa velocemente."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "availability",
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i3",
+      "it": "Come stai Youssef+ come stai Badre+ Come stai Souhail",
+      "runs": [
+        {
+          "text": "Come stai Youssef+ come stai Badre+ Come stai Souhail "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": true,
+      "clientIntent": "greetings",
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i4",
+      "it": "=(Come state?)",
+      "runs": [
+        {
+          "text": "=(Come state?)"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i5",
+      "it": "Come hai passato il fine settimana? — A Martil come al solito.",
+      "runs": [
+        {
+          "text": "Come "
+        },
+        {
+          "text": "hai",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "passato",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": " ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "il fine settimana?"
+        }
+      ],
+      "grammarTargets": [
+        "hai passato"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Come hai passato il fine settimana?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "A Martil come al solito.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i7",
+      "it": "Non mi piace la squadra francese di calcio. — Neanche a me…",
+      "runs": [
+        {
+          "text": "Non "
+        },
+        {
+          "text": "mi piace ",
+          "bold": true,
+          "color": "#00B050",
+          "isTarget": true
+        },
+        {
+          "text": "la squadra francese di calcio."
+        }
+      ],
+      "grammarTargets": [
+        "mi piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Non mi piace la squadra francese di calcio.",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Neanche a me…",
+            "translation": {
+              "en": "Me neither.",
+              "ar": "ولا أنا أيضاً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i9",
+      "it": "Mi piace il caffè. — Anche a me piace.",
+      "runs": [
+        {
+          "text": "Mi piace ",
+          "bold": true,
+          "color": "#00B050",
+          "isTarget": true
+        },
+        {
+          "text": "il caffè."
+        }
+      ],
+      "grammarTargets": [
+        "Mi piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "I like coffee. — Anche a me piace.",
+        "ar": "أحب القهوة. — Anche a me piace."
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Mi piace il caffè.",
+        "promptTranslation": {
+          "en": "I like coffee.",
+          "ar": "أحب القهوة."
+        },
+        "replies": [
+          {
+            "it": "Anche a me piace.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i11",
+      "it": "Mangio una pizza. — Anch’io.",
+      "runs": [
+        {
+          "text": "Mangio",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        },
+        {
+          "text": " una pizza."
+        }
+      ],
+      "grammarTargets": [
+        "Mangio"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Mangio una pizza.",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Anch’io.",
+            "translation": {
+              "en": "Me too.",
+              "ar": "أنا أيضاً."
+            }
+          }
+        ]
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s2-i13",
+      "it": "Anche io= Anch’io",
+      "runs": [
+        {
+          "text": "Anche io= Anch’io",
+          "bold": true,
+          "underline": true,
+          "isTarget": true
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "vocabulary",
+      "isClientRelevant": false,
+      "vocabEntry": {
+        "term": "Anche io",
+        "definition": "Anch’io",
+        "translation": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      "slideNumber": 2,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i0",
+      "it": "il mare è molto pericoloso, soprattutto in inverno.",
+      "runs": [
+        {
+          "text": "il mare è molto pericoloso, soprattutto in inverno."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i1",
+      "it": "Bisogna essere molto attenti…",
+      "runs": [
+        {
+          "text": "Bisogna",
+          "bold": true,
+          "underline": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " essere molto attenti…"
+        }
+      ],
+      "grammarTargets": [
+        "Bisogna"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i2",
+      "it": "Ho bisogno di imparare la lingua italiana per comunicare con i colleghi italiani.",
+      "runs": [
+        {
+          "text": "Ho bisogno ",
+          "bold": true,
+          "underline": true,
+          "color": "theme:accent6",
+          "isTarget": true
+        },
+        {
+          "text": "di imparare la lingua italiana per comunicare con i colleghi italiani."
+        }
+      ],
+      "grammarTargets": [
+        "Ho bisogno"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i3",
+      "it": "(io) Mi piace la lingua italiana. ( La lingua italiana piace a me)",
+      "runs": [
+        {
+          "text": " (io) "
+        },
+        {
+          "text": "Mi piace ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "la lingua italiana. ( La lingua italiana piace a me)"
+        }
+      ],
+      "grammarTargets": [
+        "Mi piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i4",
+      "it": "(noi) Ci piace la lingua italiana. ( La lingua italiana piace a noi)",
+      "runs": [
+        {
+          "text": "(noi) "
+        },
+        {
+          "text": "Ci piace ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "la lingua italiana. ( La lingua italiana piace a noi)"
+        }
+      ],
+      "grammarTargets": [
+        "Ci piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i5",
+      "it": "Amo la lingua italiana.",
+      "runs": [
+        {
+          "text": "Amo",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " la lingua italiana."
+        }
+      ],
+      "grammarTargets": [
+        "Amo"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i6",
+      "it": "Amiamo la lingua italiana.",
+      "runs": [
+        {
+          "text": "Amiamo",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": " la lingua italiana."
+        }
+      ],
+      "grammarTargets": [
+        "Amiamo"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i7",
+      "it": "Non mi piace la macchina di Fabio",
+      "runs": [
+        {
+          "text": "Non mi piace ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "la macchina di Fabio"
+        }
+      ],
+      "grammarTargets": [
+        "Non mi piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i8",
+      "it": "Non ci piace la macchina di Fabio",
+      "runs": [
+        {
+          "text": "Non ci piace ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "la macchina di Fabio"
+        }
+      ],
+      "grammarTargets": [
+        "Non ci piace"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i9",
+      "it": "Non mi piacciono le macchine sportive (io)",
+      "runs": [
+        {
+          "text": "Non mi piacciono ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "le macchine sportive (io)"
+        }
+      ],
+      "grammarTargets": [
+        "Non mi piacciono"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i10",
+      "it": "Non ci piacciono le macchine sportive ( noi)",
+      "runs": [
+        {
+          "text": "Non ci piacciono ",
+          "bold": true,
+          "isTarget": true
+        },
+        {
+          "text": "le macchine sportive ( noi)"
+        }
+      ],
+      "grammarTargets": [
+        "Non ci piacciono"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s3-i11",
+      "it": "È bello amare, ma è brutto odiare.",
+      "runs": [
+        {
+          "text": "È bello amare, ma è brutto odiare."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 3,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s4-i0",
+      "it": "Souhail, a che ora dormi? — Dormo a mezzanotte.",
+      "runs": [
+        {
+          "text": "Souhail, a che ora dormi?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Souhail, a che ora dormi?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Dormo a mezzanotte.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s4-i2",
+      "it": "Raga, a che ora dormite? — Dormiamo a mezzanotte.",
+      "runs": [
+        {
+          "text": "Raga, a che ora dormite?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Raga, a che ora dormite?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Dormiamo a mezzanotte.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s4-i4",
+      "it": "Yasser, a che ora dormi? — Dipende…",
+      "runs": [
+        {
+          "text": "Yasser, a che ora dormi?"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Yasser, a che ora dormi?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Dipende…",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s4-i6",
+      "it": "Raga, ci vediamo Mercoledì. — Mercoledì è festivo…",
+      "runs": [
+        {
+          "text": "Raga, ci vediamo Mercoledì."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Raga, ci vediamo Mercoledì.",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Mercoledì è festivo…",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 4,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s4-i8",
+      "it": "(io) Scherzo, ( tranquilli) non preoccupatevi",
+      "runs": [
+        {
+          "text": "(io) Scherzo, ( tranquilli) non preoccupatevi "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s4-i9",
+      "it": "È uno scherzo…",
+      "runs": [
+        {
+          "text": "È uno scherzo…"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s4-i10",
+      "it": "Badr, ( tranquillo) non preoccuparti.",
+      "runs": [
+        {
+          "text": "Badr, ( tranquillo) non preoccuparti."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 4,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i0",
+      "it": "Quando finite di studiare italiano? — Finiamo di studiare l’italiano quando abbiamo B2.",
+      "runs": [
+        {
+          "text": "Quando finite "
+        },
+        {
+          "text": "di",
+          "bold": true,
+          "color": "#FF0000",
+          "isTarget": true
+        },
+        {
+          "text": " studiare italiano?"
+        }
+      ],
+      "grammarTargets": [
+        "di"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Quando finite di studiare italiano?",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Finiamo di studiare l’italiano quando abbiamo B2.",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i2",
+      "it": "Non finiamo mai di studiare",
+      "runs": [
+        {
+          "text": "Non finiamo mai di studiare "
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i3",
+      "it": "Scrivo l’email con molta attenzione e alla fine lo mando senza allegato.",
+      "runs": [
+        {
+          "text": "Scrivo l’email con molta attenzione e alla fine lo mando senza allegato."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i4",
+      "it": "in questo gruppo nessuno ama la musica classica.",
+      "runs": [
+        {
+          "text": "in questo gruppo "
+        },
+        {
+          "text": "nessuno",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": " ama la musica classica."
+        }
+      ],
+      "grammarTargets": [
+        "nessuno"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i5",
+      "it": "in questo gruppo a nessuno piace la musica classica.",
+      "runs": [
+        {
+          "text": "in questo gruppo a "
+        },
+        {
+          "text": "nessuno",
+          "bold": true,
+          "highlight": "#FFFF00",
+          "isTarget": true
+        },
+        {
+          "text": " piace la musica classica."
+        }
+      ],
+      "grammarTargets": [
+        "nessuno"
+      ],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "grammar",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i6",
+      "it": "Yasser, non mi piace la musica classica. — Neanche a me piace…",
+      "runs": [
+        {
+          "text": "Yasser, non mi piace la musica classica."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "dialogue",
+      "isClientRelevant": false,
+      "dialoguePair": {
+        "prompt": "Yasser, non mi piace la musica classica.",
+        "promptTranslation": {
+          "en": "",
+          "ar": ""
+        },
+        "replies": [
+          {
+            "it": "Neanche a me piace…",
+            "translation": {
+              "en": "",
+              "ar": ""
+            }
+          }
+        ]
+      },
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i8",
+      "it": "Non c’è nessun problema.",
+      "runs": [
+        {
+          "text": "Non c’è nessun problema."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s5-i9",
+      "it": "Nessun problema.",
+      "runs": [
+        {
+          "text": "Nessun problema."
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "",
+        "ar": ""
+      },
+      "category": "phrase",
+      "isClientRelevant": false,
+      "slideNumber": 5,
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-s6-seq-days",
+      "it": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica",
+      "runs": [
+        {
+          "text": "I giorni della settimana: Lunedì · Martedì · Mercoledì · Giovedì · Venerdì · Sabato · Domenica"
+        }
+      ],
+      "grammarTargets": [],
+      "grammarBreakdowns": [],
+      "translation": {
+        "en": "Days of the week: Monday to Sunday",
+        "ar": "أيام الأسبوع: من الإثنين إلى الأحد"
+      },
+      "category": "sequence",
+      "isClientRelevant": true,
+      "clientIntent": "meetings",
+      "sequenceItems": [
+        {
+          "it": "Lunedì",
+          "translation": {
+            "en": "Monday",
+            "ar": "الإثنين"
+          }
+        },
+        {
+          "it": "Martedì",
+          "translation": {
+            "en": "Tuesday",
+            "ar": "الثلاثاء"
+          }
+        },
+        {
+          "it": "Mercoledì",
+          "translation": {
+            "en": "Wednesday",
+            "ar": "الأربعاء"
+          }
+        },
+        {
+          "it": "Giovedì",
+          "translation": {
+            "en": "Thursday",
+            "ar": "الخميس"
+          }
+        },
+        {
+          "it": "Venerdì",
+          "translation": {
+            "en": "Friday",
+            "ar": "الجمعة"
+          }
+        },
+        {
+          "it": "Sabato",
+          "translation": {
+            "en": "Saturday",
+            "ar": "السبت"
+          }
+        },
+        {
+          "it": "Domenica",
+          "translation": {
+            "en": "Sunday",
+            "ar": "الأحد"
+          }
+        }
+      ],
+      "slideNumber": 6,
+      "lessonId": "lezione-19-g9"
+    }
+  ],
+  "pronunciations": [
+    {
+      "id": "lezione-19-g9-pron-sca",
+      "combo": "Sca",
+      "phonetic": "/ska/",
+      "examples": [
+        "Sca"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sca\" as /ska/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sca\" مثل /ska/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-pron-sco",
+      "combo": "Sco",
+      "phonetic": "/sko/",
+      "examples": [
+        "Sco"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sco\" as /sko/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sco\" مثل /sko/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-pron-sce",
+      "combo": "Sce",
+      "phonetic": "/shé/",
+      "examples": [
+        "Sce"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sce\" as /shé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sce\" مثل /shé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-pron-sci",
+      "combo": "Sci",
+      "phonetic": "/shi/",
+      "examples": [
+        "Sci"
+      ],
+      "tip": {
+        "en": "Pronounce \"Sci\" as /shi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Sci\" مثل /shi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-pron-au",
+      "combo": "Au",
+      "phonetic": "/aw/",
+      "examples": [
+        "Auto",
+        "Pausa",
+        "Autobus",
+        "Aumentare"
+      ],
+      "tip": {
+        "en": "Pronounce \"Au\" as /aw/ in Italian words.",
+        "ar": "يُنطق المقطع \"Au\" مثل /aw/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-pron-ua",
+      "combo": "Ua",
+      "phonetic": "/wa/",
+      "examples": [
+        "lingua",
+        "Quando",
+        "quando",
+        "squadra"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ua\" as /wa/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ua\" مثل /wa/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-pron-ue",
+      "combo": "Ue",
+      "phonetic": "/wé/",
+      "examples": [
+        "questo",
+        "questo"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ue\" as /wé/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ue\" مثل /wé/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    },
+    {
+      "id": "lezione-19-g9-pron-ui",
+      "combo": "Ui",
+      "phonetic": "/wi/",
+      "examples": [
+        "tranquilli",
+        "tranquillo"
+      ],
+      "tip": {
+        "en": "Pronounce \"Ui\" as /wi/ in Italian words.",
+        "ar": "يُنطق المقطع \"Ui\" مثل /wi/ في الكلمات الإيطالية."
+      },
+      "lessonId": "lezione-19-g9"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "lezione-19-g9-s2-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Come hai passato il fine settimana? — A Martil come al solito.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Come ___ il fine settimana? — A Martil come al solito.",
+      "options": [
+        "Mangio",
+        "Bisogna",
+        "mi piace",
+        "hai passato"
+      ],
+      "correctAnswer": "hai passato"
+    },
+    {
+      "id": "lezione-19-g9-s2-i7-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Non mi piace la squadra francese di calcio. — Neanche a me…",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Non ___ la squadra francese di calcio. — Neanche a me…",
+      "options": [
+        "hai passato",
+        "mi piace",
+        "Bisogna",
+        "Mangio"
+      ],
+      "correctAnswer": "mi piace"
+    },
+    {
+      "id": "lezione-19-g9-s2-i9-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Mi piace il caffè. — Anche a me piace.",
+      "promptTranslation": {
+        "en": "I like coffee. — Anche a me piace.",
+        "ar": "أحب القهوة. — Anche a me piace."
+      },
+      "blankSentence": "___ il caffè. — Anche a me piace.",
+      "options": [
+        "Mangio",
+        "Bisogna",
+        "hai passato",
+        "Mi piace"
+      ],
+      "correctAnswer": "Mi piace"
+    },
+    {
+      "id": "lezione-19-g9-s2-i11-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Mangio una pizza. — Anch’io.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ una pizza. — Anch’io.",
+      "options": [
+        "Mangio",
+        "hai passato",
+        "mi piace",
+        "Bisogna"
+      ],
+      "correctAnswer": "Mangio"
+    },
+    {
+      "id": "lezione-19-g9-s3-i1-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Bisogna essere molto attenti…",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ essere molto attenti…",
+      "options": [
+        "Bisogna",
+        "hai passato",
+        "mi piace",
+        "Mangio"
+      ],
+      "correctAnswer": "Bisogna"
+    },
+    {
+      "id": "lezione-19-g9-s3-i2-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Ho bisogno di imparare la lingua italiana per comunicare con i colleghi italiani.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ di imparare la lingua italiana per comunicare con i colleghi italiani.",
+      "options": [
+        "hai passato",
+        "mi piace",
+        "Mangio",
+        "Ho bisogno"
+      ],
+      "correctAnswer": "Ho bisogno"
+    },
+    {
+      "id": "lezione-19-g9-s3-i3-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "(io) Mi piace la lingua italiana. ( La lingua italiana piace a me)",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "(io) ___ la lingua italiana. ( La lingua italiana piace a me)",
+      "options": [
+        "Mi piace",
+        "Mangio",
+        "Bisogna",
+        "hai passato"
+      ],
+      "correctAnswer": "Mi piace"
+    },
+    {
+      "id": "lezione-19-g9-s3-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "(noi) Ci piace la lingua italiana. ( La lingua italiana piace a noi)",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "(noi) ___ la lingua italiana. ( La lingua italiana piace a noi)",
+      "options": [
+        "Mangio",
+        "Ci piace",
+        "hai passato",
+        "mi piace"
+      ],
+      "correctAnswer": "Ci piace"
+    },
+    {
+      "id": "lezione-19-g9-s3-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Amo la lingua italiana.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ la lingua italiana.",
+      "options": [
+        "Amo",
+        "hai passato",
+        "mi piace",
+        "Mangio"
+      ],
+      "correctAnswer": "Amo"
+    },
+    {
+      "id": "lezione-19-g9-s3-i6-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Amiamo la lingua italiana.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ la lingua italiana.",
+      "options": [
+        "hai passato",
+        "mi piace",
+        "Mangio",
+        "Amiamo"
+      ],
+      "correctAnswer": "Amiamo"
+    },
+    {
+      "id": "lezione-19-g9-s3-i7-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Non mi piace la macchina di Fabio",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ la macchina di Fabio",
+      "options": [
+        "Non mi piace",
+        "mi piace",
+        "Mangio",
+        "hai passato"
+      ],
+      "correctAnswer": "Non mi piace"
+    },
+    {
+      "id": "lezione-19-g9-s3-i8-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Non ci piace la macchina di Fabio",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ la macchina di Fabio",
+      "options": [
+        "hai passato",
+        "Non ci piace",
+        "Mangio",
+        "mi piace"
+      ],
+      "correctAnswer": "Non ci piace"
+    },
+    {
+      "id": "lezione-19-g9-s3-i9-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Non mi piacciono le macchine sportive (io)",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ le macchine sportive (io)",
+      "options": [
+        "mi piace",
+        "hai passato",
+        "Non mi piacciono",
+        "Mangio"
+      ],
+      "correctAnswer": "Non mi piacciono"
+    },
+    {
+      "id": "lezione-19-g9-s3-i10-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Non ci piacciono le macchine sportive ( noi)",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "___ le macchine sportive ( noi)",
+      "options": [
+        "Non ci piacciono",
+        "hai passato",
+        "mi piace",
+        "Mangio"
+      ],
+      "correctAnswer": "Non ci piacciono"
+    },
+    {
+      "id": "lezione-19-g9-s5-i0-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Quando finite di studiare italiano? — Finiamo di studiare l’italiano quando abbiamo B2.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "Quando finite ___ studiare italiano? — Finiamo di studiare l’italiano quando abbiamo B2.",
+      "options": [
+        "hai passato",
+        "Mangio",
+        "mi piace",
+        "di"
+      ],
+      "correctAnswer": "di"
+    },
+    {
+      "id": "lezione-19-g9-s5-i4-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "in questo gruppo nessuno ama la musica classica.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "in questo gruppo ___ ama la musica classica.",
+      "options": [
+        "hai passato",
+        "Mangio",
+        "mi piace",
+        "nessuno"
+      ],
+      "correctAnswer": "nessuno"
+    },
+    {
+      "id": "lezione-19-g9-s5-i5-q-cloze",
+      "type": "cloze",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "in questo gruppo a nessuno piace la musica classica.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "blankSentence": "in questo gruppo a ___ piace la musica classica.",
+      "options": [
+        "mi piace",
+        "Mangio",
+        "nessuno",
+        "hai passato"
+      ],
+      "correctAnswer": "nessuno"
+    },
+    {
+      "id": "lezione-19-g9-s2-i5-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Come hai passato il fine settimana?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "A Martil come al solito.",
+        "Neanche a me…",
+        "Anche a me piace.",
+        "Anch’io."
+      ],
+      "correctAnswer": "A Martil come al solito."
+    },
+    {
+      "id": "lezione-19-g9-s2-i7-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Non mi piace la squadra francese di calcio.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Anche a me piace.",
+        "Anch’io.",
+        "Neanche a me…",
+        "A Martil come al solito."
+      ],
+      "correctAnswer": "Neanche a me…"
+    },
+    {
+      "id": "lezione-19-g9-s2-i9-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Mi piace il caffè.",
+      "promptTranslation": {
+        "en": "I like coffee.",
+        "ar": "أحب القهوة."
+      },
+      "options": [
+        "Anche a me piace.",
+        "Neanche a me…",
+        "A Martil come al solito.",
+        "Anch’io."
+      ],
+      "correctAnswer": "Anche a me piace."
+    },
+    {
+      "id": "lezione-19-g9-s2-i11-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Mangio una pizza.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "A Martil come al solito.",
+        "Neanche a me…",
+        "Anche a me piace.",
+        "Anch’io."
+      ],
+      "correctAnswer": "Anch’io."
+    },
+    {
+      "id": "lezione-19-g9-s4-i0-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Souhail, a che ora dormi?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Anche a me piace.",
+        "Dormo a mezzanotte.",
+        "A Martil come al solito.",
+        "Neanche a me…"
+      ],
+      "correctAnswer": "Dormo a mezzanotte."
+    },
+    {
+      "id": "lezione-19-g9-s4-i2-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Raga, a che ora dormite?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "A Martil come al solito.",
+        "Anche a me piace.",
+        "Neanche a me…",
+        "Dormiamo a mezzanotte."
+      ],
+      "correctAnswer": "Dormiamo a mezzanotte."
+    },
+    {
+      "id": "lezione-19-g9-s4-i4-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Yasser, a che ora dormi?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "A Martil come al solito.",
+        "Anche a me piace.",
+        "Dipende…",
+        "Neanche a me…"
+      ],
+      "correctAnswer": "Dipende…"
+    },
+    {
+      "id": "lezione-19-g9-s4-i6-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Raga, ci vediamo Mercoledì.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "A Martil come al solito.",
+        "Neanche a me…",
+        "Anche a me piace.",
+        "Mercoledì è festivo…"
+      ],
+      "correctAnswer": "Mercoledì è festivo…"
+    },
+    {
+      "id": "lezione-19-g9-s5-i0-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Quando finite di studiare italiano?",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Finiamo di studiare l’italiano quando abbiamo B2.",
+        "Neanche a me…",
+        "A Martil come al solito.",
+        "Anche a me piace."
+      ],
+      "correctAnswer": "Finiamo di studiare l’italiano quando abbiamo B2."
+    },
+    {
+      "id": "lezione-19-g9-s5-i6-q-qa",
+      "type": "qa_match",
+      "lessonId": "lezione-19-g9",
+      "promptIt": "Yasser, non mi piace la musica classica.",
+      "promptTranslation": {
+        "en": "",
+        "ar": ""
+      },
+      "options": [
+        "Neanche a me…",
+        "Anche a me piace.",
+        "Neanche a me piace…",
+        "A Martil come al solito."
+      ],
+      "correctAnswer": "Neanche a me piace…"
+    }
+  ]
+}
